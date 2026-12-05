@@ -13,7 +13,7 @@
       "Tesla Inc.",
       "TSLA"
     ],
-    "latest": ""
+    "latest": "2026-12-05: LA’s Largest Non-Tesla EV Charging Station Opens With A Surprise: CHAdeMO Support"
   },
   {
     "id": "nextera-energy",
@@ -57,7 +57,7 @@
       "IRA",
       "US Clean Energy Law"
     ],
-    "latest": ""
+    "latest": "2026-12-02: 2026 News items - WTO panel issues report regarding certain US tax credits under the Inflation Reduction Act"
   },
   {
     "id": "lithium-iron-phosphate",
@@ -72,7 +72,7 @@
       "LFP",
       "LiFePO4"
     ],
-    "latest": ""
+    "latest": "2026-12-04: Samsung SDI ships first U.S.-made LFP batteries for energy storage systems"
   },
   {
     "id": "equinor",
@@ -102,7 +102,7 @@
       "CCUS",
       "Direct Air Capture"
     ],
-    "latest": ""
+    "latest": "2026-12-04: Spiritus’ CO2 Direct Air Capture Supports EOR in the Oil Field, Pipeline-Free"
   },
   {
     "id": "green-climate-fund",
@@ -146,5 +146,18 @@
       "CBAT"
     ],
     "latest": ""
+  },
+  {
+    "id": "samsung-sdi",
+    "name": "Samsung SDI",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "about": "South Korean battery manufacturer shipping first U.S.-made Lithium Iron Phosphate (LFP) energy storage systems, accelerating its presence in the North American market.",
+    "aliases": [],
+    "latest": "2026-12-04: Samsung SDI ships first U.S.-made LFP batteries for energy storage systems",
+    "addedAt": "2026-12-05T21:29:46.396Z"
   }
 ]

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "54 new stories since the last brief. The busiest areas: grid modernization & transmission and battery storage systems.",
+  "stories": [
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "LA’s Largest Non-Tesla EV Charging Station Opens With A Surprise: CHAdeMO Support",
+      "what": "LA’s Largest Non-Tesla EV Charging Station Opens With A Surprise: CHAdeMO Support",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261205-la-s-largest-non-tesla-ev-charging-station-opens-w"
+    },
+    {
+      "tag": "Battery Storage Systems",
+      "h": "Samsung SDI ships first U.S.-made LFP batteries for energy storage systems",
+      "what": "Samsung SDI ships first U.S.-made LFP batteries for energy storage systems",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261204-samsung-sdi-ships-first-u-s-made-lfp-batteries-for"
+    },
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "Spiritus’ CO2 Direct Air Capture Supports EOR in the Oil Field, Pipeline-Free",
+      "what": "Spiritus’ CO2 Direct Air Capture Supports EOR in the Oil Field, Pipeline-Free",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261204-spiritus-co2-direct-air-capture-supports-eor-in-th"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "IEA says Uganda needs US$1.4 billion for 11 priority transmission lines as grid expansion lags economic growth",
+      "what": "IEA says Uganda needs US$1.4 billion for 11 priority transmission lines as grid expansion lags economic growth",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261203-iea-says-uganda-needs-us-1-4-billion-for-11-priori"
+    },
+    {
+      "tag": "Energy Policy & Finance",
+      "h": "2026 News items - WTO panel issues report regarding certain US tax credits under the Inflation Reduction Act",
+      "what": "2026 News items - WTO panel issues report regarding certain US tax credits under the Inflation Reduction Act",
+      "you": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+      "ref": "u-20261202-2026-news-items-wto-panel-issues-report-regarding-"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "",
+    "why": ""
+  },
+  "auto": true
+}

@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "batterystoragesystems",
+    "heat": 5,
+    "state": "In late 2026, the global battery storage market is projected to reach USD 575.57 billion by 2034 and USD 102.69 billion by 2035, driven by renewable integration and data center demand. Commercial deployment continues globally with China operating a 100 MW/400 MWh grid-forming vanadium flow battery plant, Samsung SDI shipping first U.S.-made LFP batteries, and Sigenergy deploying utility-scale systems in Germany. However, market expansion faces regulatory hurdles and logistical delays, such as Brazil's first energy storage auction being suspended due to trading platform failures and ERC issuing new rules for systems in the Philippines.",
+    "money": "Unit economics are shifting from pure CAPEX competition to value-based models where reliability is a strategic asset rather than a commodity. Projects like the U.S.-made LFP systems by Samsung SDI aim to reduce supply chain costs, while grid-forming technologies offer distinct value propositions for unstable grids compared to standard inverters. The economic case relies heavily on securing long-term power purchase agreements and navigating complex regional regulations that can delay revenue recognition.",
+    "watch": "The next catalysts will be the successful completion of Brazil's suspended auction to test market liquidity and the finalization of ERC's new rules in the Philippines, which could unlock significant Southeast Asian capacity. Additionally, the commercial viability of Korea's homegrown flow battery technology in Japan's competitive energy storage market will serve as a key indicator for long-duration storage economics.",
+    "briefedAt": "2026-12-05T21:21:51.212Z"
+  },
+  {
+    "id": "gridmodernizationtransmi",
+    "heat": 5,
+    "state": "The US passed a massive permitting reform bill that positioned transmission lines as the primary beneficiary, while India is deploying 1,150 kV lines to reduce bulk transfer costs. Simultaneously, the IEA identified a US$1.4 billion financing gap for Uganda's 11 priority lines, and private capital is mobilizing for Zambia-DRC projects. In North America, AEMO warns delayed renewable projects threaten grid reliability, prompting Google to partner with power companies on transmission infrastructure.",
+    "money": "Revenue models rely heavily on reducing bulk transfer costs through high-voltage DC lines and leveraging AI from partners like NVIDIA and SEW.AI for grid reliability. Business viability is increasingly tied to navigating complex permitting reforms that accelerate deployment while managing land-use conflicts with farmers in regions like Canada and Angola.",
+    "watch": "The next catalyst will be the execution of cross-border private capital deals in Zambia-DRC and Uganda, alongside the commercialization of AI-driven management software integrated with smart meters to solve reliability warnings issued by AEMO.",
+    "briefedAt": "2026-12-05T21:20:49.870Z"
+  },
+  {
+    "id": "renewablegeneration",
+    "heat": 1
+  },
+  {
+    "id": "evcharginginfrastructure",
+    "heat": 5,
+    "state": "The US market is projected to reach $97.53 billion by 2031 with a 19.5% CAGR, driven by expansion efforts like LA's largest non-Tesla station featuring CHAdeMO support and XPeng building Australia's first megawatt-class storage-backed site. Simultaneously, India is scaling rapidly as BLive targets 100 public stations by 2027, though safety remains a critical vulnerability illustrated by the fatal fire at a Delhi charging station in November.",
+    "money": "Revenue models rely on high-volume transaction fees and energy arbitrage from storage integration, yet margins are pressured by capital-intensive infrastructure costs and liability risks from incidents like the Delhi fire. Operators must balance rapid deployment goals with rigorous safety protocols to avoid catastrophic operational losses that can erase years of growth.",
+    "watch": "The next catalyst will be regulatory clarity on battery thermal management standards following recent fatal fires, alongside the completion of BLive's 100-station India rollout which will test scalability in diverse climates.",
+    "briefedAt": "2026-12-05T21:22:25.059Z"
+  },
+  {
+    "id": "carbonremovalsequestrati",
+    "heat": 4
+  },
+  {
+    "id": "energypolicyfinance",
+    "heat": 4
+  }
+]

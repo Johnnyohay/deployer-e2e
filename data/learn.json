@@ -1,0 +1,575 @@
+{
+ "builtAt": "2026-12-05T21:36:35.283Z",
+ "basis": "3264eb739929",
+ "goal": "I'm new to energy. I want to understand how a battery or grid project makes money well enough to judge a startup's pitch.",
+ "level": "beginner",
+ "intro": "This course guides you from first principles to current market dynamics, using your existing documents as a foundation. It builds the specific financial and technical literacy needed to evaluate climate-tech startups.",
+ "modules": [
+  {
+   "id": "the-economics-of-electricity",
+   "title": "The Economics of Electricity",
+   "level": "basics",
+   "goal": "Explain why LCOE alone is insufficient for judging energy projects and identify missing cost factors like intermittency.",
+   "themes": [
+    "renewablegeneration",
+    "energypolicyfinance"
+   ],
+   "terms": [
+    "Levelized Cost of Energy",
+    "Intermittency",
+    "Dispatchability",
+    "System LCOE",
+    "Avoided Cost",
+    "Energy Efficiency Gap"
+   ],
+   "searches": [
+    "LCOE limitations intermittency grid balancing",
+    "Levelized Avoided Cost of Energy vs LCOE",
+    "energy efficiency gap policy implications"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "Another potential limitation of LCOE is that some analyses may not adequately consider the indirect costs of generation. [ 22 ] These can include the social cost of greenhouse gas emissions , other environmental externalities such as air pollution, or grid upgrade requirements. O",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "Finally, heating and cooling systems in buildings can be controlled to store thermal energy in either the building's mass or dedicated thermal storage tanks. This thermal storage can provide load-shifting or even more complex ancillary services by increasing power consumption (ch",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "story",
+     "title": "2026 News items - WTO panel issues report regarding certain US tax credits under the Inflation Reduction Act",
+     "date": "2026-12-02",
+     "source": "World Trade Organization",
+     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNaGtTRzVoa2NIMlJ0QjlSQS1na3REZ08zVFdQUGpvNzE2QkNmUHVZQ1FVVDVvUXQySk5lbHQzbm9PaEF1RGtxQ3R0eEF5MFBBamhnMWhTTElGN1ZzWW9RX3RtVkpEZzN2M1pFYnlaMGQxa2lhVzVydjVoSzNtcGJNZ1FwX2xRdWNxcmJTR3dCSHlYbmgwUkFWOVhsVDFxbjBNV2VyQVVaeE1YaWlfbEF1VWpuYndjZW9SMExpcW1VMzdFLV9kV3E4RlJSNnE3Y1BabUUxcEhTZnBLZmFkWnZKNnNremV4Q0FQLTNheE1KOFMwMDEtMEhTMFZabkpoUks4bGNYUHlud1J1azg3cEhDY2pYZE1ZLWFSZTc2bkU1T0pmRVpPNlVRQ2Jxak9GR0FTem9sdHVQYW12SU5BZktyMWxLaHlsMEN4SDhmcl9fYzZ5SFdTdjc1QV8wT1BHZDJBd1Z1LWZrcWhmV0l2VmlpeVRDMUNXY3JlSlBFY2dWUXFYNjdmVGNHSVhqVjg4cmlxb2Y4V056THhweGNuX2lIVDZpVU1hV29nYUJyWUpIeklQZkNqMFdTZFJvN09kQXpRMUtneW0zNEtsakZrcnZZNHUwaUJlQQ?oc=5"
+    }
+   ],
+   "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost per unit of electricity over a plant's lifetime, including capital and fuel. However, LCOE alone is insufficient because it ignores time effects like intermittency, where renewable sources do not generate power when needed. Dispatchability refers to the ability to ramp up or down quickly to match demand swings.\n\nWithout dispatchability, energy cannot be sold at peak prices. The energy efficiency gap exists because policies focus on supply-side generation while ignoring demand-side conservation [13]. This gap suggests we must consider load-shifting strategies alongside building new plants.\n\nThermal storage allows buildings to charge during off-peak times and discharge during expensive peaks, adding value beyond simple generation [66]. We also need Levelized Avoided Cost (LACE), which measures savings from not having to build new capacity [14]. Recent WTO reports on US tax credits highlight how policy incentives drive these economic decisions [World Trade Organization].",
+   "check": [
+    {
+     "q": "Why is LCOE insufficient for judging renewable energy projects?",
+     "a": "Because it ignores intermittency and dispatchability, failing to account for when power is needed versus produced."
+    },
+    {
+     "q": "What is the energy efficiency gap phenomenon?",
+     "a": "It is the lack of consideration for demand-side conservation in investment strategies compared to supply-side generation [13]."
+    },
+    {
+     "q": "How does thermal storage help with economics?",
+     "a": "It enables load-shifting by consuming power when cheap and discharging when prices are high, adding value beyond simple generation [66]."
+    }
+   ],
+   "ask": [
+    "How would you apply LACE to a project involving solar farms in a grid-heavy area?",
+    "What role does the WTO report on US tax credits play in your investment thesis?"
+   ],
+   "writtenAt": "2026-12-05T21:37:36.484Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "how-batteries-make-money",
+   "title": "How Batteries Make Money",
+   "level": "core",
+   "goal": "Distinguish between selling energy (arbitrage) and selling services (frequency regulation) in battery projects.",
+   "themes": [
+    "batterystoragesystems",
+    "evcharginginfrastructure"
+   ],
+   "terms": [
+    "Energy Arbitrage",
+    "Frequency Regulation",
+    "Degradation Rates",
+    "Virtual Power Plant",
+    "Charge Cycles",
+    "Round Trip Efficiency"
+   ],
+   "searches": [
+    "battery storage revenue streams frequency regulation",
+    "lithium ion degradation economics grid services",
+    "virtual power plant business model vs battery farm"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "Electricity can be stored directly for a short time in capacitors, somewhat longer electrochemically in batteries , and much longer chemically (e.g. hydrogen), mechanically (e.g. pumped hydropower) or as heat. [ 12 ] The first pumped hydroelectricity was constructed at the end of",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "The extent to which the availability profile matches or conflicts with the market demand profile. [ 14 ]\n\nIn particular, if the costs of matching grid energy storage are not included in projects for variable renewable energy sources such as solar and wind , they may produce elect",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "story",
+     "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+     "date": "2026-12-04",
+     "source": "pv magazine Global",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVVaaDZwWHgzWG1lWGdUVWtjY3hOSGprM21OenQyMG85dWdDYmtjd2lYVEhZYTU1NC1VOWpPaUh6SGdXWjJYaVlxNDJEeE5ybkxYOUlNbWIwZ2RIZUNZcXlBeG9sNFVINVdvVWdFMlRCY19Pdy1lT2F0OFpmcC1vaVFNWThJa2lzOVlMOEkyQzYxZjFtMmhWN0RfRkU2QkVTTjNORXJzVzRlUk0tX0hqRm9TUVFacmEyQlE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Samsung SDI ships first U.S.-made LFP batteries for energy storage systems",
+     "date": "2026-12-04",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IVGF2SEZvYldYQlNIdzdZaDFkM21XMi10NmRZZC1pbkRXeXFEYl9leXpweGNWT3EzX3Z4XzEwWkdQc3JLLVoxOGZNcF9zbUVtV1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Engie Announces Development of Two Battery Energy Storage Systems Projects in Brazil",
+     "date": "2026-12-03",
+     "source": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ2xYbXVlWXEwZ1V3M3Q4aHRyaUVEVnBJTW0zd2tzV3BwaExxYjVCRkR1dTdXQmFUa2ZhUWhXa3I5LXBiSU4wQjZMelZabEJMV3dhcy16cmFHVHI5dm1vQmF2eEszU013U0NhWGNYYnJKbUhPSlBYNkhpdHhTc3RrWHJBY2Q1aVBQWXREdldPT1NZR1FrVXZFNkRTY3dfY2VRa2Q2eE1OamVoUXgtZUJWY1daMEsyMmFBcXgyYTFHQTczTVpxaS13V1pKTENRRFd4QzNB?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Samsung SDI Ships First U.S. Lithium Iron Phosphate Energy Storage Systems",
+     "date": "2026-12-03",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52ZUwtSTg1VTBxNnF2dDNLUFZBWHpfcnVYblBSVFNKRnBkMTBreHBwU21iVEtfbUpCcmh2TkRmZFRETmJIZ2tQSHIwdEVxZnBrNzdn?oc=5"
+    }
+   ],
+   "lesson": "You must distinguish between selling energy and selling services because the revenue models are fundamentally different. Selling energy relies on arbitrage, where you buy cheap electricity at night and sell it expensive during the day. This is straightforward but has low margins per cycle. Frequency regulation is more complex; it involves providing immediate power adjustments to stabilize the grid frequency. Batteries do this by charging or discharging rapidly in response to grid signals [Grid energy storage - Wikipedia].\n\nDegradation rates are critical because batteries lose capacity over time with every charge cycle. A Virtual Power Plant aggregates many small batteries to act like one big plant, smoothing out individual degradation risks. Round Trip Efficiency measures how much energy you get back compared to what you put in; typical lithium-ion systems are around 85-90%. If you sell energy, you lose money on the inefficiency of round trips over time. However, if you sell frequency regulation, the grid pays a premium for speed and reliability that often offsets these losses.\n\nCosts have dropped 99% since 1991 due to capacity doubling [Grid energy storage - Wikipedia]. The Levelized Cost of Storage (LCOS) includes investment, operations, and charging costs. It varies by scale: subsecond frequency regulation requires different economics than day-scale peaker plants. Thermal storage in buildings can also shift load or provide ancillary services by changing consumption patterns [Grid energy storage - Wikipedia].\n\nRecent projects show this diversity. China connected a 100 MW vanadium flow battery plant, which lasts longer but is slower than lithium. Samsung SDI shipped US-made LFP batteries for energy storage systems, focusing on cost and longevity. Engie is developing two battery projects in Brazil, likely targeting local grid needs like frequency or peak shaving. The key is matching the technology to the specific market demand profile [Levelized cost of electricity - Wikipedia]. If costs aren't included in variable renewable projects, they may produce excess energy that cannot be monetized effectively.",
+   "check": [
+    {
+     "q": "What is the primary difference between selling energy and selling frequency regulation?",
+     "a": "Selling energy uses arbitrage (buy low, sell high), while frequency regulation provides immediate grid stability services with higher premiums."
+    },
+    {
+     "q": "Why are degradation rates important for battery business models?",
+     "a": "Degradation reduces capacity over charge cycles, impacting long-term revenue if not accounted for in LCOS calculations."
+    },
+    {
+     "q": "How does a Virtual Power Plant differ from a single battery installation?",
+     "a": "A VPP aggregates distributed resources to act as a single dispatchable plant, smoothing individual risks and inefficiencies."
+    },
+    {
+     "q": "What recent news illustrates the variety of current battery technologies being deployed?",
+     "a": "China's vanadium flow plant, Samsung's LFP shipments in the US, and Engie's Brazil projects show diverse scale and chemistry applications."
+    }
+   ],
+   "ask": [
+    "What specific degradation rate should you expect for a lithium-ion battery used in frequency regulation versus energy arbitrage?",
+    "How would the Levelized Cost of Storage (LCOS) change if you switched from a daily cycle to subsecond frequency regulation?",
+    "Can thermal storage systems provide ancillary services similar to batteries, and what are their limitations?"
+   ],
+   "writtenAt": "2026-12-05T21:39:06.304Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "building-the-grid-backbone",
+   "title": "Building the Grid Backbone",
+   "level": "core",
+   "goal": "Identify how grid modernization projects monetize reliability and congestion without traditional utility tariffs.",
+   "themes": [
+    "gridmodernizationtransmi"
+   ],
+   "terms": [
+    "Grid Congestion",
+    "Reliability Services",
+    "Black Start Capability",
+    "Transmission Expansion",
+    "Congestion Pricing",
+    "Grid Resilience"
+   ],
+   "searches": [
+    "grid modernization revenue models congestion pricing",
+    "transmission infrastructure financing mechanisms",
+    "black start capability value to utilities"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "Another potential limitation of LCOE is that some analyses may not adequately consider the indirect costs of generation. [ 22 ] These can include the social cost of greenhouse gas emissions , other environmental externalities such as air pollution, or grid upgrade requirements. O",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "↑ Albertus, Paul; Manser, Joseph S.; Litzelman, Scott (2020). \"Long-Duration Electricity Storage Applications, Economics, and Technologies\" . Joule . 4 (1): 21– 32. Bibcode : 2020Joule...4...21A . doi : 10.1016/j.joule.2019.11.009 . ISSN 2542-4351 .\n\n↑ Pelay, Ugo; Luo, Lingai; Fa",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "story",
+     "title": "Study Tour on Smart Grid Deployment in China",
+     "date": "2026-12-05",
+     "source": "ESCAP",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LSldyWlZDaDZCZHhOcEZWU3h5MThQN1doQTZBWmVNb3A0NnJ6d0otN2t1LXZiTzV0ckNVcXZUakV4TmcwT2hrdkJtaHMxeTJjZl92TkVrWVYwZklXQ0VBaDk4cFduSUV0Vzc1Z3hSalVrMkxNMnEwTGRpZkxteEE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Choose a Reliable 5G Modem Exporter for Smart Grid and Substation Automation",
+     "date": "2026-12-05",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUYzZTFINm9URE1IZ3FURFd3WjhQak41dWtCYXBWcmdLLTlIcXR2THlDSm41dG0zSWlZbGkzZXMtMDNFMEhCTkhDb0FGQkxsTUp5cFVNTDRVemd3M09tTk8wSEotcnVUWU44ZUNncVNQX0ZYLTF2eDhuaUluaW92UU1NTnFYSWJHRjVzWG9aaGw1SVR1OEpFNkxRVE1pZnZ4Y1dv?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+     "date": "2026-12-04",
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lREduQVJaY3dxRkN2cklIVHJGMG12WmFKdEFSalJVcHQ5cUEyWUlXM2RPYVBXMnctd1Ftd2hjbUpRNVJmbkU0YjBGdUJCczNjbGstRWFKU2ZMRjYxaXJPSkdqYw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Financing Transmission Lines in Uganda",
+     "date": "2026-12-02",
+     "source": "IEA - International Energy Agency",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44MFlaU1RUUWdMaGgwWWY4bDhvMWxRZXZUNXBVVk5vSXBQTlNEX0dGdHlTSVNwbmhPVU1ESnNIRW1UaTJCWVkwVzE1NkNlYjNkQ092MGNyem1MZEZQSnpzQTRyb1cyM0lpbFA2S0NTZkdpMmkt?oc=5"
+    }
+   ],
+   "lesson": "You are building a VC portfolio focused on grid modernization, not just generation. The core challenge is monetizing reliability and congestion without traditional utility tariffs. In the past, utilities paid for capacity via fixed rates. Today, markets pay for specific services like frequency regulation or black start capability [Levelized cost of electricity - Wikipedia]. Black start capability means a generator can restart the entire grid after a total blackout, a critical service often provided by gas turbines or specialized storage systems.\n\nGrid congestion occurs when transmission lines are overloaded, forcing generators to curtail output even if there is excess energy. This creates negative spot prices during surplus and high prices during shortages [Levelized cost of electricity - Wikipedia]. Congestion pricing allows these price differences to exist, letting flexible assets earn money by shifting power from cheap times to expensive times. Your clients need to find businesses that can arbitrage these prices or provide essential grid services like backup power during outages.\n\nEnergy storage is a key solution, replacing the flexibility lost when fossil fuels decline [Grid energy storage - Wikipedia]. It smooths renewable variations and relieves congestion. However, transmission expansion takes decades due to permitting delays. This creates a gap where storage must do more work than ever before. Projects in regions like Uganda face financing hurdles for new lines, highlighting the need for innovative funding models beyond traditional loans [Financing Transmission Lines in Uganda].\n\nLook for companies offering demand-side response or advanced storage that can act as virtual power plants. Avoid pure hardware plays without a clear path to revenue from grid services. The goal is reliability, not just cheap electricity.",
+   "check": [
+    {
+     "q": "What does black start capability mean in the context of grid modernization?",
+     "a": "The ability of a generator to restart and bring the entire electrical grid back online after a total blackout."
+    },
+    {
+     "q": "How does grid congestion affect electricity pricing?",
+     "a": "It causes negative spot prices when supply exceeds demand due to curtailment, and high prices when demand exceeds available capacity."
+    },
+    {
+     "q": "Why is transmission expansion considered a bottleneck in the energy transition?",
+     "a": "Because the permitting and construction process for new transmission lines typically takes a very long time compared to deploying storage or demand response."
+    }
+   ],
+   "ask": [
+    "Can you explain how demand-side response acts as an alternative to building new physical transmission infrastructure?",
+    "How might a VC evaluate a startup offering 'virtual power plants' versus one selling only battery hardware?",
+    "What role do seasonal diurnal cycles play in the economic viability of grid balancing services?"
+   ],
+   "writtenAt": "2026-12-05T21:40:19.419Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "solving-intermittency",
+   "title": "Solving Intermittency",
+   "level": "deeper",
+   "goal": "Critically assess startup pitches by differentiating generation assets from those providing necessary storage or flexibility.",
+   "themes": [
+    "renewablegeneration",
+    "batterystoragesystems"
+   ],
+   "terms": [
+    "Long Duration Storage",
+    "Seasonal Energy Storage",
+    "Green Hydrogen",
+    "Thermal Storage",
+    "Renewable Penetration",
+    "Curtailment Costs"
+   ],
+   "searches": [
+    "long duration storage vs lithium ion economics",
+    "green hydrogen cost trajectory 2030",
+    "renewable curtailment financial impact utilities"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "Response to the LCOE ignoring intermittency of most renewable sources has been proposed in System LCOE [ 16 ] and Levelized Full System Costs of Electricity (LFSCOE) metrics, which factor in the cost of required grid energy storage or redundant dispatchable power plants for balan",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "Challenge: Intermittency Sources Micro hydro Ocean Solar Wind Solutions Distributed generation Grid storage Super grid Vehicle-to-grid\n\nOther technologies/concepts EnergyNet\n\nFlexible AC transmission system\n\nHVDC bulk transmission\n\nLoad following\n\nLoad management\n\nPeak demand\n\nPh",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "story",
+     "title": "Samsung SDI ships first U.S.-made LFP batteries for energy storage systems",
+     "date": "2026-12-04",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IVGF2SEZvYldYQlNIdzdZaDFkM21XMi10NmRZZC1pbkRXeXFEYl9leXpweGNWT3EzX3Z4XzEwWkdQc3JLLVoxOGZNcF9zbUVtV1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Samsung SDI Ships First U.S. Lithium Iron Phosphate Energy Storage Systems",
+     "date": "2026-12-03",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52ZUwtSTg1VTBxNnF2dDNLUFZBWHpfcnVYblBSVFNKRnBkMTBreHBwU21iVEtfbUpCcmh2TkRmZFRETmJIZ2tQSHIwdEVxZnBrNzdn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Samsung SDI ships first LFP energy storage systems from US plant",
+     "date": "2026-12-03",
+     "source": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLU12TWJuQTJqSHRJcElIZG40dWpIWjlXUzF4UXQ4cGdvQTVIOW11VHlhS29INXl4ZGtMNGY1MFYxV25peUlPZXlfQXFrYllBcU1SeFJUdlJ4UngwM1hraE5kbWRGZW9aTS1aOFVZajFZRC1PSUEwTHBrcTdvZ3dMOHFZUHJma0kzVlVGXzRCRXJabWtsTGfSAZYBQVVfeXFMTy1Ndk1ibkEyakh0SXBJSGRuNHVqSFo5V1MxeFF0OHBnb0E1SDltdVR5YUtvSDV5eGRrTDRmNTBWMVduaXlJT2V5X0Fxa2JZQXFNUnhSVHZSeFJ4MDNYa2hOZG1kRmVvWk0tWjhVWWoxWUQtT0lBMExwa3E3b2d3TDhxWVByZmtJM1ZVRl80QkVyWm1rbExn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Turning greenhouse water reservoirs into thermal energy storage systems",
+     "date": "2026-11-30",
+     "source": "Vertical Farm Daily",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZkg2NjkwbDgxZWltaG1UZjRoLWljSkt5elhoRzhiLXpYZVNucThobzdieVFMNjVGOEtzalB6c2F5b3RMT1RvM3ktWWR6WldtMXdQaDI0NllqemxySGpWUmVlOWtjYW9YdHRvQk8wZ1BZWW1YMVA4N2lfb2xHSUZVR1lSVGRDVzFKTXRDajVnUmJ1WXE3R3UyRXpFM1RpY2pTd042dnM3X1Z3X2JxcHF4MVVzaC1Gc3c5eXdtSnhYYw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "trading-carbon-credits",
+   "title": "Trading Carbon Credits",
+   "level": "deeper",
+   "goal": "Evaluate carbon removal ventures by understanding credit price discovery and regulatory risk.",
+   "themes": [
+    "carbonremovalsequestrati",
+    "energypolicyfinance"
+   ],
+   "terms": [
+    "Carbon Pricing",
+    "Credit Markets",
+    "Permanence Risk",
+    "Additionality",
+    "Regulatory Volatility",
+    "Offset Integrity"
+   ],
+   "searches": [
+    "carbon credit price discovery mechanisms",
+    "carbon removal permanence risk assessment",
+    "regulatory changes impact carbon market value"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "Grid balancing\n\nHigh-voltage direct current\n\nHigh-voltage shore connection\n\nInterconnector\n\nLoad management\n\nMains electricity by country\n\nOverhead power line Conductor gallop\n\nPower station\n\nPumped hydro\n\nSingle-wire earth return\n\nSmart grid\n\nSubstation\n\nSuper grid\n\nTransformer\n",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "For a proposed generator with only the proposed nameplate capacity known, observed capacity factor data available for similar existing generators can be used to estimate the electrical energy generated for the proposed new generator.\n\nExpenditures [ edit ]\n\nInvestment expenditure",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "story",
+     "title": "Spiritus’ CO2 Direct Air Capture Supports EOR in the Oil Field, Pipeline-Free",
+     "date": "2026-12-04",
+     "source": "Hart Energy",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0poTTlCS3hzNXFfeU13MlVVNjN0Q05RcjNibXN2NWYzMkR2U1VWRFlfeXhKZW40bzRZVEVyZVRQc3c2S1RVX3ExVEl5Q3ZFQ3BYSFdZODNmaW1laFF6eE5TQUxNTlNJUDBPYktRY0hxNm93aUhrcGVLNHMwMDRiTktJRzVFUEF2R0tneGl0VzVmaTEyc1dtN2R1TzRaYXpld2IxcF9NVXNfdndtV2E4S256YVdTaVU2ZjhVby0xbS1PWTExb2Nr?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "2026 News items - WTO panel issues report regarding certain US tax credits under the Inflation Reduction Act",
+     "date": "2026-12-02",
+     "source": "World Trade Organization",
+     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNaGtTRzVoa2NIMlJ0QjlSQS1na3REZ08zVFdQUGpvNzE2QkNmUHVZQ1FVVDVvUXQySk5lbHQzbm9PaEF1RGtxQ3R0eEF5MFBBamhnMWhTTElGN1ZzWW9RX3RtVkpEZzN2M1pFYnlaMGQxa2lhVzVydjVoSzNtcGJNZ1FwX2xRdWNxcmJTR3dCSHlYbmgwUkFWOVhsVDFxbjBNV2VyQVVaeE1YaWlfbEF1VWpuYndjZW9SMExpcW1VMzdFLV9kV3E4RlJSNnE3Y1BabUUxcEhTZnBLZmFkWnZKNnNremV4Q0FQLTNheE1KOFMwMDEtMEhTMFZabkpoUks4bGNYUHlud1J1azg3cEhDY2pYZE1ZLWFSZTc2bkU1T0pmRVpPNlVRQ2Jxak9GR0FTem9sdHVQYW12SU5BZktyMWxLaHlsMEN4SDhmcl9fYzZ5SFdTdjc1QV8wT1BHZDJBd1Z1LWZrcWhmV0l2VmlpeVRDMUNXY3JlSlBFY2dWUXFYNjdmVGNHSVhqVjg4cmlxb2Y4V056THhweGNuX2lIVDZpVU1hV29nYUJyWUpIeklQZkNqMFdTZFJvN09kQXpRMUtneW0zNEtsakZrcnZZNHUwaUJlQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "policy-as-a-moat",
+   "title": "Policy as a Moat",
+   "level": "now",
+   "goal": "Analyze how specific policy shifts (tax credits, mandates) create competitive advantages for startups.",
+   "themes": [
+    "energypolicyfinance",
+    "gridmodernizationtransmi"
+   ],
+   "terms": [
+    "Incentive Structures",
+    "Net Zero Mandates",
+    "Retrofit Programs",
+    "Policy Risk",
+    "Subsidy Dependency",
+    "Tax Credit Transferability"
+   ],
+   "searches": [
+    "IRA tax credit impact on battery startup margins",
+    "net zero mandates grid modernization requirements",
+    "policy risk assessment energy sector 2024"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "Challenge: Intermittency Sources Micro hydro Ocean Solar Wind Solutions Distributed generation Grid storage Super grid Vehicle-to-grid\n\nOther technologies/concepts EnergyNet\n\nFlexible AC transmission system\n\nHVDC bulk transmission\n\nLoad following\n\nLoad management\n\nPeak demand\n\nPh",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "Applicability [ edit ]\n\nLCOE is an estimation of the cost of production of electricity and not the price of electricity . The price of electricity may be influenced by additional factors including markup and price controls .\n\nLCOE is commonly used for:\n\nFeasibility study decision",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "story",
+     "title": "2026 News items - WTO panel issues report regarding certain US tax credits under the Inflation Reduction Act",
+     "date": "2026-12-02",
+     "source": "World Trade Organization",
+     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNaGtTRzVoa2NIMlJ0QjlSQS1na3REZ08zVFdQUGpvNzE2QkNmUHVZQ1FVVDVvUXQySk5lbHQzbm9PaEF1RGtxQ3R0eEF5MFBBamhnMWhTTElGN1ZzWW9RX3RtVkpEZzN2M1pFYnlaMGQxa2lhVzVydjVoSzNtcGJNZ1FwX2xRdWNxcmJTR3dCSHlYbmgwUkFWOVhsVDFxbjBNV2VyQVVaeE1YaWlfbEF1VWpuYndjZW9SMExpcW1VMzdFLV9kV3E4RlJSNnE3Y1BabUUxcEhTZnBLZmFkWnZKNnNremV4Q0FQLTNheE1KOFMwMDEtMEhTMFZabkpoUks4bGNYUHlud1J1azg3cEhDY2pYZE1ZLWFSZTc2bkU1T0pmRVpPNlVRQ2Jxak9GR0FTem9sdHVQYW12SU5BZktyMWxLaHlsMEN4SDhmcl9fYzZ5SFdTdjc1QV8wT1BHZDJBd1Z1LWZrcWhmV0l2VmlpeVRDMUNXY3JlSlBFY2dWUXFYNjdmVGNHSVhqVjg4cmlxb2Y4V056THhweGNuX2lIVDZpVU1hV29nYUJyWUpIeklQZkNqMFdTZFJvN09kQXpRMUtneW0zNEtsakZrcnZZNHUwaUJlQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Smart Grid Award Finalist: Wattsmart Battery VPP Program",
+     "date": "2026-12-03",
+     "source": "POWER Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWFKbVBEc001SDVHNDEwWmstdFBvdkoxajZuR0xmT1lHeTNnLW1QRVlWOUJFYUNUamp0ZlQtZUhnSmlvTXloTGRvX2o0elNibkFIVFo4bE9hZFJmQ05pMUYyejZYYWJIWDZLSU1uWVM5ZjNXbDlCMF9WN0M1VW5oa294M0cwTmQ2?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Study Tour on Smart Grid Deployment in China",
+     "date": "2026-12-05",
+     "source": "ESCAP",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LSldyWlZDaDZCZHhOcEZWU3h5MThQN1doQTZBWmVNb3A0NnJ6d0otN2t1LXZiTzV0ckNVcXZUakV4TmcwT2hrdkJtaHMxeTJjZl92TkVrWVYwZklXQ0VBaDk4cFduSUV0Vzc1Z3hSalVrMkxNMnEwTGRpZkxteEE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Washington utility regulator weighs rising rates, clean energy mandates and grid reliability",
+     "date": "2026-11-29",
+     "source": "Nisqually Valley News",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTDF4VnBnYndXMThlZ1hjTmxkc3E5Z1pqT3REbmx5UVhvTEtnTGtXS1ZEXzdBMnNWWTNPdVFQcHNyOTMtXzc0VGJxZzlraVptWm9WRDhxclQ4cC04d0loeHZwZzNhU0pmUG9wcXhicUZzMXRWS29kakNKdG1GaC04YzUxR0VlQzZ6a2VfOEdiSGQtTy1Wd1BQVlRmbHNoUEN6Q1N3eUFka2tQSkppOU5DZElhbUNrWkEtRXhRWERpc2V0ZFJZU3ZGbzJVanhQZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "the-ev-charging-shift",
+   "title": "The EV Charging Shift",
+   "level": "now",
+   "goal": "Understand the transition from hardware sales to recurring service fees and grid arbitrage in EV charging.",
+   "themes": [
+    "evcharginginfrastructure",
+    "batterystoragesystems"
+   ],
+   "terms": [
+    "Recurring Revenue",
+    "Grid Arbitrage",
+    "Dynamic Pricing",
+    "Charging Networks",
+    "EV Adoption Rates",
+    "Load Management"
+   ],
+   "searches": [
+    "EV charging infrastructure recurring revenue models",
+    "dynamic pricing grid arbitrage strategies",
+    "charging network business model evolution 2024"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "Finally, heating and cooling systems in buildings can be controlled to store thermal energy in either the building's mass or dedicated thermal storage tanks. This thermal storage can provide load-shifting or even more complex ancillary services by increasing power consumption (ch",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "Applicability [ edit ]\n\nLCOE is an estimation of the cost of production of electricity and not the price of electricity . The price of electricity may be influenced by additional factors including markup and price controls .\n\nLCOE is commonly used for:\n\nFeasibility study decision",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "story",
+     "title": "LA’s Largest Non-Tesla EV Charging Station Opens With A Surprise: CHAdeMO Support",
+     "date": "2026-12-05",
+     "source": "InsideEVs",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTnFkdElpQ0tvbm5mZW5JT2kySFE0Zm1PUjdmZkVZRG01cC11OXdiQ0pMNV93SV9jdTJseEtDMDd1X1d3OHhRUmNUNl9EeFkzS0o1WnVJVkpNbkxpMU51N0FJUE5MNnlzY0poOE1uYmtNdUp5alBYZkJab3hvQ1BhbEg2ay1hLWNyeGJMMXAzNXZ5Zw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "XPENG to Build Australia's First Megawatt-Class Storage-Backed EV Charging Station",
+     "date": "2026-12-05",
+     "source": "Shanghai Metals Market",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc0JURFVvRS1wRTAtQ2dDclAyMXNhbjRHUWVCWkh2eTMxRlpfdTFwWWYxWEVZME1HUGFnMTRPSnlneS1JTXZfS3JoeW1EMHVoRm5pdEZpTHJ0cTlQNXZnNDdaMnhmc294WHdRblZQRkc3cG1BMGpDRDdwejZjczhpM1RhcmNHUXRGUVpIeElkdnRzeXRpS2hJTWJWVlppdVVhbnE1MWxFQlRSakVPZ2dGR0lrOW9nN2xKdV9pUlhUUF9FdnctTzNaZ3JSTDZHVW1fTVlYSUx2WWlPZzhKUENMSGpFTzlPYUtsX3NCdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Team Kentucky’s 17th Fast Charging Site Opens Through EV Charging Program",
+     "date": "2026-12-04",
+     "source": "Z93 Country",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41RGtMMEkwdkxqdGY5TnZucHlkMVdURXpjd1JOMnJSTGI4OWxDS01EUmtGVkNDNThSYV9UMXNQRzY4R1duaWYtWnB1cW51eU9xWllzd1N5R1pBdXRpdVQw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Engie Announces Development of Two Battery Energy Storage Systems Projects in Brazil",
+     "date": "2026-12-03",
+     "source": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ2xYbXVlWXEwZ1V3M3Q4aHRyaUVEVnBJTW0zd2tzV3BwaExxYjVCRkR1dTdXQmFUa2ZhUWhXa3I5LXBiSU4wQjZMelZabEJMV3dhcy16cmFHVHI5dm1vQmF2eEszU013U0NhWGNYYnJKbUhPSlBYNkhpdHhTc3RrWHJBY2Q1aVBQWXREdldPT1NZR1FrVXZFNkRTY3dfY2VRa2Q2eE1OamVoUXgtZUJWY1daMEsyMmFBcXgyYTFHQTczTVpxaS13V1pKTENRRFd4QzNB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "vc-due-diligence-checklist",
+   "title": "VC Due Diligence Checklist",
+   "level": "now",
+   "goal": "Synthesize technical and financial concepts into a framework for filtering viable climate-tech startups.",
+   "themes": [],
+   "terms": [
+    "Unit Economics",
+    "Path to Profitability",
+    "Technology Risk",
+    "Regulatory Moat",
+    "Market Timing",
+    "Valuation Multiples"
+   ],
+   "searches": [
+    "climate tech startup due diligence checklist 2024",
+    "evaluating battery startup unit economics",
+    "identifying green energy hype vs business model"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Grid energy storage - Wikipedia",
+     "cite": "[Grid energy storage - Wikipedia]",
+     "quote": "Electricity can be stored directly for a short time in capacitors, somewhat longer electrochemically in batteries , and much longer chemically (e.g. hydrogen), mechanically (e.g. pumped hydropower) or as heat. [ 12 ] The first pumped hydroelectricity was constructed at the end of",
+     "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+    },
+    {
+     "kind": "doc",
+     "title": "Levelized cost of electricity - Wikipedia",
+     "cite": "[Levelized cost of electricity - Wikipedia]",
+     "quote": "For a proposed generator with only the proposed nameplate capacity known, observed capacity factor data available for similar existing generators can be used to estimate the electrical energy generated for the proposed new generator.\n\nExpenditures [ edit ]\n\nInvestment expenditure",
+     "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_electricity"
+    },
+    {
+     "kind": "story",
+     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+     "date": "2026-12-04",
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lREduQVJaY3dxRkN2cklIVHJGMG12WmFKdEFSalJVcHQ5cUEyWUlXM2RPYVBXMnctd1Ftd2hjbUpRNVJmbkU0YjBGdUJCczNjbGstRWFKU2ZMRjYxaXJPSkdqYw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Study Tour on Smart Grid Deployment in China",
+     "date": "2026-12-05",
+     "source": "ESCAP",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LSldyWlZDaDZCZHhOcEZWU3h5MThQN1doQTZBWmVNb3A0NnJ6d0otN2t1LXZiTzV0ckNVcXZUakV4TmcwT2hrdkJtaHMxeTJjZl92TkVrWVYwZklXQ0VBaDk4cFduSUV0Vzc1Z3hSalVrMkxNMnEwTGRpZkxteEE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Energy Storage Systems Market: USD 575.57 Billion Opportunity by 2034 as Reliable Power Becomes a Strategic Asset, reports Maximize Market Research",
+     "date": "2026-12-03",
+     "source": "PR Newswire",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZTduaWNIZFkyejQ1WjhBWmFJVHJiZ25Oa2l2UUg4NUx1TUl4WWxLaEtUOVJ3OTdrenpjSWJCN1RHUk5FLUJ6MHAzd0xpYWFYc2hjVkJCcXlSa0thazlDVEdhQ0RHVjdvdEI5alhJb2hsbm1YX2xYaThHeUZGWlJuWkVqUEZEdWFwVUNTaTd0SGtZUWhFakE5VkVGbEp6SVE1S3ZIZ1NoM1ZoRk81STRzbEl4cW5NVE8tZWJiclAzdEc2YUV6dEo3cS1XMkhJeEtfRDJDdElIS3I0VC1xRzFUeXR0YUt1LUhWbDNVb29haWl3WnIxM1NRekRINlNJN2kyN0IwcHhGVmNiRHdHb25kaG9weVc5QWNhNkJfNklOSHVKRkNoZWpJUg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Battery Energy Storage Systems discussed at Kitsap community meeting",
+     "date": "2026-12-02",
+     "source": "Kitsap Daily News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0E0Qmg3VWlDU1BfOUFtLUVvdGQzOUg2bFZTaEk0UmR2QU0ta3l5TXAtVGlRellSby1vcmVleWlMMzNzY1JNVDdHcVZmRE05cWJyZ0VkdDRlTENSOGVTZXdaTmhaSVVub3lZSXdnazRHbTUwcVpiNjZQTVZOMVp0RTFhd09KMzVDNEV4WktrX190T1U4WHFYbDNlZVMwaXlYNVVTZTBLUjIxLXNZNl80V0RR?oc=5"
+    }
+   ]
+  }
+ ]
+}

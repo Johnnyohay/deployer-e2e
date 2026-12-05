@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "i-20261205-2026-12-05",
+    "t": "2026-12-05",
+    "what": "A deal structure that pairs a grid-forming flow battery operator with a 5G modem provider to sell 'autonomous substation' packages, leveraging the China study tour and Samsung SDI's US LFP shipments.",
+    "why": "The convergence of hardware supply chain maturation (US-made LFP) and software intelligence (5G modems for automation) creates a defensible moat against pure-play battery vendors who lack grid control capabilities.",
+    "sectors": [
+      "batterystoragesystems",
+      "gridmodernizationtransmi"
+    ],
+    "at": "2026-12-05"
+  },
+  {
+    "id": "i-20261205-2026-12-04",
+    "t": "2026-12-04",
+    "what": "Assess a carbon removal pitch by verifying if the project utilizes 'pipeline-free' direct air capture (DAC) for EOR, as demonstrated by Spiritus, rather than relying on traditional transport infrastructure.",
+    "why": "With IEA highlighting transmission bottlenecks in Uganda and India, projects that bypass the need for new grid or pipeline construction face significantly lower CAPEX and regulatory friction.",
+    "sectors": [
+      "carbonremovalsequestrati",
+      "energypolicyfinance"
+    ],
+    "at": "2026-12-05"
+  },
+  {
+    "id": "i-20261205-2026-12-03",
+    "t": "2026-12-03",
+    "what": "Structure a financing round for EV charging infrastructure that explicitly targets 'megawatt-class' stations backed by storage, citing XPeng's Australia project and the $97B market projection.",
+    "why": "The market is shifting from simple charging to integrated storage solutions; investors must verify if the target company has secured long-term LFP battery supply agreements before committing capital.",
+    "sectors": [
+      "evcharginginfrastructure",
+      "batterystoragesystems"
+    ],
+    "at": "2026-12-05"
+  }
+]
