@@ -1,0 +1,85 @@
+# Where the news comes from (RSS/Atom feeds and Google News searches)
+# Written by `deployer init` from your description; edit freely or open a "Change my setup" issue.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+feeds:
+  - name: Canary Media
+    url: https://www.canarymedia.com/rss.rss
+    tier: news
+  - name: Latitude Media
+    url: https://latitudemedia.com/feed/
+    tier: news
+  - name: Carbon Brief
+    url: https://www.carbonbrief.org/feed/
+    tier: research
+  - name: CleanTechnica
+    url: https://cleantechnica.com/feed/
+    tier: news
+  - name: McKinsey & Company (Energy)
+    url: https://www.mckinsey.com/rss
+    tier: research
+  - name: Climate Policy Initiative
+    url: https://climatepolicyinitiative.org/feed/
+    tier: research
+  - name: Energy Central
+    url: https://www.energycentral.com/rss/feed
+    tier: news
+  - name: Utility Dive
+    url: https://www.utilitydive.com/feeds/news/
+    tier: news
+  - name: Heatmap
+    googleNews: site:heatmap.co ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: news
+    lang: en-US
+  - name: Energy Vault
+    googleNews: site:energyvault.com ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: news
+    lang: en-US
+  - name: Bloomberg Green
+    googleNews: site:bloomberg.com ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: news
+    lang: en-US
+  - name: Reuters Energy
+    googleNews: site:reuters.com ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: news
+    lang: en-US
+  - name: The Climate Group
+    googleNews: site:theclimategroup.org ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: research
+    lang: en-US
+  - name: BloombergNEF
+    googleNews: site:bnef.com ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: research
+    lang: en-US
+  - name: Energy Intelligence
+    googleNews: site:energyintel.com ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: news
+    lang: en-US
+  - name: Grid Magazine
+    googleNews: site:gridmagazine.org ("lithium iron phosphate" OR "smart grid" OR "utility scale solar" OR "fast charging" OR "direct air capture" OR "Inflation Reduction Act")
+    tier: news
+    lang: en-US
+  - name: "Google News: Battery Storage Systems"
+    googleNews: '"lithium iron phosphate" OR "flow battery" OR "solid state" OR "grid storage" OR "energy storage systems"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Grid Modernization & Transmission"
+    googleNews: '"smart grid" OR "grid reliability" OR "transmission lines" OR HVDC OR inverter'
+    tier: news
+    lang: en-US
+  - name: "Google News: Renewable Generation"
+    googleNews: '"utility scale solar" OR "wind farm" OR "solar PV" OR "onshore wind" OR "offshore wind"'
+    tier: news
+    lang: en-US
+  - name: "Google News: EV Charging Infrastructure"
+    googleNews: '"fast charging" OR "DC fast charger" OR "Level 2 charging" OR "charging station" OR "fleet charging"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Carbon Removal & Sequestration"
+    googleNews: '"direct air capture" OR DAC OR "carbon credits" OR "CO2 removal" OR "negative emissions"'
+    tier: news
+    lang: en-US
+  - name: "Google News: Energy Policy & Finance"
+    googleNews: '"Inflation Reduction Act" OR IRA OR "IRA credits" OR 45Q OR 45V'
+    tier: news
+    lang: en-US

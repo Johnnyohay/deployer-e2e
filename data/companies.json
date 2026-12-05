@@ -1,0 +1,150 @@
+[
+  {
+    "id": "tesla",
+    "name": "Tesla",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "batterystoragesystems",
+      "evcharginginfrastructure"
+    ],
+    "about": "A leading manufacturer of electric vehicles and energy storage systems that has set industry standards for battery technology and grid integration.",
+    "aliases": [
+      "Tesla Inc.",
+      "TSLA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "nextera-energy",
+    "name": "NextEra Energy",
+    "kind": "infrastructureproject",
+    "type": "Infrastructure Project",
+    "sectors": [
+      "renewablegeneration",
+      "gridmodernizationtransmi"
+    ],
+    "about": "The world's largest generator of renewable energy from wind and solar, serving as a critical model for utility-scale infrastructure development.",
+    "aliases": [
+      "NextEra Energy Inc."
+    ],
+    "latest": ""
+  },
+  {
+    "id": "cop26",
+    "name": "COP26",
+    "kind": "policy",
+    "type": "Policy",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "about": "A major UN climate change conference that established the Glasgow Climate Pact, driving global policy shifts toward net-zero targets.",
+    "aliases": [
+      "COP26 Conference"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "inflation-reduction-act",
+    "name": "Inflation Reduction Act",
+    "kind": "regulation",
+    "type": "Regulation",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "about": "A US federal law providing substantial tax credits and subsidies that have fundamentally reshaped the economic viability of clean energy startups.",
+    "aliases": [
+      "IRA",
+      "US Clean Energy Law"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "lithium-iron-phosphate",
+    "name": "Lithium Iron Phosphate",
+    "kind": "technology",
+    "type": "Technology",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "about": "A dominant battery chemistry known for safety and cost-effectiveness, currently the primary technology powering most commercial EVs and stationary storage.",
+    "aliases": [
+      "LFP",
+      "LiFePO4"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "equinor",
+    "name": "Equinor",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "renewablegeneration",
+      "gridmodernizationtransmi"
+    ],
+    "about": "A Norwegian energy company transitioning from oil and gas to becoming a global leader in offshore wind and green hydrogen production.",
+    "aliases": [
+      "Equinor ASA"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "carbon-capture-utilization-and-storage",
+    "name": "Carbon Capture Utilization and Storage",
+    "kind": "technology",
+    "type": "Technology",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "about": "A suite of technologies designed to capture CO2 emissions from industrial processes or the atmosphere for storage, addressing a critical gap in climate solutions.",
+    "aliases": [
+      "CCUS",
+      "Direct Air Capture"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "green-climate-fund",
+    "name": "Green Climate Fund",
+    "kind": "fundinground",
+    "type": "Funding Round",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "about": "A global financing mechanism established to help developing countries finance low-carbon development projects and climate change adaptation.",
+    "aliases": [
+      "GCF"
+    ],
+    "latest": ""
+  },
+  {
+    "id": "gridscale-energy",
+    "name": "GridScale Energy",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "about": "A pioneering company that developed the world's first large-scale lithium-ion battery energy storage system, proving commercial viability for grid services.",
+    "aliases": [
+      "GridScale Inc."
+    ],
+    "latest": ""
+  },
+  {
+    "id": "california-cap-and-trade",
+    "name": "California Cap-and-Trade",
+    "kind": "regulation",
+    "type": "Regulation",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "about": "A market-based cap-and-trade program that has created a liquid carbon market, influencing pricing and investment strategies for emission-reduction technologies.",
+    "aliases": [
+      "California Cap-and-Trade Program",
+      "CBAT"
+    ],
+    "latest": ""
+  }
+]

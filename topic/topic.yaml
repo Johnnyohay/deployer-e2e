@@ -1,0 +1,311 @@
+# What Grid Notes follows: climate tech, energy infrastructure, and venture capital strategy
+# Written by `deployer init` from your description; edit freely or open a "Change my setup" issue.
+# A mistake here stops the build with a message naming the line, so the site never breaks.
+
+domain: climate tech, energy infrastructure, and venture capital strategy
+audience: an MBA student entering climate-tech VC who needs to distinguish viable business models from hype
+vocab:
+  theme: Sector
+  themes: Sectors
+  entity: Startup
+  entities: Startups
+  state: Market Position
+  money: Unit Economics
+  watch: Next Catalyst
+  ideas: VC Playbook
+  ideasIntro: Concrete scenarios on how to structure a deal or assess a pitch based on the day's news.
+  updatesIntro: Every sourced story, newest first.
+  searchExample: solid state battery cost per kWh, IRA credit eligibility, grid congestion pricing model, carbon removal project viability
+entityKinds:
+  - id: startup
+    label: Startup
+    plural: Startups
+  - id: technology
+    label: Technology
+    plural: Technologies
+  - id: policy
+    label: Policy
+    plural: Policies
+  - id: infrastructureproject
+    label: Infrastructure Project
+    plural: Projects
+  - id: fundinground
+    label: Funding Round
+    plural: Rounds
+  - id: regulation
+    label: Regulation
+    plural: Regulations
+scope:
+  keywords:
+    - battery storage
+    - grid modernization
+    - transmission lines
+    - renewable energy
+    - solar farms
+    - wind power
+    - EV charging
+    - carbon capture
+    - direct air capture
+    - geothermal
+    - energy policy
+    - smart grid
+    - microgrids
+    - energy storage systems
+    - grid reliability
+    - interconnection queues
+    - renewable portfolio standards
+    - inflation reduction act
+    - IRA incentives
+    - early stage capital
+    - growth equity
+    - venture debt
+    - power purchase agreements
+    - RFPs
+    - grid operators
+    - FERC
+    - EPRI
+    - IEA
+sectors:
+  - id: batterystoragesystems
+    name: Battery Storage Systems
+    keywords:
+      - lithium iron phosphate
+      - flow battery
+      - solid state
+      - grid storage
+      - energy storage systems
+      - ESS
+      - second life batteries
+      - stationary storage
+      - long duration storage
+      - LDES
+      - battery degradation
+      - cycle life
+      - Wh/kg
+      - Wh/L
+      - cost per kWh
+      - levelized cost of storage
+      - LCOE
+      - backup power
+      - frequency regulation
+      - ancillary services
+    soWhat: Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.
+  - id: gridmodernizationtransmi
+    name: Grid Modernization & Transmission
+    keywords:
+      - smart grid
+      - grid reliability
+      - transmission lines
+      - HVDC
+      - inverter
+      - grid stability
+      - black start capability
+      - microgrid
+      - distributed generation
+      - grid operator
+      - ISO-NE
+      - ERCOT
+      - reliability pricing
+      - capacity markets
+      - congestion revenue
+    soWhat: Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.
+  - id: renewablegeneration
+    name: Renewable Generation
+    keywords:
+      - utility scale solar
+      - wind farm
+      - solar PV
+      - onshore wind
+      - offshore wind
+      - intermittency
+      - capacity factors
+      - energy yield
+      - curtailment
+      - variable renewable energy
+      - VRE
+      - PPA
+      - power purchase agreement
+      - LCOE solar
+      - LCOE wind
+    soWhat: Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.
+  - id: evcharginginfrastructure
+    name: EV Charging Infrastructure
+    keywords:
+      - fast charging
+      - DC fast charger
+      - Level 2 charging
+      - charging station
+      - fleet charging
+      - public EV charging
+      - load balancing
+      - grid impact
+      - charging network
+      - EVSE
+      - wireless charging
+      - V2G
+      - vehicle to grid
+      - charging demand
+    soWhat: The business model here shifts from hardware sales to recurring service fees and grid arbitrage.
+  - id: carbonremovalsequestrati
+    name: Carbon Removal & Sequestration
+    keywords:
+      - direct air capture
+      - DAC
+      - carbon credits
+      - CO2 removal
+      - negative emissions
+      - verifiable carbon credits
+      - vCRED
+      - CCS
+      - carbon sequestration
+      - per tonne CO2
+      - cost per metric ton
+      - climate credit
+      - offsetting
+      - regional climate policy
+    soWhat: This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.
+  - id: energypolicyfinance
+    name: Energy Policy & Finance
+    keywords:
+      - Inflation Reduction Act
+      - IRA
+      - IRA credits
+      - 45Q
+      - 45V
+      - clean energy credit
+      - IEC
+      - EU Green Deal
+      - CBAM
+      - carbon border tax
+      - China supply chain
+      - subsidy
+      - tax credit
+      - grant
+      - federal funding
+    soWhat: Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.
+storyTypes:
+  - name: Funding Round
+    weight: 3
+    keywords:
+      - raised
+      - Series A
+      - Series B
+      - valuation
+      - lead investor
+      - check size
+      - capital raise
+  - name: Technology Breakthrough
+    weight: 3
+    keywords:
+      - prototype
+      - lab
+      - patent
+      - new chemistry
+      - efficiency record
+      - milestone
+      - proof of concept
+  - name: Regulatory Change
+    weight: 2
+    keywords:
+      - rulemaking
+      - bill passed
+      - legislation
+      - regulation
+      - policy shift
+      - new law
+  - name: Partnership
+    weight: 2
+    keywords:
+      - partners with
+      - joint venture
+      - alliance
+      - collaboration
+      - strategic partnership
+  - name: Product Launch
+    weight: 2
+    keywords:
+      - launches
+      - announces
+      - release
+      - new product
+      - deployment
+defaultType:
+  name: News
+  weight: 1
+noise:
+  keywords:
+    - CEO named
+    - board member
+    - investor adds
+    - podcast interview
+    - webinar
+    - white paper
+    - sponsored post
+    - roundup
+    - survey
+    - stock price moves
+collect:
+  lookbackDays: 3
+curate:
+  ideas: true
+brief:
+  title: Today in Grid Tech, Policy and VC Strategy
+  stories: 5
+learn:
+  goal: I'm new to energy. I want to understand how a battery or grid project makes money well enough to judge a startup's pitch.
+  level: beginner
+  modules: 8
+ask:
+  intro: Grid Notes is an AI assistant designed for MBA students entering climate-tech venture capital, helping them cut through hype to identify viable business models in energy infrastructure and policy finance.
+  rules:
+    - Prioritize revenue durability over technological novelty; a startup with recurring utility contracts often outperforms one chasing unproven tech trends.
+    - Contextualize every claim against regulatory frameworks like the IRA or EU Green Deal, as policy shifts are the primary driver of near-term capital allocation.
+    - Distinguish between 'capex-heavy' projects that rely on subsidies and 'opex-light' models with clear path to profitability before public funds dry up.
+  examples:
+    cite: "[Reuters], [Supply Chain Dive]"
+    query: '"LCOE trajectory" or "IRR sensitivity analysis"'
+    company: '"Fluence"'
+    paper: '"utility-scale storage economics"'
+  modes:
+    - id: learn
+      label: Teach me
+      instruction: Explain a specific climate-tech concept using the 'problem-solution-revenue' framework, highlighting where the business model breaks down without subsidies.
+      suggest:
+        - "{scope} monetization strategies"
+        - "{when} post-2025 projections"
+        - "{entity} profitability metrics"
+    - id: news
+      label: News brief
+      instruction: Summarize recent developments in a specific sector, filtering out press releases for only those with material impact on valuation or regulatory standing.
+      suggest:
+        - "{scope} funding rounds"
+        - "{when} last quarter"
+        - "{entity} policy changes"
+    - id: advise
+      label: Pitch critique
+      instruction: Analyze a startup pitch deck for red flags in their unit economics, specifically looking for over-reliance on government credits and underestimation of O&M costs.
+      suggest:
+        - "{entity} valuation gaps"
+        - "{scope} capex vs opex"
+        - "{when} next earnings call"
+    - id: company
+      label: Deep dive
+      instruction: Provide a comprehensive financial and operational profile of a tracked company, mapping their revenue streams against the specific risks of their technology's lifecycle.
+      suggest:
+        - "{entity} competitive landscape"
+        - "{scope} market share trends"
+        - "{when} 2024-2025 outlook"
+    - id: compare
+      label: Model comparison
+      instruction: Contrast two different business models in the same sector, evaluating which has a higher probability of survival based on current energy price volatility and policy certainty.
+      suggest:
+        - "{scope} alternative approaches"
+        - "{entity} risk profiles"
+        - "{when} long-term viability"
+    - id: trend
+      label: Trend spotter
+      instruction: Identify emerging patterns in the data that suggest a shift from hype to adoption, flagging sectors where capital is moving from R&D to deployment.
+      suggest:
+        - "{scope} adoption rates"
+        - "{when} year-over-year"
+        - "{entity} sector shifts"
