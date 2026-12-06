@@ -159,5 +159,19 @@
     "aliases": [],
     "latest": "2026-12-04: Samsung SDI ships first U.S.-made LFP batteries for energy storage systems",
     "addedAt": "2026-12-05T21:29:46.396Z"
+  },
+  {
+    "id": "electrification-technologies",
+    "name": "Electrification Technologies",
+    "kind": "technology",
+    "type": "Technology",
+    "sectors": [
+      "gridmodernizationtransmi",
+      "renewablegeneration"
+    ],
+    "about": "Encompasses technologies enabling the transition to electric mobility and electrified industrial processes, often integrated with smart grid capabilities for efficient energy distribution.",
+    "aliases": [],
+    "latest": "2026-12-06: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+    "addedAt": "2026-12-06T19:11:29.302Z"
   }
 ]

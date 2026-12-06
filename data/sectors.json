@@ -10,14 +10,14 @@
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "The US passed a massive permitting reform bill that positioned transmission lines as the primary beneficiary, while India is deploying 1,150 kV lines to reduce bulk transfer costs. Simultaneously, the IEA identified a US$1.4 billion financing gap for Uganda's 11 priority lines, and private capital is mobilizing for Zambia-DRC projects. In North America, AEMO warns delayed renewable projects threaten grid reliability, prompting Google to partner with power companies on transmission infrastructure.",
-    "money": "Revenue models rely heavily on reducing bulk transfer costs through high-voltage DC lines and leveraging AI from partners like NVIDIA and SEW.AI for grid reliability. Business viability is increasingly tied to navigating complex permitting reforms that accelerate deployment while managing land-use conflicts with farmers in regions like Canada and Angola.",
-    "watch": "The next catalyst will be the execution of cross-border private capital deals in Zambia-DRC and Uganda, alongside the commercialization of AI-driven management software integrated with smart meters to solve reliability warnings issued by AEMO.",
-    "briefedAt": "2026-12-05T21:20:49.870Z"
+    "state": "The US permitting reform bill passed, positioning transmission lines as the primary beneficiary despite ongoing opposition in Angola regarding land use and health concerns. India is deploying 1,150 kV lines to reduce bulk transfer costs, while the IEA identifies a US$1.4 billion financing gap for Uganda's 11 priority lines, with private capital moving toward Zambia-DRC projects. Globally, Saudi Arabia hosts Smart Grid 2026 and China is advancing deployment, though AEMO warns delayed renewable projects threaten grid reliability in North America.",
+    "money": "Revenue models depend on reducing bulk transfer costs via high-voltage DC lines and selling AI-driven management software that integrates smart meters to solve reliability warnings. Key players like NVIDIA and SEW.AI are targeting utility customer service and grid reliability through these software integrations, while ETFs tracking electrification technologies show strong trading volume.",
+    "watch": "The execution of cross-border private capital deals for Zambia-DRC and Uganda lines remains the primary catalyst, alongside overcoming local opposition to transmission projects in Angola. Commercialization of AI-integrated smart metering software to directly address AEMO reliability warnings will also drive market movement.",
+    "briefedAt": "2026-12-06T19:08:16.782Z"
   },
   {
     "id": "renewablegeneration",
-    "heat": 1
+    "heat": 4
   },
   {
     "id": "evcharginginfrastructure",

@@ -1,5 +1,111 @@
 [
   {
+    "id": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s",
+    "d": "2026-12-06",
+    "title": "Keralam power crisis: Four battery energy storage systems to be ready only by March 2027",
+    "body": "Keralam power crisis: Four battery energy storage systems to be ready only by March 2027",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Hindu",
+      "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMS12RGtrRkowR0lQa08xOEN6UC1PVHhvQ0lOU0JLYlo1YzBndjdXdDNhNGh2MmlwYXVwMUx1YjBGUjJTdVlJN0hMQ2JneTk4T1RhWHktYTZZTXl5NFlwbXJkR1l4VTB4OHJsak9GVzlqVlE2ZUlxM2U0a2NHWmdvT3BsamRkOF9ZOXlsTWVzUl91TTdhdkdsUHhiMS1UT1RTbm5WWDdfS2hCM0htNExqeWVFbVJFb2hFSEVQbmxtZkRFeGNJbjA3SXI2U25yaVZrSmtKdE5SczJPS18wQ0JwTVp3ZS0yXzE30gHvAUFVX3lxTE9GcTVRcnEyaWkzS0dSTEctWURCUVoxZXJDT3BoVVpVdVFrZmpKaEV4WnZJRThGNlJMczk4b1JPVm01Zm5ROGJvT2FKOUlfUDJ6aDBVb214TktqcHdKSktvV0l4WFRSdUphNUg1Z1pGNWZoVnRhSHBISzhseEhPQjZ4SGl4WFpIQ1BGWFlmcmxNbm5XWlVVdEY3T0FacFRhWDE4cTc1ZFBCaUNvRWlqRzIzSmNNajc3bk1mUXA5d0VFSHQ2X3ltdEkzc3VkR0wxVWJONEZRcTJ2TWFUSW5uczFraDhNVFNtYlhoVFF6RXJF?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-moldova-is-studying-the-czech-republic-s-experienc",
+    "d": "2026-12-06",
+    "title": "Moldova is studying the Czech Republic’s experience in developing energy storage systems",
+    "body": "Moldova is studying the Czech Republic’s experience in developing energy storage systems",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "logos-pres.md",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjdjc0ZjOGhkUDJzWkIxRy1CSkVURHBXRG4ybHYyTFRwVXp1NENZaUZDQ3ZYbm5jTXNKVHkyVV9zUC0wQjFTb1pyZzhFZUh1WFFrN3ExdHI2U2FHZjNwNUFGS3Q2eW15TFZVQ0F1RWdnVWhmVEh4M1ZHZEdtaUJCTXhHdFM5Q0xaYWpFbXpZc2ZmYzAxdjF6dzBwbzI2WlJJVUxYNzdSdHBud0hLTmdWSmQ4azU1b1NoTlE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-xtrackers-electrification-technologies-smart-grid-",
+    "d": "2026-12-06",
+    "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+    "body": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Electrification Technologies",
+      "Grid"
+    ],
+    "src": {
+      "t": "Yahoo! Finance Canada",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40TUVMSjVLV21iMGFsYzNDOXdEYWJ1UWE5bndqZHJ4ckwxVWN6S2N6MThOc1F3TWJCNl9oMUkzYzd4ZzhnYVZjOTZ5em9PMnk5Q3F0WUJCNlVlc2lMY09hOQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
+    "auto": true,
+    "orgs": [
+      "Electrification Technologies",
+      "Grid"
+    ]
+  },
+  {
+    "id": "u-20261206-rooftop-solar-in-india-why-discoms-need-smart-grid",
+    "d": "2026-12-06",
+    "title": "Rooftop Solar in India: Why Discoms Need Smart Grid Software",
+    "body": "Rooftop Solar in India: Why Discoms Need Smart Grid Software",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Vajiram & Ravi",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aRnl6bWllaWtLa0tnRHBZdUJRRi1oVlVXUlZHb1FRTDRiallLSENiRmNDbHZjZ2dfbWdUYXVQbDJwY19XMDRtWmZUcExOdEYzbktmTnU3V3BWejRLdkt1TnktNlhtRTJJeDYwbW9iNzRwdzZi?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-china-s-installed-offshore-wind-power-capacity-hit",
+    "d": "2026-12-06",
+    "title": "China's installed offshore wind power capacity hits 51.27 gigawatts, leading the world",
+    "body": "China's installed offshore wind power capacity hits 51.27 gigawatts, leading the world",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Global Times",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tS0tvRmZMTThCYU9vRVptM1RyZVMyaDhuLTVSczdFVDlFNVBWY0JfaDhkS0dNZmpveXdRR3QyYnhBdkVNbGVGTTl6d0wyMVE2bXlMTWVsNkVlYXlhX2hndFFR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261205-study-tour-on-smart-grid-deployment-in-china",
     "d": "2026-12-05",
     "title": "Study Tour on Smart Grid Deployment in China",
@@ -78,6 +184,50 @@
       "q": "news"
     },
     "addedAt": "2026-12-05T21:19:39.643Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-opposition-to-maribell-and-beci-transmission-lines",
+    "d": "2026-12-05",
+    "title": "Opposition to MariBell and BECI transmission lines continues despite passage of federal law that expands oversight",
+    "body": "Opposition to MariBell and BECI transmission lines continues despite passage of federal law that expands oversight",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "MariBell"
+    ],
+    "src": {
+      "t": "VernonReporter",
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY1ZOd1hzVmYxWFVaZi1icWpSQU1YY3AxRURfWnhHQ3hkZEZpeThmTUFHcHZrX05idzg1VkNXQXhodFQtYmdFVzdjMkh0aWN0YUhtOXA3bEwyUjViUVoxQWtTQlNRME5ieG44X1VVSWxScEFMZmxMN29TMGxtOWg3VmV2RUtkMXh3TE9nYUJNN3NsN3ZoU2pER2dOUWpHOGd5UDd4MDJfd0lmSFVyVkFUN1ZiMGpyaVhpWS1DRW9lbUV4OGhDck03R0NFS0luLU14XzVvSUwwOUNudw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
+    "auto": true,
+    "orgs": [
+      "MariBell"
+    ]
+  },
+  {
+    "id": "u-20261205-saudi-arabia-smart-grid-2026-sasg26",
+    "d": "2026-12-05",
+    "title": "Saudi Arabia Smart Grid 2026 (SASG26)",
+    "body": "Saudi Arabia Smart Grid 2026 (SASG26)",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Hitachi Energy",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3NoMy1fNDNYMzJTajkxeUdoRnE1SHNaUnpPeUcweEE1dEpTb3o5ellPMWVPTFp3VXJPUHdUU2hIRlFOc3Q0YlZDWVpZMmMyQ1l2WWUyTEN1emZkajUwazRQa05BY3hRTXBfRWE2WHNBS1ZhSGhJNzc1RE5vWjVfMVY2bGZPQUVFd2NlNUhyVDVsVnFud1ltcVFqTEFkQzJtZWtxUnZ6M0FwdUZoNmVnZVpFVEtPdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
     "auto": true,
     "orgs": []
   },
@@ -495,6 +645,26 @@
       "q": "news"
     },
     "addedAt": "2026-12-05T21:19:39.643Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-project-watch-new-vinfast-ev-charging-station-now-",
+    "d": "2026-12-03",
+    "title": "PROJECT WATCH: New Vinfast EV Charging Station now rising in Cagayan de Oro",
+    "body": "PROJECT WATCH: New Vinfast EV Charging Station now rising in Cagayan de Oro",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "PROGRESS WATCH: Metro Cagayan de Oro and Northern Mindanao -",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYnM2ZWwyWV9mTE82czl3YkFraHhEcDZHX2RXTUZaRHh0ZUUtS0VuOXNLZXIyR0h1MDVBTjBSQkNEdGNibnBXdk9LcjctVE5EOXRpS2FiWVgweU5VY3hDN1R1WENJdWRMTlJoakRFR0p6N1hKU0JCNVJGUDdVQXhXeWx1TFF0ZUJFZTJwaHN6SEhhMDlUblZzX05CeTl1VVFLc3RQUG9RZEY1cUxaZE1z?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T19:06:14.745Z",
     "auto": true,
     "orgs": []
   },

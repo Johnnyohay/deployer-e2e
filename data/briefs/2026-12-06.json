@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "8 new stories since the last brief. The busiest areas: grid modernization & transmission and battery storage systems.",
+  "stories": [
+    {
+      "tag": "Battery Storage Systems",
+      "h": "Keralam power crisis: Four battery energy storage systems to be ready only by March 2027",
+      "what": "Keralam power crisis: Four battery energy storage systems to be ready only by March 2027",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+      "what": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261206-xtrackers-electrification-technologies-smart-grid-"
+    },
+    {
+      "tag": "Renewable Generation",
+      "h": "China's installed offshore wind power capacity hits 51.27 gigawatts, leading the world",
+      "what": "China's installed offshore wind power capacity hits 51.27 gigawatts, leading the world",
+      "you": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+      "ref": "u-20261206-china-s-installed-offshore-wind-power-capacity-hit"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "PROJECT WATCH: New Vinfast EV Charging Station now rising in Cagayan de Oro",
+      "what": "PROJECT WATCH: New Vinfast EV Charging Station now rising in Cagayan de Oro",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261203-project-watch-new-vinfast-ev-charging-station-now-"
+    }
+  ],
+  "watch": {
+    "h": "Nothing scheduled",
+    "why": ""
+  },
+  "idea": {
+    "h": "2026-12-05",
+    "why": "A deal structure that pairs a grid-forming flow battery operator with a 5G modem provider to sell 'autonomous substation' packages, leveraging the China study tour and Samsung SDI's US LFP shipments. The convergence of hardware supply chain maturation (US-made LFP) and software intelligence (5G modems for automation) creates a defensible moat against pure-play battery vendors who lack grid control capabilities."
+  },
+  "auto": true
+}

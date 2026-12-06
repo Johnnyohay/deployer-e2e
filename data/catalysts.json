@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "c-20270315-keralam-power-crisis-four-battery-energy-storage-s",
+    "d": "2027-03-15",
+    "approx": false,
+    "title": "Keralam power crisis: Four battery energy storage systems to be ready",
+    "why": "Four battery energy storage systems are mandated to be operational by March 2027 to address the Keralam power crisis.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s"
+  },
+  {
+    "id": "c-20311231-ev-charging-station-market-reaches-us-97-53-bn",
+    "d": "2031-12-31",
+    "approx": true,
+    "title": "EV Charging Station Market reaches US$ 97.53 Bn",
+    "why": "A new report projects the global EV charging station market will reach $97.53 billion by 2031, growing at a 19.5% CAGR.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261204-ev-charging-station-market-to-reach-us-97-53-bn-by"
+  },
+  {
+    "id": "c-20341231-energy-storage-systems-market-reaches-usd-575-57-b",
+    "d": "2034-12-31",
+    "approx": true,
+    "title": "Energy Storage Systems Market reaches USD 575.57 Billion",
+    "why": "Market research reports a USD 575.57 billion opportunity for energy storage systems by 2034 as reliable power becomes a strategic asset.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261203-energy-storage-systems-market-usd-575-57-billion-o"
+  }
+]
