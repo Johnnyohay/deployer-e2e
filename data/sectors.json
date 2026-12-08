@@ -2,26 +2,26 @@
   {
     "id": "batterystoragesystems",
     "heat": 5,
-    "state": "In late 2026, the global battery storage market is projected to reach USD 575.57 billion by 2034 and USD 102.69 billion by 2035, driven by renewable integration, data center demand, and new megafactories. Commercial deployment continues globally with China connecting a 100 MW/400 MWh grid-forming vanadium flow battery plant, Samsung SDI shipping first U.S.-made LFP systems, and Sigenergy deploying utility-scale projects in Germany. However, market expansion faces operational hurdles such as Brazil's first auction being suspended due to trading platform failures, while regulatory frameworks evolve with the ERC clearing NGCP ownership and issuing new rules for the Philippines.",
+    "state": "By late 2026, the global battery storage market is projected to reach USD 575.57 billion by 2034 and USD 102.69 billion by 2035, driven by renewable integration, data center demand, and new megafactories. Commercial deployment continues globally with China connecting a 100 MW/400 MWh grid-forming vanadium flow battery plant, Samsung SDI shipping first U.S.-made LFP systems, and Sigenergy deploying utility-scale projects in Germany. However, market expansion faces operational hurdles such as Brazil's first auction being suspended due to trading platform failures, while regulatory frameworks evolve with the ERC clearing NGCP ownership and issuing new rules for the Philippines.",
     "money": "Unit economics are shifting from pure CAPEX competition to value-based models where reliability is a strategic asset rather than a commodity. Projects like Samsung SDI's U.S. LFP systems aim to reduce supply chain costs, while grid-forming technologies offer distinct value propositions for unstable grids compared to standard inverters. The economic case relies heavily on securing long-term power purchase agreements and navigating complex regional regulations that can delay revenue recognition.",
     "watch": "The next catalysts will be the successful completion of Brazil's suspended auction to test market liquidity and the finalization of ERC's new rules in the Philippines, which could unlock significant Southeast Asian capacity. Additionally, the commercial viability of Korea's homegrown flow battery technology entering Japan's competitive energy storage market will serve as a key indicator for long-duration storage economics.",
-    "briefedAt": "2026-12-08T00:27:03.905Z"
+    "briefedAt": "2026-12-08T22:23:38.903Z"
   },
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "The US permitting reform bill passed, positioning transmission lines as the primary beneficiary despite ongoing opposition in Angola regarding land use and health concerns. India is deploying 1,150 kV lines to reduce bulk transfer costs, while the IEA identifies a US$1.4 billion financing gap for Uganda's 11 priority lines, with private capital moving toward Zambia-DRC projects. Globally, Saudi Arabia hosts Smart Grid 2026 and China is advancing deployment, though AEMO warns delayed renewable projects threaten grid reliability in North America.",
-    "money": "Revenue models depend on reducing bulk transfer costs via high-voltage DC lines and selling AI-driven management software that integrates smart meters to solve reliability warnings. Key players like NVIDIA and SEW.AI are targeting utility customer service and grid reliability through these software integrations, while ETFs tracking electrification technologies show strong trading volume.",
+    "state": "The US permitting reform bill passed, yet opposition to MariBell and BECI transmission lines persists despite federal oversight expansion. India is deploying 1,150 kV lines to cut bulk transfer costs, while the IEA highlights a US$1.4 billion financing gap for Uganda's grid expansion. Simultaneously, power players are uniting on reliability amid soaring demand, with Saudi Arabia hosting Smart Grid 2026 and China advancing deployment, though AEMO warns delayed renewable projects threaten North American grid stability.",
+    "money": "Revenue models rely on reducing bulk transfer costs via high-voltage DC lines and selling AI-driven management software that integrates smart meters to solve reliability warnings. Key players like NVIDIA and SEW.AI are targeting utility customer service and grid reliability through these software integrations, while ETFs tracking electrification technologies show strong trading volume.",
     "watch": "The execution of cross-border private capital deals for Zambia-DRC and Uganda lines remains the primary catalyst, alongside overcoming local opposition to transmission projects in Angola. Commercialization of AI-integrated smart metering software to directly address AEMO reliability warnings will also drive market movement.",
-    "briefedAt": "2026-12-06T19:08:16.782Z"
+    "briefedAt": "2026-12-08T22:17:22.854Z"
   },
   {
     "id": "renewablegeneration",
     "heat": 5,
-    "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, surpassing 50 GW and accounting for over half of the world's total offshore wind power.",
-    "money": "Unit economics remain unproven at scale; while China has deployed massive capacity, there is no data on whether these projects are generating sufficient revenue to cover their high capital expenditures.",
-    "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers to confirm if the sector can sustain itself without subsidies.",
-    "briefedAt": "2026-12-08T00:24:18.490Z"
+    "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, surpassing the 50 GW milestone and accounting for over half of the world's total offshore wind power. A separate 102-MW wind farm project advanced in Romania during the same period, demonstrating global expansion beyond China. Despite this massive deployment, unit economics remain unproven at scale as there is no data confirming whether these projects generate sufficient revenue to cover their high capital expenditures.",
+    "money": "Unit economics are currently unverified because no independent data exists on whether these large-scale projects generate enough revenue to cover their high capital expenditures. The sector's viability hinges on proving that the massive capacity deployed, particularly in China, can sustain itself without ongoing subsidies.",
+    "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers. Confirmation of whether these projects can sustain themselves without subsidies will determine if the sector has a viable business model.",
+    "briefedAt": "2026-12-08T22:18:04.870Z"
   },
   {
     "id": "evcharginginfrastructure",

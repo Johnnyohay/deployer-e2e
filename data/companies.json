@@ -185,7 +185,7 @@
     ],
     "about": "Systems for storing electrical energy to balance grid load and provide backup power.",
     "aliases": [],
-    "latest": "2026-12-07: Altarea, mcel.energy Launch JV For Battery Energy Storage Systems",
+    "latest": "2026-12-08: Battery Energy Storage Systems: How They Work and What Do They Mean for Loudoun?",
     "addedAt": "2026-12-08T00:28:19.534Z"
   },
   {
@@ -201,5 +201,31 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-08T00:28:19.534Z"
+  },
+  {
+    "id": "first-trust-nasdaq-clean-edge-smart-grid-infrastru",
+    "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+    "kind": "fundinground",
+    "type": "Funding Round",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "about": "ETF focused on smart grid infrastructure and clean energy technology sectors.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-08T22:24:03.021Z"
+  },
+  {
+    "id": "xtrackers-electrification-technologies-smart-grid-",
+    "name": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF",
+    "kind": "fundinground",
+    "type": "Funding Round",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "about": "ETF targeting electrification technologies and smart grid development.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-08T22:24:03.021Z"
   }
 ]

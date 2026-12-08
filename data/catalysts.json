@@ -1,5 +1,258 @@
 [
   {
+    "id": "c-20261215-sri-lanka-cabinet-to-approve-25-energy-storage-sys",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Sri Lanka Cabinet to approve 25 energy storage systems of 600 MWh",
+    "why": "Approval marks a significant step in expanding regional energy storage capacity.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261208-sri-lanka-cabinet-to-approve-25-energy-storage-sys"
+  },
+  {
+    "id": "c-20261215-chaucer-launches-specialist-insurance-consortium-f",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Chaucer launches specialist insurance consortium for energy storage systems",
+    "why": "New insurance product addresses risk management needs for the growing battery storage market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261207-chaucer-launches-specialist-insurance-consortium-f"
+  },
+  {
+    "id": "c-20261215-altarea-and-mcel-energy-launch-jv-for-battery-ener",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Altarea and mcel.energy launch JV for battery energy storage systems",
+    "why": "Joint venture signals increased private sector investment in large-scale battery deployment.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261207-altarea-mcel-energy-launch-jv-for-battery-energy-s"
+  },
+  {
+    "id": "c-20261215-first-trust-nasdaq-clean-edge-smart-grid-infrastru",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) stock price update",
+    "why": "Market data reflects investor interest in smart grid infrastructure assets.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261208-first-trust-nasdaq-clean-edge-smart-grid-infrastru"
+  },
+  {
+    "id": "c-20261215-first-trust-nasdaq-smart-grid-etf-grid-stock-price",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "First Trust NASDAQ Smart Grid ETF (GRID) stock price update",
+    "why": "Continued market activity indicates sustained focus on grid modernization themes.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261206-first-trust-nasdaq-smart-grid-etf-grid-stock-price"
+  },
+  {
+    "id": "c-20261215-xtrackers-electrification-technologies-smart-grid-",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF income statement",
+    "why": "Financial reporting provides insight into the performance of smart grid investment vehicles.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261207-xtrackers-electrification-technologies-smart-grid-"
+  },
+  {
+    "id": "c-20261215-solactive-smart-grid-performance-index-seasonal-re",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Solactive Smart Grid Performance-Index seasonal returns chart",
+    "why": "Performance data helps investors assess the viability of smart grid index funds.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261207-solactive-smart-grid-performance-index-de000a1cq8g"
+  },
+  {
+    "id": "c-20261215-duke-energy-highlights-investments-in-grid-reliabi",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Duke Energy highlights investments in grid reliability after summer storms",
+    "why": "Emphasizes the critical need for infrastructure upgrades to maintain power supply during extreme weather.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261208-it-can-save-a-lot-of-time-duke-energy-highlights-i"
+  },
+  {
+    "id": "c-20261215-china-expands-offshore-wind-power-capacity-beyond-",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "China Expands Offshore Wind Power Capacity Beyond 50 Gigawatts",
+    "why": "Milestone achievement highlights China's dominance in renewable generation infrastructure.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261207-china-expands-offshore-wind-power-capacity-beyond-"
+  },
+  {
+    "id": "c-20261215-china-s-offshore-wind-power-capacity-smashes-throu",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "China's Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
+    "why": "Confirms China has surpassed half of the world's total offshore wind capacity.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261207-china-s-offshore-wind-power-capacity-smashes-throu"
+  },
+  {
+    "id": "c-20261215-china-now-has-over-half-of-world-s-offshore-wind-p",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "China Now Has Over Half of World's Offshore Wind Power Capacity",
+    "why": "Reinforces the global shift towards offshore wind as a primary renewable source.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261207-china-now-has-over-half-of-world-s-offshore-wind-p"
+  },
+  {
+    "id": "c-20261215-big-mega-renewable-energy-advances-102-mw-romanian",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "BIG MEGA Renewable Energy advances 102-MW Romanian wind farm",
+    "why": "Project progress demonstrates continued development of renewable generation assets in Europe.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261208-big-mega-renewable-energy-advances-102-mw-romanian"
+  },
+  {
+    "id": "c-20261215-ai-smart-grid-in-australia-how-artificial-intellig",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "AI Smart Grid in Australia: How Artificial Intelligence Is Reshaping Electricity",
+    "why": "Demonstrates the integration of AI into grid management for improved efficiency and reliability.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261208-ai-smart-grid-in-australia-how-artificial-intellig"
+  },
+  {
+    "id": "c-20261215-chester-energy-team-eyes-ev-charging-station-munic",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Chester Energy Team Eyes EV Charging Station, Municipal Energy Upgrades With $16,667 Climate Award",
+    "why": "Award recognition highlights community-level efforts in EV infrastructure and grid resilience.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261207-chester-energy-team-eyes-ev-charging-station-munic"
+  },
+  {
+    "id": "c-20261215-xpeng-plans-australia-s-first-1000kw-ev-charging-s",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "XPENG Plans Australia's First 1000kW EV Charging Station",
+    "why": "Plans for high-power charging infrastructure support the growth of electric vehicle adoption.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261207-xpeng-plans-australia-s-first-1000kw-ev-charging-s"
+  },
+  {
+    "id": "c-20261215-mega-nirman-updates-ev-charging-station-progress-f",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Mega Nirman updates EV charging station progress for Agra, Shahabad",
+    "why": "Ongoing construction reflects expansion of EV infrastructure in India.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261208-mega-nirman-updates-ev-charging-station-progress-f"
+  },
+  {
+    "id": "c-20261215-canton-area-getting-another-ev-charging-station-fr",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Canton area getting another EV charging station from ODOT",
+    "why": "Continued investment in local EV infrastructure supports regional transportation electrification goals.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261208-canton-area-getting-another-ev-charging-station-fr"
+  },
+  {
+    "id": "c-20261215-pm-comments-on-connecting-armenian-azerbaijani-and",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "PM comments on connecting Armenian, Azerbaijani and Turkish power transmission lines",
+    "why": "Interconnection projects aim to enhance regional energy security and grid stability.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261208-pm-comments-on-connecting-armenian-azerbaijani-and"
+  },
+  {
+    "id": "c-20261215-armenian-pm-design-work-commissioned-for-railway-r",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Armenian PM: Design work commissioned for railway, road and power transmission lines under TRIPP project",
+    "why": "Commissioned design work indicates progress on major cross-border infrastructure initiatives.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261208-armenian-pm-design-work-commissioned-for-railway-r"
+  },
+  {
+    "id": "c-20261215-pashinyan-discusses-interconnection-of-power-trans",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Pashinyan discusses interconnection of power transmission lines between Armenia, Azerbaijan and Türkiye",
+    "why": "Discussions focus on technical and regulatory aspects of expanding regional power grids.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261208-pashinyan-discusses-interconnection-of-power-trans"
+  },
+  {
+    "id": "c-20261215-egypt-japan-s-fuji-electric-discuss-local-manufact",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Egypt, Japan's Fuji Electric discuss local manufacturing of energy storage systems",
+    "why": "Talks on local manufacturing could reduce import dependencies and boost regional battery capacity.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261207-egypt-japan-s-fuji-electric-discuss-local-manufact"
+  },
+  {
+    "id": "c-20261215-power-players-unite-on-grid-reliability-amid-soari",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Power players unite on grid reliability amid soaring electricity demand",
+    "why": "Collaboration addresses critical challenges in maintaining grid stability during peak load periods.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261205-power-players-unite-on-grid-reliability-amid-soari"
+  },
+  {
+    "id": "c-20261215-direct-air-capture-mit-climate-portal",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Direct Air Capture (MIT Climate Portal)",
+    "why": "Information on this technology is relevant for carbon removal and sequestration strategies.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261207-direct-air-capture"
+  },
+  {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",
     "d": "2027-03-01",
     "approx": true,

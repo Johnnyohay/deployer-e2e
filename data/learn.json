@@ -44,6 +44,13 @@
     },
     {
      "kind": "story",
+     "title": "BIG MEGA Renewable Energy advances 102-MW Romanian wind farm",
+     "date": "2026-12-08",
+     "source": "Renewables Now",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1ZQSXhLQzczQlhMc3oyUnJfamU1TThwNU5fRnhGMXFaR3BxZ1daY002d3hhQUYwUGtIRERmX1FiSUlOOXRJVE83LWFhYm84cmprZEpSMjVXbjBTRzJiTHVHbWpoTWlKSEJIMk5xSEg2T2tGdklld0QxU2hSYU1ERFBUVHZFWU94aGI0MlpLYVktU3QwNlhSa2VjQ3RjMkZOV3c?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "China Expands Offshore Wind Power Capacity Beyond 50 Gigawatts",
      "date": "2026-12-07",
      "source": "Bloomberg.com",
@@ -58,17 +65,10 @@
     },
     {
      "kind": "story",
-     "title": "China Now Has Over Half of World’s Offshore Wind Power Capacity",
+     "title": "China Holds Over Half of Global Offshore Wind Power Capacity: Cost Breakdown Behind 51.27 Million Kilowatts",
      "date": "2026-12-07",
-     "source": "Yicai Global",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1d1UjJOeFhPYkdOU093cDJjT1paSFJZa2pZWXpINm9RMHpkcUg2NmFuMGpaSldHYTNTeW1za0d5YkEzNVl3RDFzMTNhbC1qRVk1THpSbmhNN245VldRRGU5dlB2NXZFLWlwcFFPckNONW04QXNtRXhEQVFFZ3dTdHR5ekxydHZjcG9pX1Y3UEFyNjM5aEZxcmlwSzd2UkgydV9jRG5XaWhYNlJOb08wNmk3QTc?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "County sees offshore wind as viable renewable energy source | Your Turn",
-     "date": "2026-12-06",
-     "source": "Ventura County Star",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWkxYVUt0MnpFLVNLcFZPRU9SWklQcUlWN3BkaVkzbl9IMF9EckNVdWNIRjViSV81ZjFtNzdiN3FOMmVEOWU0TWsyZU9QYk95ZkxlUDE1eGNWUmJQS3lkckJTQk5SVjJ2Rk1YbFRlT3FTdnhkS3Y0OE14SlRhVGF2TVh0UHJMWHR4SHlBNXg3NGwwMFYzZkZnVnN5b1BzUFBucUJMcTRzTlZ6V0NxR1BZZmwtMWxRZGlXVjEyVXhzaVhoX1p1M0ZoTXh5b1lKdVh1NVNGdW5tamk?oc=5"
+     "source": "36Kr",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0dXVxOWhUWDA1ZkExQnJXV3V5T1had1pwazBDVXY0eGZ5Q0wzTVE1ajF0b0V5WXpJcEt1a3JFdTdhSmxDc2RxdTM0S08tOXNCWmtr?oc=5"
     }
    ],
    "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost per unit of electricity over a plant's lifetime, including capital and fuel. However, LCOE alone is insufficient because it ignores time effects like intermittency, where renewable sources do not generate power when needed. Dispatchability refers to the ability to ramp up or down quickly to match demand swings.\n\nWithout dispatchability, energy cannot be sold at peak prices. The energy efficiency gap exists because policies focus on supply-side generation while ignoring demand-side conservation [13]. This gap suggests we must consider load-shifting strategies alongside building new plants.\n\nThermal storage allows buildings to charge during off-peak times and discharge during expensive peaks, adding value beyond simple generation [66]. We also need Levelized Avoided Cost (LACE), which measures savings from not having to build new capacity [14]. Recent WTO reports on US tax credits highlight how policy incentives drive these economic decisions [World Trade Organization].",
@@ -132,24 +132,24 @@
     },
     {
      "kind": "story",
-     "title": "Chaucer launches specialist insurance consortium for energy storage systems",
-     "date": "2026-12-07",
-     "source": "Reinsurance News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHVxWTN1TnBzcDJ6YXBDdDh1X2tLdWxFZTdLZEY4SU5vcFhwcnJIS08ya0hsVDRXS1hwTlMtbG1qdUQ5UjBPekVYdThtRlFPQ1hmV2VrYWZBWUVFbkE3TXdxUHNIdEVrRHpFTkZtck5peHNJbUdUbHJSWWF5Uk81RlRjQ2JpZVhIcEJnZkxkN0t3VHFvR3MtSmJIN2dWNFlCUFFSM2RMVEU?oc=5"
+     "title": "Battery Energy Storage Systems: How They Work and What Do They Mean for Loudoun?",
+     "date": "2026-12-08",
+     "source": "LoudounNow.com",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTU9HakpPZGMwMjNRaVdDRHFRMTFYVFp4NFM1bTh4dlFxQVM5UHpFYjFMUDdXSzhiUXYwLURiYUJ2ZzNDRm9vNFJpQkduTHN5ekpIajU4MUdqZUZJa3djVk9YNllRbnh1U3FYX25CdlcyWXRVVmgxQVI3YWlKWUs2NFNVTXlCZlhoODFvN3l0b01fcHB6eDFxMnhPajZ5RDVIby1WeW1RSHViTkFrQTZuZ0M5LTVLQktjamtXYlY5Tmp3eEx2VUViTWM5Y2xCOFY2dU9VZjJwWVVkQ1dob1ZzZDJGRTFTS2NVaDdLMFZoNGdwZw?oc=5"
     },
     {
      "kind": "story",
-     "title": "Altarea, mcel.energy Launch JV For Battery Energy Storage Systems",
-     "date": "2026-12-07",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRERpeTd4LUZSUE1DX3lkRHJyUFZDWmxWMEVOaFh4TzE3LVVEb05UQkNXVWZhNUNpb1Z5ZC1UTms3ZGZaRTExODNSSnl4cEVmbVdFTER4X2J2Vktib0drMVJQMnp5SmVORTdqT3Y0UGpwNHBsY2FoQ0hENi16RkVOTXNxbUUteDYwcFJaengwNkRrR21wRE9EXzZobmxsTWZzd1JnQ2FlSmZhaWVsb3NaSzhvUE5wWC1BS1dnSE5ISGpOcXlfVHRrSWkyUnJSTlE?oc=5"
+     "title": "One technology — different business objectives: how Ukrainian enterprises use energy storage systems",
+     "date": "2026-12-08",
+     "source": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2JIbzRaVFBBRDl3aVFzbEpCNmlaaVNmbTl2ODMtYmItbGdmamFIZmZCTWwzdFUzcFRXUF9LWFE3OGlEZXdJdGRPcWh4amNKZi02VFdZNXFfUTg0NURSMjh1RU1Pa2NyZE5fcjlFRk5obmh4YjZlWDFmS2RnaGNEVTBEemctaWk3cFNtdnFPVGpJY2phRGcya1VMMlFIN2lXUndsNjZELTA5OTd1QmxNdlVLMEVDa3Q2MnRvTtIBuwFBVV95cUxNZi1qZkZHMC16TzJ0SUVwRlhJOHc0eF8tRGprenlwbVpFWXlTcXlfbEtuZnBEd0hmcXJaYmVfb1Y4NkNlaTlTM2tXclVXMWRmWkZBYXJjRGdSVHkwUlVSbkx4OXlLX1BaVGVFN25PSTVvRnhqeVVQNVNnbzhfZkluMkZUakVTMFlobG1QVlppOWxUZlVFNWhzejFuTm40Z1YwdXRnUzA5eVZ2Mm1hekFJS3F4MVVwR1ItSl8w?oc=5"
     },
     {
      "kind": "story",
-     "title": "Egypt, Japan’s Fuji Electric discuss local manufacturing of energy storage systems - Energy - Business",
-     "date": "2026-12-07",
-     "source": "Ahram Online",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkREM2YlktUHFtN3hQemwzWV9yUDVBbVNPSGRGNkhic29oNzB4YjQ2MWJqSGFRemRJcHBVa0RLVWZtYUlwMk5LVllCM1MzV2ZfNWM4Z0dRS3I?oc=5"
+     "title": "Sri Lanka Cabinet to approve 25 energy storage systems of 600 MWh",
+     "date": "2026-12-08",
+     "source": "EconomyNext",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV21LWmJTNFRXMXllWG9aOXJvbGFjbUc2U1JPSzFmRXIyekhsUTQyRXJQTkV3QjdSY3FIZXFhU2Y2cE84TXdDSXRwVjJud1FJZTdPU2E0TkJrM1BMUHlaOVRTZ0hheDh5Y1Zoemt0di1pTU5vbUpkSmIzT0hZVFNxTHN4MHc4STFPYTZiUnpUbWl1OFNBdS1OaFNscmgtUQ?oc=5"
     },
     {
      "kind": "story",
@@ -224,24 +224,24 @@
     },
     {
      "kind": "story",
-     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
-     "date": "2026-12-07",
-     "source": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZHM4bjNHQTZDZmhIbmJRSGVpOVpnSVF5Vnc4ODNHdTE4S3cwa2NXNVcxdUFyRWw2cmtLMWNjRC1RWnlMTTh5ZlV0MjhqZDBUcU4xbzlkMUNuRWZENWpaa2pUVTM?oc=5"
+     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price and Data",
+     "date": "2026-12-08",
+     "source": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40UFptTk8zR09lNXFrVDFCcEZCZHFNdDBjOHpONk5xbmpWSTBTYjZ1OFZ0ajNDX1VJZjMwVmZaOVYzQ1NkX19sQnhSeWY3eEladW8yYnk3QWNGaWVFYkFkWFA5MktQek9j?oc=5"
     },
     {
      "kind": "story",
-     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
-     "date": "2026-12-06",
-     "source": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40TUVMSjVLV21iMGFsYzNDOXdEYWJ1UWE5bndqZHJ4ckwxVWN6S2N6MThOc1F3TWJCNl9oMUkzYzd4ZzhnYVZjOTZ5em9PMnk5Q3F0WUJCNlVlc2lMY09hOQ?oc=5"
+     "title": "'It can save a lot of time': Duke Energy highlights investments in grid reliability after summer storms",
+     "date": "2026-12-08",
+     "source": "WCPO 9 News",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUQ2QmowRmE1SDlZZWlvTHNzZ2g1SWFPcVpJbTNaRVFUUjRYalJ5bWluQ2ZQRXhQQjNvSnE0R2czVmZwby1IWm4wRXRLNHFmbnRncUJ2d3hXSU9xTm1pdWlGV2VvcDZKaXBmMmdNdTZIMmZwQVVBTFNwcWlQVThHRDVRcnhYQXdpaVE4Y1RUSEM3MEhPMC1LbGk3SEREbmRPWUhsdmZMa1puWGN5MGhCN293T0w0RndVdDFVTmVWaGFSOTZmcE1wTkpLcGdSYUdUenNn?oc=5"
     },
     {
      "kind": "story",
-     "title": "Rooftop Solar in India: Why Discoms Need Smart Grid Software",
-     "date": "2026-12-06",
-     "source": "Vajiram & Ravi",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aRnl6bWllaWtLa0tnRHBZdUJRRi1oVlVXUlZHb1FRTDRiallLSENiRmNDbHZjZ2dfbWdUYXVQbDJwY19XMDRtWmZUcExOdEYzbktmTnU3V3BWejRLdkt1TnktNlhtRTJJeDYwbW9iNzRwdzZi?oc=5"
+     "title": "PM comments on connecting Armenian, Azerbaijani and Turkish power transmission lines",
+     "date": "2026-12-08",
+     "source": "Armenpress",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EVFZ1UTdkakJBcTdxT1hLb0Vad1Uwck10MmZFaTRDMU4wUWRkMnR2ejc3Um9jcVpHRjRfaUhjRGxCTnQtYlU3RGkzVmgwd09UUFHSAVdBVV95cUxQak8yVklWTDBhVFhJUFQ4dWxteEpDc3lqTWpWSUtSMndSbXdmalFaVHFvOVRtY2VVdFNlUjVvV3BadXRpNjJWanJSVFAwWlNwRk53ZHJPYWc?oc=5"
     },
     {
      "kind": "story",
@@ -334,10 +334,10 @@
     },
     {
      "kind": "story",
-     "title": "Turning greenhouse water reservoirs into thermal energy storage systems",
-     "date": "2026-11-30",
-     "source": "Vertical Farm Daily",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZkg2NjkwbDgxZWltaG1UZjRoLWljSkt5elhoRzhiLXpYZVNucThobzdieVFMNjVGOEtzalB6c2F5b3RMT1RvM3ktWWR6WldtMXdQaDI0NllqemxySGpWUmVlOWtjYW9YdHRvQk8wZ1BZWW1YMVA4N2lfb2xHSUZVR1lSVGRDVzFKTXRDajVnUmJ1WXE3R3UyRXpFM1RpY2pTd042dnM3X1Z3X2JxcHF4MVVzaC1Gc3c5eXdtSnhYYw?oc=5"
+     "title": "China Holds Over Half of Global Offshore Wind Power Capacity: Cost Breakdown Behind 51.27 Million Kilowatts",
+     "date": "2026-12-07",
+     "source": "36Kr",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0dXVxOWhUWDA1ZkExQnJXV3V5T1had1pwazBDVXY0eGZ5Q0wzTVE1ajF0b0V5WXpJcEt1a3JFdTdhSmxDc2RxdTM0S08tOXNCWmtr?oc=5"
     }
    ],
    "lesson": "Most climate tech pitches focus on generation, but true value lies in solving intermittency. The Levelized Cost of Electricity (LCOE) ignores the need for backup power when wind or solar stops blowing. Instead, investors must use metrics like System LCOE or Levelized Full System Costs (LFSCOE), which include storage and redundancy [Levelized cost of electricity - Wikipedia]. In 2014, the US Energy Information Administration argued that renewables should be compared to the levelized avoided cost of energy (LACE) rather than fossil fuel costs. If LACE exceeds LCOE, the project has value-cost ratio greater than one and is feasible [Levelized cost of electricity - Wikipedia].\n\nStorage types differ wildly in duration. Lithium-ion batteries are cheap for short durations under eight hours but degrade quickly at high charges [Grid energy storage - Wikipedia]. For longer needs, flow batteries or compressed air work better. Two critical categories are Green Hydrogen and Thermal Storage. Green hydrogen uses electrolysis to turn water into fuel, suitable for seasonal storage over months [Grid energy storage - Wikipedia]. Thermal storage captures heat in materials like water reservoirs, as seen in recent stories turning greenhouse water systems into thermal banks [Turning greenhouse water reservoirs into thermal energy storage systems].\n\nHigh renewable penetration creates curtailment costs when supply exceeds demand. Grid flexibility requires dispatchable plants, demand response, or regional interconnections to balance these fluctuations [Grid energy storage - Wikipedia]. A startup selling only solar panels without addressing storage is likely failing the business model test. Investors need to distinguish between assets that generate power and those providing necessary flexibility to keep the grid stable during dark nights or calm winds.",
@@ -506,10 +506,10 @@
     },
     {
      "kind": "story",
-     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
-     "date": "2026-12-07",
-     "source": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZHM4bjNHQTZDZmhIbmJRSGVpOVpnSVF5Vnc4ODNHdTE4S3cwa2NXNVcxdUFyRWw2cmtLMWNjRC1RWnlMTTh5ZlV0MjhqZDBUcU4xbzlkMUNuRWZENWpaa2pUVTM?oc=5"
+     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price and Data",
+     "date": "2026-12-08",
+     "source": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40UFptTk8zR09lNXFrVDFCcEZCZHFNdDBjOHpONk5xbmpWSTBTYjZ1OFZ0ajNDX1VJZjMwVmZaOVYzQ1NkX19sQnhSeWY3eEladW8yYnk3QWNGaWVFYkFkWFA5MktQek9j?oc=5"
     },
     {
      "kind": "story",
@@ -576,24 +576,24 @@
     },
     {
      "kind": "story",
+     "title": "Canton area getting another EV charging station from ODOT",
+     "date": "2026-12-08",
+     "source": "Canton Repository",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV1hnV0lkMmhHWkNCVWlGWTVKNHdZR2NiUWtuSndFZ0taeHltemtiRElQUkFOSDlSMzh3TFgwMktfcXFKNjI3NkpnamhKN21ib29rY0VDcDJoOVBPUVZ6aUdod2hFWmc5alZwa0p6N0VYa1FIZEoyMXZsSlZndWFoa0E2eTlYaVNMdS1HVEFDSGlLVloyVVU5UlBkbS1QU2d6dkRoOG12N3FKd2FqLXhleTkwYllEaEVaZU5CRXA4ckZrQ3JlRDRJcEU5YU1IY1dVd3R3cmRvWkZJNjg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Mega Nirman updates EV charging station progress for Agra, Shahabad",
+     "date": "2026-12-08",
+     "source": "scanx.trade",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWt1SHgxRW1TR1RwM1NVOWMxSS12Y3B2RC1zUldXbXhodWlGcUM0eTNfWmF2OWNITHh1dVVaRldZaVZMZHF0X2ZEYzRCeDBkQWpUbDNqbEdZVFNCbVRqMW1rYVVPSkZNRTItcGhwNmtnc0hFUThJWXQzRHlRT0tvcmthV2JtZjdGMUFheUVXUnpNREs1WnhXeFhKWGNZbkNDRlNkSzhPM1ZuWE9wS3d6aDRicnlJTTVWVjhB?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Chester Energy Team Eyes EV Charging Station, Municipal Energy Upgrades With $16,667 Climate Award",
      "date": "2026-12-07",
      "source": "Patch",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPak9YVlB4T2FieFhfYWdWZ3dVN0VZNGYtY1c5OTdnZ0pIRTN0dC0yWHVXZmFZU1lHTUlJV0hOVElGM2VEQ3pCMVgxazFPNXM0aGVVeUdyZWh0NlpXZ0xSX0dCM2RpMjAtcWY0TDRFd0Q4aFlubGU1OGgwb3M0ejhqMnh6N0dfR1d1emJvTXdlNzk3eXhKN2hxV1VscndJRDhLdUhxenFjakNTd3d5eDVuYnVsejZpZ9IB9gFBVV95cUxNR0YweVpwbW9ydkJpaGowLXFOMjJ1NTJoTV9KWjJmS0RNMFdkMUhvb2FMNU5tUlZTU3RWUnU3aDFCY3VOZEl6Zlp4Q1BtTGNkdWpTM0NzZV9xMzJjQzlYN2JvLUpXOU5GaVZNZUt3bVR5ckJoU09FRGFQR0RrQmZlUTQ1WHB0T1NHLXBQOXlHaHVWX2lyd2IwNHV1ZTFtMTFPdFdENEZtc1dWbzRVcG9HVXkwWmctcjA3WnBNTW43akdFa01iM2hqdl9RU05RcnVhRDBLMGcwRjVWNXVnOVZiSGRPVml5ekhXRWRVMXRTSm1tLXB5X3c?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "XPENG Plans Australia's First 1000kW EV Charging Station",
-     "date": "2026-12-07",
-     "source": "Zecar",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHZfdE1OWWx5aWJ5dExUSlNoMFdkODVUSGdRN1BXOGI1RTVFVzgydTdTVHBtdno2QkVwTmF0eEc2Z2pCTzc4eUd1WjhuSkxkSlFCU0FmdDNVNWJQc0pGcUxSZjlFOXAxMHNGVnVCNUNNMTBuaGRIbDRIUVFMXzVPTkEwaC1pa0RLTGc?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "LA’s Largest Non-Tesla EV Charging Station Opens With A Surprise: CHAdeMO Support",
-     "date": "2026-12-05",
-     "source": "InsideEVs",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTnFkdElpQ0tvbm5mZW5JT2kySFE0Zm1PUjdmZkVZRG01cC11OXdiQ0pMNV93SV9jdTJseEtDMDd1X1d3OHhRUmNUNl9EeFkzS0o1WnVJVkpNbkxpMU51N0FJUE5MNnlzY0poOE1uYmtNdUp5alBYZkJab3hvQ1BhbEg2ay1hLWNyeGJMMXAzNXZ5Zw?oc=5"
     },
     {
      "kind": "story",
