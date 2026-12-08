@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "11 new stories since the last brief. The busiest areas: renewable generation and battery storage systems.",
+  "stories": [
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
+      "what": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261207-xtrackers-electrification-technologies-smart-grid-"
+    },
+    {
+      "tag": "Renewable Generation",
+      "h": "China's Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
+      "what": "China's Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
+      "you": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+      "ref": "u-20261207-china-s-offshore-wind-power-capacity-smashes-throu"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "Chester Energy Team Eyes EV Charging Station, Municipal Energy Upgrades With $16,667 Climate Award",
+      "what": "Chester Energy Team Eyes EV Charging Station, Municipal Energy Upgrades With $16,667 Climate Award",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261207-chester-energy-team-eyes-ev-charging-station-munic"
+    },
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "Direct Air Capture",
+      "what": "Direct Air Capture",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261207-direct-air-capture"
+    },
+    {
+      "tag": "Battery Storage Systems",
+      "h": "Chaucer launches specialist insurance consortium for energy storage systems",
+      "what": "Chaucer launches specialist insurance consortium for energy storage systems",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261207-chaucer-launches-specialist-insurance-consortium-f"
+    }
+  ],
+  "watch": {
+    "h": "Keralam power crisis: Four battery energy storage systems to be ready",
+    "why": "March 15. Four battery energy storage systems are mandated to be operational by March 2027 to address the Keralam power crisis."
+  },
+  "idea": {
+    "h": "2026-12-03",
+    "why": "Structure a financing round for EV charging infrastructure that explicitly targets 'megawatt-class' stations backed by storage, citing XPeng's Australia project and the $97B market projection. The market is shifting from simple charging to integrated storage solutions; investors must verify if the target company has secured long-term LFP battery supply agreements before committing capital."
+  },
+  "auto": true
+}

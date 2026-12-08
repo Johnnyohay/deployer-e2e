@@ -1,5 +1,227 @@
 [
   {
+    "id": "u-20261207-chaucer-launches-specialist-insurance-consortium-f",
+    "d": "2026-12-07",
+    "title": "Chaucer launches specialist insurance consortium for energy storage systems",
+    "body": "Chaucer launches specialist insurance consortium for energy storage systems",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "Product Launch",
+    "companies": [],
+    "src": {
+      "t": "Reinsurance News",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHVxWTN1TnBzcDJ6YXBDdDh1X2tLdWxFZTdLZEY4SU5vcFhwcnJIS08ya0hsVDRXS1hwTlMtbG1qdUQ5UjBPekVYdThtRlFPQ1hmV2VrYWZBWUVFbkE3TXdxUHNIdEVrRHpFTkZtck5peHNJbUdUbHJSWWF5Uk81RlRjQ2JpZVhIcEJnZkxkN0t3VHFvR3MtSmJIN2dWNFlCUFFSM2RMVEU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-altarea-mcel-energy-launch-jv-for-battery-energy-s",
+    "d": "2026-12-07",
+    "title": "Altarea, mcel.energy Launch JV For Battery Energy Storage Systems",
+    "body": "Altarea, mcel.energy Launch JV For Battery Energy Storage Systems",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Energy Storage Systems"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRERpeTd4LUZSUE1DX3lkRHJyUFZDWmxWMEVOaFh4TzE3LVVEb05UQkNXVWZhNUNpb1Z5ZC1UTms3ZGZaRTExODNSSnl4cEVmbVdFTER4X2J2Vktib0drMVJQMnp5SmVORTdqT3Y0UGpwNHBsY2FoQ0hENi16RkVOTXNxbUUteDYwcFJaengwNkRrR21wRE9EXzZobmxsTWZzd1JnQ2FlSmZhaWVsb3NaSzhvUE5wWC1BS1dnSE5ISGpOcXlfVHRrSWkyUnJSTlE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": [
+      "Battery Energy Storage Systems"
+    ]
+  },
+  {
+    "id": "u-20261207-egypt-japan-s-fuji-electric-discuss-local-manufact",
+    "d": "2026-12-07",
+    "title": "Egypt, Japan’s Fuji Electric discuss local manufacturing of energy storage systems - Energy - Business",
+    "body": "Egypt, Japan’s Fuji Electric discuss local manufacturing of energy storage systems - Energy - Business",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Fuji Electric"
+    ],
+    "src": {
+      "t": "Ahram Online",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkREM2YlktUHFtN3hQemwzWV9yUDVBbVNPSGRGNkhic29oNzB4YjQ2MWJqSGFRemRJcHBVa0RLVWZtYUlwMk5LVllCM1MzV2ZfNWM4Z0dRS3I?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": [
+      "Fuji Electric"
+    ]
+  },
+  {
+    "id": "u-20261207-xtrackers-electrification-technologies-smart-grid-",
+    "d": "2026-12-07",
+    "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
+    "body": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Electrification Technologies",
+      "Smart Grid"
+    ],
+    "src": {
+      "t": "Yahoo Finance UK",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZHM4bjNHQTZDZmhIbmJRSGVpOVpnSVF5Vnc4ODNHdTE4S3cwa2NXNVcxdUFyRWw2cmtLMWNjRC1RWnlMTTh5ZlV0MjhqZDBUcU4xbzlkMUNuRWZENWpaa2pUVTM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": [
+      "Electrification Technologies",
+      "Smart Grid"
+    ]
+  },
+  {
+    "id": "u-20261207-china-expands-offshore-wind-power-capacity-beyond-",
+    "d": "2026-12-07",
+    "title": "China Expands Offshore Wind Power Capacity Beyond 50 Gigawatts",
+    "body": "China Expands Offshore Wind Power Capacity Beyond 50 Gigawatts",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Bloomberg.com",
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNmpzajRudUJjWTNnMkZIdEEtRTZFczdMU1Fmd2tqUFNndE9xUk1ORFdKM1NBSERXUkxKSVY5U0k3M0dQcnBXUWtmaVZlZGtnZC1RTncydDJieEVQdEMtbWJIZTVUMnhjZzFlcDZfMDFpNVl1WFlIdTV0eVRvODdZUV9iWGNYbXlRemtsVnhPcEhzYUR0UkMtWnI5bHpOdjlERTQtRmVNb3JNU1JldGhMdGJGNA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-china-s-offshore-wind-power-capacity-smashes-throu",
+    "d": "2026-12-07",
+    "title": "China's Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
+    "body": "China's Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "Technology Breakthrough",
+    "companies": [],
+    "src": {
+      "t": "Crude Oil Prices Today | OilPrice.com",
+      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcDJHWHpmZXluZUYtQnZpVlROUmJfeUdBandJVmhOR1NvSHhqeUlrYVppVXJkX3QwX1BqMXoxUVZ1UFZ4aVlvc3Jmc1c5bWlzLVZnaHhrbzRxV0VHcldYeHFkZWZhSTRDSGZvNTZoeTdwWTl3LWZDdlBFZHBXYjhwYXRNcy04N2F2Rjl1OW5sUzJmaVdwQUo3Z20yWjZKUGdWUlQ2dnVfakpQTlZWQzRCcDBDWVk3TldsT19zeHV2NEfSAcYBQVVfeXFMT29uZEoydHU2NGlteFF6cnF4MUwtNnpBeFBUYUxIamkwYXBHUlhXSVNZMDc5QTIyMHBfd00zTmJtLTIxdzhUb09pMFhGczB4SkhPZ1BzdGdnRDVGUWVWWHJUVXMzcHQyWTY5V1VIY054T05lLU5hSkdNX3hMaGxMRmZpeUJWbGl0ZFVjS0hnX01HRXNONkZqVTNsMko3aWMzdWk5NXpBcFRaZmlLby0yQkp1LVpBM1NPQ0o0UVBoemN5Umw1LUZn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-china-now-has-over-half-of-world-s-offshore-wind-p",
+    "d": "2026-12-07",
+    "title": "China Now Has Over Half of World’s Offshore Wind Power Capacity",
+    "body": "China Now Has Over Half of World’s Offshore Wind Power Capacity",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yicai Global",
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1d1UjJOeFhPYkdOU093cDJjT1paSFJZa2pZWXpINm9RMHpkcUg2NmFuMGpaSldHYTNTeW1za0d5YkEzNVl3RDFzMTNhbC1qRVk1THpSbmhNN245VldRRGU5dlB2NXZFLWlwcFFPckNONW04QXNtRXhEQVFFZ3dTdHR5ekxydHZjcG9pX1Y3UEFyNjM5aEZxcmlwSzd2UkgydV9jRG5XaWhYNlJOb08wNmk3QTc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-chester-energy-team-eyes-ev-charging-station-munic",
+    "d": "2026-12-07",
+    "title": "Chester Energy Team Eyes EV Charging Station, Municipal Energy Upgrades With $16,667 Climate Award",
+    "body": "Chester Energy Team Eyes EV Charging Station, Municipal Energy Upgrades With $16,667 Climate Award",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [
+      "Chester Energy Team",
+      "Municipal Energy"
+    ],
+    "src": {
+      "t": "Patch",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPak9YVlB4T2FieFhfYWdWZ3dVN0VZNGYtY1c5OTdnZ0pIRTN0dC0yWHVXZmFZU1lHTUlJV0hOVElGM2VEQ3pCMVgxazFPNXM0aGVVeUdyZWh0NlpXZ0xSX0dCM2RpMjAtcWY0TDRFd0Q4aFlubGU1OGgwb3M0ejhqMnh6N0dfR1d1emJvTXdlNzk3eXhKN2hxV1VscndJRDhLdUhxenFjakNTd3d5eDVuYnVsejZpZ9IB9gFBVV95cUxNR0YweVpwbW9ydkJpaGowLXFOMjJ1NTJoTV9KWjJmS0RNMFdkMUhvb2FMNU5tUlZTU3RWUnU3aDFCY3VOZEl6Zlp4Q1BtTGNkdWpTM0NzZV9xMzJjQzlYN2JvLUpXOU5GaVZNZUt3bVR5ckJoU09FRGFQR0RrQmZlUTQ1WHB0T1NHLXBQOXlHaHVWX2lyd2IwNHV1ZTFtMTFPdFdENEZtc1dWbzRVcG9HVXkwWmctcjA3WnBNTW43akdFa01iM2hqdl9RU05RcnVhRDBLMGcwRjVWNXVnOVZiSGRPVml5ekhXRWRVMXRTSm1tLXB5X3c?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": [
+      "Chester Energy Team",
+      "Municipal Energy"
+    ]
+  },
+  {
+    "id": "u-20261207-xpeng-plans-australia-s-first-1000kw-ev-charging-s",
+    "d": "2026-12-07",
+    "title": "XPENG Plans Australia's First 1000kW EV Charging Station",
+    "body": "XPENG Plans Australia's First 1000kW EV Charging Station",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Zecar",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHZfdE1OWWx5aWJ5dExUSlNoMFdkODVUSGdRN1BXOGI1RTVFVzgydTdTVHBtdno2QkVwTmF0eEc2Z2pCTzc4eUd1WjhuSkxkSlFCU0FmdDNVNWJQc0pGcUxSZjlFOXAxMHNGVnVCNUNNMTBuaGRIbDRIUVFMXzVPTkEwaC1pa0RLTGc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-direct-air-capture",
+    "d": "2026-12-07",
+    "title": "Direct Air Capture",
+    "body": "Direct Air Capture",
+    "why": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "type": "News",
+    "companies": [
+      "Carbon Capture Utilization and Storage"
+    ],
+    "src": {
+      "t": "MIT Climate Portal",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jVkxXbkVHNV9zM2ZsYjNPa09VMTRhb3JJRy1CRW9STHRtanI2engwZFNVRlVrSWh4UnlwbWdNUUE1NG1VWE5oZnZiWWExbFE1TDVmVlA4SEJYTEpfQVJGVnJSOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s",
     "d": "2026-12-06",
     "title": "Keralam power crisis: Four battery energy storage systems to be ready only by March 2027",
@@ -102,6 +324,26 @@
       "q": "news"
     },
     "addedAt": "2026-12-06T19:06:14.745Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-county-sees-offshore-wind-as-viable-renewable-ener",
+    "d": "2026-12-06",
+    "title": "County sees offshore wind as viable renewable energy source | Your Turn",
+    "body": "County sees offshore wind as viable renewable energy source | Your Turn",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Ventura County Star",
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWkxYVUt0MnpFLVNLcFZPRU9SWklQcUlWN3BkaVkzbl9IMF9EckNVdWNIRjViSV81ZjFtNzdiN3FOMmVEOWU0TWsyZU9QYk95ZkxlUDE1eGNWUmJQS3lkckJTQk5SVjJ2Rk1YbFRlT3FTdnhkS3Y0OE14SlRhVGF2TVh0UHJMWHR4SHlBNXg3NGwwMFYzZkZnVnN5b1BzUFBucUJMcTRzTlZ6V0NxR1BZZmwtMWxRZGlXVjEyVXhzaVhoX1p1M0ZoTXh5b1lKdVh1NVNGdW5tamk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-08T00:23:44.380Z",
     "auto": true,
     "orgs": []
   },

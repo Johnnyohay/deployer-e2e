@@ -1,5 +1,17 @@
 [
   {
+    "id": "c-20270301-kerala-power-crisis-resolution-deadline",
+    "d": "2027-03-01",
+    "approx": true,
+    "title": "Kerala power crisis resolution deadline",
+    "why": "Four battery energy storage systems must be operational to resolve the state's power crisis.",
+    "sectors": [
+      "batterystoragesystems",
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s"
+  },
+  {
     "id": "c-20270315-keralam-power-crisis-four-battery-energy-storage-s",
     "d": "2027-03-15",
     "approx": false,
@@ -9,6 +21,17 @@
       "batterystoragesystems"
     ],
     "ref": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s"
+  },
+  {
+    "id": "c-20270815-saudi-arabia-smart-grid-2026-launch",
+    "d": "2027-08-15",
+    "approx": true,
+    "title": "Saudi Arabia Smart Grid 2026 launch",
+    "why": "The major smart grid initiative for Saudi Arabia is scheduled to begin execution.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261205-saudi-arabia-smart-grid-2026-sasg26"
   },
   {
     "id": "c-20311231-ev-charging-station-market-reaches-us-97-53-bn",

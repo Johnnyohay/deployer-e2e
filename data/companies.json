@@ -102,7 +102,7 @@
       "CCUS",
       "Direct Air Capture"
     ],
-    "latest": "2026-12-04: Spiritus’ CO2 Direct Air Capture Supports EOR in the Oil Field, Pipeline-Free"
+    "latest": "2026-12-07: Direct Air Capture"
   },
   {
     "id": "green-climate-fund",
@@ -171,7 +171,35 @@
     ],
     "about": "Encompasses technologies enabling the transition to electric mobility and electrified industrial processes, often integrated with smart grid capabilities for efficient energy distribution.",
     "aliases": [],
-    "latest": "2026-12-06: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+    "latest": "2026-12-07: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
     "addedAt": "2026-12-06T19:11:29.302Z"
+  },
+  {
+    "id": "battery-energy-storage-systems",
+    "name": "Battery Energy Storage Systems",
+    "kind": "technology",
+    "type": "Technology",
+    "sectors": [
+      "batterystoragesystems",
+      "gridmodernizationtransmi"
+    ],
+    "about": "Systems for storing electrical energy to balance grid load and provide backup power.",
+    "aliases": [],
+    "latest": "2026-12-07: Altarea, mcel.energy Launch JV For Battery Energy Storage Systems",
+    "addedAt": "2026-12-08T00:28:19.534Z"
+  },
+  {
+    "id": "xtrackers-electrification-technologies-smart-grid-",
+    "name": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C",
+    "kind": "fundinground",
+    "type": "Funding Round",
+    "sectors": [
+      "energypolicyfinance",
+      "gridmodernizationtransmi"
+    ],
+    "about": "A financial instrument tracking companies involved in electrification and smart grid technologies.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-08T00:28:19.534Z"
   }
 ]

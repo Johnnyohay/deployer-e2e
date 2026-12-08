@@ -2,10 +2,10 @@
   {
     "id": "batterystoragesystems",
     "heat": 5,
-    "state": "In late 2026, the global battery storage market is projected to reach USD 575.57 billion by 2034 and USD 102.69 billion by 2035, driven by renewable integration and data center demand. Commercial deployment continues globally with China operating a 100 MW/400 MWh grid-forming vanadium flow battery plant, Samsung SDI shipping first U.S.-made LFP batteries, and Sigenergy deploying utility-scale systems in Germany. However, market expansion faces regulatory hurdles and logistical delays, such as Brazil's first energy storage auction being suspended due to trading platform failures and ERC issuing new rules for systems in the Philippines.",
-    "money": "Unit economics are shifting from pure CAPEX competition to value-based models where reliability is a strategic asset rather than a commodity. Projects like the U.S.-made LFP systems by Samsung SDI aim to reduce supply chain costs, while grid-forming technologies offer distinct value propositions for unstable grids compared to standard inverters. The economic case relies heavily on securing long-term power purchase agreements and navigating complex regional regulations that can delay revenue recognition.",
-    "watch": "The next catalysts will be the successful completion of Brazil's suspended auction to test market liquidity and the finalization of ERC's new rules in the Philippines, which could unlock significant Southeast Asian capacity. Additionally, the commercial viability of Korea's homegrown flow battery technology in Japan's competitive energy storage market will serve as a key indicator for long-duration storage economics.",
-    "briefedAt": "2026-12-05T21:21:51.212Z"
+    "state": "In late 2026, the global battery storage market is projected to reach USD 575.57 billion by 2034 and USD 102.69 billion by 2035, driven by renewable integration, data center demand, and new megafactories. Commercial deployment continues globally with China connecting a 100 MW/400 MWh grid-forming vanadium flow battery plant, Samsung SDI shipping first U.S.-made LFP systems, and Sigenergy deploying utility-scale projects in Germany. However, market expansion faces operational hurdles such as Brazil's first auction being suspended due to trading platform failures, while regulatory frameworks evolve with the ERC clearing NGCP ownership and issuing new rules for the Philippines.",
+    "money": "Unit economics are shifting from pure CAPEX competition to value-based models where reliability is a strategic asset rather than a commodity. Projects like Samsung SDI's U.S. LFP systems aim to reduce supply chain costs, while grid-forming technologies offer distinct value propositions for unstable grids compared to standard inverters. The economic case relies heavily on securing long-term power purchase agreements and navigating complex regional regulations that can delay revenue recognition.",
+    "watch": "The next catalysts will be the successful completion of Brazil's suspended auction to test market liquidity and the finalization of ERC's new rules in the Philippines, which could unlock significant Southeast Asian capacity. Additionally, the commercial viability of Korea's homegrown flow battery technology entering Japan's competitive energy storage market will serve as a key indicator for long-duration storage economics.",
+    "briefedAt": "2026-12-08T00:27:03.905Z"
   },
   {
     "id": "gridmodernizationtransmi",
@@ -17,19 +17,27 @@
   },
   {
     "id": "renewablegeneration",
-    "heat": 4
+    "heat": 5,
+    "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, surpassing 50 GW and accounting for over half of the world's total offshore wind power.",
+    "money": "Unit economics remain unproven at scale; while China has deployed massive capacity, there is no data on whether these projects are generating sufficient revenue to cover their high capital expenditures.",
+    "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers to confirm if the sector can sustain itself without subsidies.",
+    "briefedAt": "2026-12-08T00:24:18.490Z"
   },
   {
     "id": "evcharginginfrastructure",
     "heat": 5,
-    "state": "The US market is projected to reach $97.53 billion by 2031 with a 19.5% CAGR, driven by expansion efforts like LA's largest non-Tesla station featuring CHAdeMO support and XPeng building Australia's first megawatt-class storage-backed site. Simultaneously, India is scaling rapidly as BLive targets 100 public stations by 2027, though safety remains a critical vulnerability illustrated by the fatal fire at a Delhi charging station in November.",
-    "money": "Revenue models rely on high-volume transaction fees and energy arbitrage from storage integration, yet margins are pressured by capital-intensive infrastructure costs and liability risks from incidents like the Delhi fire. Operators must balance rapid deployment goals with rigorous safety protocols to avoid catastrophic operational losses that can erase years of growth.",
-    "watch": "The next catalyst will be regulatory clarity on battery thermal management standards following recent fatal fires, alongside the completion of BLive's 100-station India rollout which will test scalability in diverse climates.",
-    "briefedAt": "2026-12-05T21:22:25.059Z"
+    "state": "The US market is projected to reach $97.53 billion by 2031 with a 19.5% CAGR, driven by specific milestones like LA's largest non-Tesla station featuring CHAdeMO support and XPeng launching Australia's first 1000kW megawatt-class storage-backed site. Simultaneously, India is scaling rapidly as BLive targets 100 public stations by 2027, though the sector faces critical safety vulnerabilities illustrated by a fatal fire in Delhi that killed four people and injured two.",
+    "money": "Revenue models depend on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks. Operators must balance rapid deployment goals with rigorous safety protocols to avoid catastrophic operational losses that can erase years of growth.",
+    "watch": "The next catalyst will be regulatory clarity on battery thermal management standards following the recent fatal fires in Delhi, alongside the completion of BLive's 100-station India rollout which will test scalability in diverse climates.",
+    "briefedAt": "2026-12-08T00:25:45.070Z"
   },
   {
     "id": "carbonremovalsequestrati",
-    "heat": 4
+    "heat": 5,
+    "state": "Direct Air Capture (DAC) remains a capital-intensive technology with high operational costs, though recent deployments are moving toward integration with existing infrastructure. Spiritus successfully deployed its DAC system at an oil field in Texas, utilizing captured CO2 for Enhanced Oil Recovery (EOR) without requiring new pipeline construction.",
+    "money": "The unit economics currently rely heavily on the revenue stream from selling sequestered CO2 to oil operators for EOR projects, which offsets the high energy and material costs of capturing carbon directly from the atmosphere. Without this industrial off-take, the business model faces significant challenges in achieving profitability due to the lack of a low-cost alternative to traditional fossil fuel extraction.",
+    "watch": "The next catalyst will be scaling these pilot projects to demonstrate consistent EOR performance over longer periods and securing larger, multi-year contracts with major energy producers. Investors will watch for data proving that Spiritus's pipeline-free approach can handle higher volumes while maintaining cost parity with conventional transport methods.",
+    "briefedAt": "2026-12-08T00:24:53.906Z"
   },
   {
     "id": "energypolicyfinance",
