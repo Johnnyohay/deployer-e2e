@@ -57,7 +57,7 @@
       "IRA",
       "US Clean Energy Law"
     ],
-    "latest": "2026-12-02: 2026 News items - WTO panel issues report regarding certain US tax credits under the Inflation Reduction Act"
+    "latest": "2026-12-09: PACE Panel Reports Inflation Reduction Act Impacts on Patient Costs and Drug Development"
   },
   {
     "id": "lithium-iron-phosphate",
@@ -212,7 +212,7 @@
     ],
     "about": "ETF focused on smart grid infrastructure and clean energy technology sectors.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-09: Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
     "addedAt": "2026-12-08T22:24:03.021Z"
   },
   {
@@ -227,5 +227,31 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-08T22:24:03.021Z"
+  },
+  {
+    "id": "first-trust",
+    "name": "First Trust",
+    "kind": "fundinground",
+    "type": "Funding Round",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "about": "Asset management firm that issues ETFs focused on clean energy and smart grid infrastructure.",
+    "aliases": [],
+    "latest": "2026-12-08: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price and Data",
+    "addedAt": "2026-12-10T01:27:42.793Z"
+  },
+  {
+    "id": "xtrackers",
+    "name": "Xtrackers",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "about": "Investment management company offering ETFs in electrification and smart grid technologies.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-10T01:27:42.793Z"
   }
 ]

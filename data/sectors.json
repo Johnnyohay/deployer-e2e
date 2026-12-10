@@ -10,10 +10,10 @@
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "The US permitting reform bill passed, yet opposition to MariBell and BECI transmission lines persists despite federal oversight expansion. India is deploying 1,150 kV lines to cut bulk transfer costs, while the IEA highlights a US$1.4 billion financing gap for Uganda's grid expansion. Simultaneously, power players are uniting on reliability amid soaring demand, with Saudi Arabia hosting Smart Grid 2026 and China advancing deployment, though AEMO warns delayed renewable projects threaten North American grid stability.",
-    "money": "Revenue models rely on reducing bulk transfer costs via high-voltage DC lines and selling AI-driven management software that integrates smart meters to solve reliability warnings. Key players like NVIDIA and SEW.AI are targeting utility customer service and grid reliability through these software integrations, while ETFs tracking electrification technologies show strong trading volume.",
-    "watch": "The execution of cross-border private capital deals for Zambia-DRC and Uganda lines remains the primary catalyst, alongside overcoming local opposition to transmission projects in Angola. Commercialization of AI-integrated smart metering software to directly address AEMO reliability warnings will also drive market movement.",
-    "briefedAt": "2026-12-08T22:17:22.854Z"
+    "state": "US permitting reform passed but faces local opposition for MariBell and BECI lines, while India deploys 1,150 kV lines to lower bulk costs and Saudi Arabia hosts Smart Grid 2026. Power utilities are uniting on reliability amid soaring demand, with Duke Energy highlighting post-storm investments and Armenia commissioning design work for regional transmission interconnections. AI is reshaping grid management in Australia, supported by hardware like 5G modems, while ETFs tracking electrification technologies show sustained trading volume.",
+    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and selling AI-driven software that integrates smart meters to resolve reliability warnings. Key players like NVIDIA and SEW.AI are monetizing grid reliability and utility customer service through these software integrations, supported by ETFs demonstrating strong market interest in the sector.",
+    "watch": "The execution of cross-border private capital deals for lines connecting Zambia-DRC, Uganda, and Armenia-Azerbaijan-Turkey remains the primary catalyst. Overcoming local opposition to transmission projects in Angola and successfully commercializing AI-integrated smart metering software to address reliability warnings will drive further market movement.",
+    "briefedAt": "2026-12-10T01:24:55.274Z"
   },
   {
     "id": "renewablegeneration",
@@ -26,10 +26,10 @@
   {
     "id": "evcharginginfrastructure",
     "heat": 5,
-    "state": "The US market is projected to reach $97.53 billion by 2031 with a 19.5% CAGR, driven by specific milestones like LA's largest non-Tesla station featuring CHAdeMO support and XPeng launching Australia's first 1000kW megawatt-class storage-backed site. Simultaneously, India is scaling rapidly as BLive targets 100 public stations by 2027, though the sector faces critical safety vulnerabilities illustrated by a fatal fire in Delhi that killed four people and injured two.",
-    "money": "Revenue models depend on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks. Operators must balance rapid deployment goals with rigorous safety protocols to avoid catastrophic operational losses that can erase years of growth.",
+    "state": "The US market is projected to reach $97.53 billion by 2031 with a 19.5% CAGR, driven by specific milestones such as LA's largest non-Tesla station featuring CHAdeMO support and XPeng launching Australia's first 1000kW megawatt-class storage-backed site. Simultaneously, India is scaling rapidly as BLive targets 100 public stations by 2027, though the sector faces critical safety vulnerabilities illustrated by a fatal fire in Delhi that killed four people and injured two. Revenue models depend on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks.",
+    "money": "Unit Economics rely on high-volume transaction fees and energy arbitrage from storage integration, yet margins are consistently pressured by capital-intensive infrastructure costs and the high liability risks associated with safety incidents like the Delhi fire.",
     "watch": "The next catalyst will be regulatory clarity on battery thermal management standards following the recent fatal fires in Delhi, alongside the completion of BLive's 100-station India rollout which will test scalability in diverse climates.",
-    "briefedAt": "2026-12-08T00:25:45.070Z"
+    "briefedAt": "2026-12-10T01:23:45.386Z"
   },
   {
     "id": "carbonremovalsequestrati",
@@ -41,6 +41,10 @@
   },
   {
     "id": "energypolicyfinance",
-    "heat": 4
+    "heat": 4,
+    "state": "The World Trade Organization has issued a report finding that certain US tax credits under the Inflation Reduction Act violate international trade rules, creating uncertainty for cross-border energy and pharmaceutical projects. The PACE Panel reports these policy impacts are already increasing patient costs and hindering drug development timelines in affected sectors.",
+    "money": "Revenue models relying on IRA tax credits face significant risk if WTO rulings force retroactive adjustments or elimination of those credits. Companies must now model scenarios where credit availability fluctuates based on international legal challenges rather than static government guarantees.",
+    "watch": "The final WTO ruling date will determine whether companies can recover losses from previously claimed credits, directly affecting the capital allocation strategy for energy and health-tech ventures dependent on these incentives.",
+    "briefedAt": "2026-12-10T01:22:46.571Z"
   }
 ]

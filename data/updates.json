@@ -1,5 +1,179 @@
 [
   {
+    "id": "u-20261210-when-red-tape-pulls-the-plug-on-ev-charging",
+    "d": "2026-12-10",
+    "title": "When Red Tape Pulls the Plug on EV Charging",
+    "body": "An overlooked regulatory barrier is making it harder and more expensive to build the EV charging network we need. New research shows how states can remove unnecessary barriers to infrastructure investment while maintaining strong consumer protections.",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [
+      "Red Tape"
+    ],
+    "src": {
+      "t": "CleanTechnica",
+      "u": "https://cleantechnica.com/2026/12/09/when-red-tape-pulls-the-plug-on-ev-charging/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": [
+      "Red Tape"
+    ]
+  },
+  {
+    "id": "u-20261210-belvedere-square-gets-new-ev-charging-station",
+    "d": "2026-12-10",
+    "title": "Belvedere Square gets new EV charging station",
+    "body": "Belvedere Square gets new EV charging station",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WBAL-TV",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRzluZFlJN3U1MzJ3QVpETnkzY3NJdmRmOUh4aE1MdmpqVi1nd0k3c05SNFJUR2x3a1d4UWxZWWozQnM2d0VmNlhMTkhibzE4WDNVeTljR0JDNnlfV0U4OVJKQ0IwRDdsNkpDZ0VYYUYyaFBuYUlaMkk1VTRiU0EyTkl5QWQzX0lITWI5UzFGOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-should-you-invest-in-the-first-trust-nasdaq-clean-",
+    "d": "2026-12-09",
+    "title": "Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
+    "body": "Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXFCMktoOTNsQWtib1RPc1ZtbVBtTEMxNlpFVGJUaDhjcVQ2TFY5bnFpVFBkdGNlN2ZweGtGVWp6dTFYelR3dHNfR2JwVENsNW5yTm1tMlpuVWRtWklpaEs1M1FWUGFpZUs3V1I4UHFGUXltdGxwMTA3NkREZHhzRlROQ0hib0NDTWJKU2x0UV84LWRDN3hQR0VhREs?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": [
+      "First Trust"
+    ]
+  },
+  {
+    "id": "u-20261209-saudi-arabia-smart-grid-2026-sasg26",
+    "d": "2026-12-09",
+    "title": "Saudi Arabia Smart Grid 2026 (SASG26)",
+    "body": "Saudi Arabia Smart Grid 2026 (SASG26)",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Hitachi Energy",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2NUYVhwSV91aWhPemxTWVBVZnhzanBWQzZmM3ZOcDlmNmlVbkVBSDdvcExvOUFmX0pyQlc0M3hXbDZObUhGbG1lNDRid0RQZDJMb1JwTU1yeTZ1dGdPbk1CaHNlMDBnbTlyNzhvMjQ5clJOVG15eXV6clc5Vm0wR2JnWldaS2szWEZ0UDNQU0VGUjZfVnNBdnlFYnRQMDN2a1VsQ3NvRkVsX3l5RmdoNUdFUWRuQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-belgium-will-relaunch-tender-for-735-mw-of-offshor",
+    "d": "2026-12-09",
+    "title": "Belgium will relaunch tender for 735 MW of offshore wind power in the Princess Elisabeth Zone after suspending it in 2025.",
+    "body": "Belgium will relaunch tender for 735 MW of offshore wind power in the Princess Elisabeth Zone after suspending it in 2025.",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Energía Estratégica",
+      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeG1PanVvRC1RR0hJelFPVFN0QWdENWdoTVlNWWxjMlRUdUdxaGJhRk9DZFgtbkUtUG1mY1MycnJtRXdmbXJGRDhyT3UtZ3lJaHB6cjRNMXZIMW9VS0htLVhFNDVBSm1fazBtWGNCUzR2R0JkTU1nOFl6WjBOWWxTSGlYTlhrTUxOUHVGNFpmTWRzTnlwZ2JMUEllWEZ6TFNDS3QtUGl3ZXBlWDhnMEltSnFaSmkydFc4WnVfeE83ZUh4RUIzNEpDdGtEUEdOYmFRdXFsYTZjXzB2YlBVMkJfTGpySFFZaXdCN0E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-apple-makes-its-first-offshore-wind-power-investme",
+    "d": "2026-12-09",
+    "title": "Apple makes its first offshore wind power investment through German energy deal",
+    "body": "Apple makes its first offshore wind power investment through German energy deal",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [
+      "Apple"
+    ],
+    "src": {
+      "t": "The Apple Post",
+      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3B1LXUwMEtCMjdoZDBweE1pMER5UTUtLW5EMkREdU5yNHdIQXBPeHA3Vl85ZzJaUFhUb0lRbkk0YmloRUp6UEpZdWtDakxiSjZGcTBBVXpzaUZxVWk0enM4SDJxWUhyNUNRek56T1ppdkFIQ2Q4c0hlcFJ3czV3LXp3NlgzNzlTQjhTVlRCak0yaXVKUndOcjI4Q25oZU14aG84VGxMSUxkQ0ZtbDBIVzNORjhnb3B5c3ZBX081U0FhSVM10gHKAUFVX3lxTE9FLVdZRmxKTmFmQ194YnYyQkkyODlvLTBFSzViSkVJc2hqbFlPMWFQYkF2RjJiUEhYZHdxN0ZvVWlwcDBTZEtLTDduT0lFbC1mX2hpWDBFUVdTNFhYVzdha29pQWNUTndtVFR3ZDM3NTVUS3pwemZJSHRqbnRCZmUwTk8wV3hGVlFkOVQ1OHFUOHZrM2RuZEFzdEpYUFBSNkJQNGpzQ2UzNS0ycEpScW0zek1XSFFMV3ZaazlxeGVPc05IdVByTVU2UXc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "u-20261209-police-investigate-vandalism-at-mission-ev-chargin",
+    "d": "2026-12-09",
+    "title": "Police investigate vandalism at Mission EV charging station",
+    "body": "Police investigate vandalism at Mission EV charging station",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Mission City Record",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjBkTU5kclhNZTFVQzBzd1dOalF4c19HbnV1SFRWbjI4UGs3VDRyU1FLX3JQbWdDblJIaU5hRmVjYnJFYUdzNU9DRXk2QmFCMy1tQUNLOEVpOXhtSHhBcEF3WE5XZGxWOXQySHo0MEZpc0hRSTlrbTQ1UURRaHpydTlqMTdDRWJWZGtYNkk1bHF1TTVsUGpEQ0x6QmdqT0dxU3Zj?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-pace-panel-reports-inflation-reduction-act-impacts",
+    "d": "2026-12-09",
+    "title": "PACE Panel Reports Inflation Reduction Act Impacts on Patient Costs and Drug Development",
+    "body": "PACE Panel Reports Inflation Reduction Act Impacts on Patient Costs and Drug Development",
+    "why": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "type": "News",
+    "companies": [
+      "Inflation Reduction Act"
+    ],
+    "src": {
+      "t": "GeneOnline",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaDhycnRtcnEybDFTMkpaMTZxMUxJTlF4RmZONjVDWm5abG9LOENwcFJFV3JMRkZ0STllWUdSRGE4dE1PcnVUTk9XbWwtekFwYlotUzYtLVJqX0NUS1pxbFRTYkhaemYzR3pNdW1wXzlFTlA4OHRjbWY2TkNxUmtGZFJSZW9KVXAwV1lZTVRFTTdwMWdvRHhFS040ZkVxc1RXbXRRMHpOMzF3STQ2X29xenFxeWRRMUk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261208-battery-energy-storage-systems-how-they-work-and-w",
     "d": "2026-12-08",
     "title": "Battery Energy Storage Systems: How They Work and What Do They Mean for Loudoun?",
@@ -269,6 +443,72 @@
     "auto": true,
     "orgs": [
       "Mega Nirman"
+    ]
+  },
+  {
+    "id": "u-20261208-carbon-capture-not-financially-viable-without-stri",
+    "d": "2026-12-08",
+    "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+    "body": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+    "why": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "type": "Regulatory Change",
+    "companies": [],
+    "src": {
+      "t": "Utility Dive",
+      "u": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-10-mw-40-mwh-battery-energy-storage-systems-coveri",
+    "d": "2026-12-08",
+    "title": "10 MW 40 MWh battery energy storage systems covering 16 substations",
+    "body": "10 MW 40 MWh battery energy storage systems covering 16 substations",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Energy Storage Systems"
+    ],
+    "src": {
+      "t": "Gossip Lanka News",
+      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVHRDUzJFU0xYVjdUd0dLc2t5Y3pNY0FZNnRaSnp2VVo3dFBnbHhIblNKTkpOeGhvWmZ2TkNZajdfaHo0QUhWNHEzY21ZOVctd2k4Nm8xVFZKTmdwS012YU5RR0NBTkVtRnRWNVM4QnkyVTZTVVlTd3gwQWVUUmxESlVOY1hvb3JSRkJlOQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-duke-energy-highlights-investments-in-grid-reliabi",
+    "d": "2026-12-08",
+    "title": "Duke Energy highlights investments in grid reliability after summer storms",
+    "body": "Duke Energy highlights investments in grid reliability after summer storms",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Duke Energy"
+    ],
+    "src": {
+      "t": "WCPO 9 News",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXNYUVZfY044RHhla3BXSnhlSURSZVMtMjZaVHBYeGJEVTl2SW40bFRBVllIY1dneHFvQXhaY2tueEVpbXFzOHRFRUVwQk1UUzZ3bTZYelgzdlhkWE5tZWxQSnp4QWJySzhHbUJ1d3FNazlyTURrNDhxVlRsbkExVm5HQWlBQlh5WkFKeUliR0tITlBfcmRHN1hBdmFvbDVCcWwyOVczU0NLVGMwc1d4LXBwMFJ3amV6SkE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": [
+      "Duke Energy"
     ]
   },
   {
@@ -570,6 +810,28 @@
       "q": "news"
     },
     "addedAt": "2026-12-08T22:16:02.888Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-new-developments-in-safety-validation-for-sodium-i",
+    "d": "2026-12-07",
+    "title": "New Developments in Safety Validation for Sodium-Ion Battery Energy Storage Systems! BYD Secures the World’s First Certification in This Field",
+    "body": "New Developments in Safety Validation for Sodium-Ion Battery Energy Storage Systems! BYD Secures the World’s First Certification in This Field",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Energy Storage Systems"
+    ],
+    "src": {
+      "t": "Energytrend",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2eGs2emJJUzRTNXRiWHBzb29TdmVEYV9CZ2lLS3VkOVBaRkhaSzlnQUR2OHhwblJuTC11cnh5ZlFfSVczNmFWNkxIbTJ2WGN5LS1obTlra2JmQThpZ0ZMSndn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:22:14.834Z",
     "auto": true,
     "orgs": []
   },

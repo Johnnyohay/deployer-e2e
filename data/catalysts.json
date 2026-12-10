@@ -253,6 +253,50 @@
     "ref": "u-20261207-direct-air-capture"
   },
   {
+    "id": "c-20261215-sri-lanka-cabinet-approves-25-energy-storage-syste",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Sri Lanka Cabinet approves 25 energy storage systems",
+    "why": "A major infrastructure milestone for the country's renewable integration and grid stability.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261208-sri-lanka-cabinet-to-approve-25-energy-storage-sys"
+  },
+  {
+    "id": "c-20261215-belgium-relaunches-tender-for-735-mw-of-offshore-w",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Belgium relaunches tender for 735 MW of offshore wind power",
+    "why": "A significant step forward for European renewable generation capacity after a previous suspension.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261209-belgium-will-relaunch-tender-for-735-mw-of-offshor"
+  },
+  {
+    "id": "c-20261215-new-developments-in-safety-validation-for-sodium-i",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "New developments in safety validation for Sodium-Ion Battery Energy Storage Systems",
+    "why": "Critical progress in certifying next-generation battery technology for widespread adoption.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261207-new-developments-in-safety-validation-for-sodium-i"
+  },
+  {
+    "id": "c-20261215-pace-panel-reports-inflation-reduction-act-impacts",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "PACE Panel reports Inflation Reduction Act impacts on patient costs",
+    "why": "Relevant for understanding policy finance impacts on healthcare energy transitions.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "ref": "u-20261209-pace-panel-reports-inflation-reduction-act-impacts"
+  },
+  {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",
     "d": "2027-03-01",
     "approx": true,
