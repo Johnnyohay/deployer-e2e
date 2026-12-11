@@ -297,6 +297,107 @@
     "ref": "u-20261209-pace-panel-reports-inflation-reduction-act-impacts"
   },
   {
+    "id": "c-20261215-saudi-arabia-smart-grid-2026-conference",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Saudi Arabia Smart Grid 2026 Conference",
+    "why": "Major industry event focusing on smart grid infrastructure and energy storage advancements.",
+    "sectors": [
+      "gridmodernizationtransmi",
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261209-saudi-arabia-smart-grid-2026-sasg26"
+  },
+  {
+    "id": "c-20270115-belgium-offshore-wind-tender-relaunch",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Belgium Offshore Wind Tender Relaunch",
+    "why": "Relaunch of a tender for 735 MW of offshore wind power after a suspension in 2025.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261209-belgium-will-relaunch-tender-for-735-mw-of-offshor"
+  },
+  {
+    "id": "c-20270115-catl-sodium-ion-energy-storage-launch",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "CATL Sodium-Ion Energy Storage Launch",
+    "why": "Batch production begins and first shipments of sodium-ion energy storage systems are announced.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261210-catl-begins-batch-production-of-sodium-ion-energy-"
+  },
+  {
+    "id": "c-20270115-powerx-grid-scale-storage-delivery-to-banpu-japan",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "PowerX Grid-Scale Storage Delivery to Banpu Japan",
+    "why": "Delivery of grid-scale battery energy storage systems for an Extra-High Voltage Storage Project.",
+    "sectors": [
+      "batterystoragesystems",
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261210-powerx-delivers-grid-scale-battery-energy-storage-"
+  },
+  {
+    "id": "c-20270115-hisense-inverter-and-battery-storage-expansion-in-",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Hisense Inverter and Battery Storage Expansion in Vietnam",
+    "why": "Expansion of the product portfolio for inverters and battery storage systems in the Vietnamese market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261210-hisense-expands-its-inverter-and-battery-storage-p"
+  },
+  {
+    "id": "c-20270115-carbon-capture-viability-and-regulation-discussion",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Carbon Capture Viability and Regulation Discussion",
+    "why": "Analysis on the financial viability of carbon capture without strict regulation and potential additions to gas plants.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261208-carbon-capture-not-financially-viable-without-stri"
+  },
+  {
+    "id": "c-20270115-duke-energy-grid-reliability-investment-highlights",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Duke Energy Grid Reliability Investment Highlights",
+    "why": "Overview of investments made by Duke Energy to improve grid reliability following summer storms.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261208-duke-energy-highlights-investments-in-grid-reliabi"
+  },
+  {
+    "id": "c-20270115-egypt-japan-energy-storage-manufacturing-discussio",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Egypt-Japan Energy Storage Manufacturing Discussion",
+    "why": "Discussion between Egypt and Japan's Fuji Electric regarding local manufacturing of energy storage systems.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261208-egypt-japan-s-fuji-electric-discuss-local-manufact"
+  },
+  {
+    "id": "c-20270115-byd-sodium-ion-battery-safety-certification",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "BYD Sodium-Ion Battery Safety Certification",
+    "why": "Securing the world's first safety certification for sodium-ion battery energy storage systems.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261207-new-developments-in-safety-validation-for-sodium-i"
+  },
+  {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",
     "d": "2027-03-01",
     "approx": true,

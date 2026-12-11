@@ -1,5 +1,31 @@
 [
   {
+    "id": "u-20261211-nam-allies-to-doe-protect-bulk-power-systems-witho",
+    "d": "2026-12-11",
+    "title": "NAM, Allies to DOE: Protect Bulk-Power Systems Without Disrupting Supply Chains and Undermining Grid Reliability",
+    "body": "NAM, Allies to DOE: Protect Bulk-Power Systems Without Disrupting Supply Chains and Undermining Grid Reliability",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "NAM",
+      "DOE"
+    ],
+    "src": {
+      "t": "National Association of Manufacturers - NAM",
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDBFaVFpd2o2M19Ob3FScWplWlpxUm9nRTFpb1RnYzNicm5kRjJQV2RYWGlndVVjbkY2TFNjczFfVGJWb2I4eURKWjAtZEU3M1V2Wmg3NEd2eWxwRnpIckdoS011cGFZMkhnbVpmVjhUWkltVlRGd1FXenlhal9Vd2xXVFBqbHRaN3VyaHF5enV0WTk0Nm1LamRZQzVGb0laVUpxZk9zQlcySVFjQ3ZXYTZ3NkpPMFBkYXl4Yi03TVVoNDF5ZWc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "NAM",
+      "DOE"
+    ]
+  },
+  {
     "id": "u-20261210-when-red-tape-pulls-the-plug-on-ev-charging",
     "d": "2026-12-10",
     "title": "When Red Tape Pulls the Plug on EV Charging",
@@ -40,6 +66,223 @@
       "q": "news"
     },
     "addedAt": "2026-12-10T01:22:14.834Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-catl-begins-batch-production-of-sodium-ion-energy-",
+    "d": "2026-12-10",
+    "title": "CATL begins batch production of sodium-ion energy storage systems, ships first products",
+    "body": "CATL begins batch production of sodium-ion energy storage systems, ships first products",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "CATL"
+    ],
+    "src": {
+      "t": "CnEVPost",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWE5OFJJMUp0bHhsUDVFOXlTS0dDblgtTTFGd2U2dHc3dFZfZEwwOTZlWnVYdWxJbTJjQkpQUEpJRTctTjlxMXk3aVVTRVZncGJjY0l3NThfMlIwQTRYRGNqbVdqMlhrbllCbTFNdF9hVTlPUkVNNHhfeXhsSjlxZG12TDM3aHBKTlRua251Zk5Maks3R0E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "CATL"
+    ]
+  },
+  {
+    "id": "u-20261210-analyse-the-comparative-advantages-of-pumped-hydro",
+    "d": "2026-12-10",
+    "title": "Analyse the comparative advantages of Pumped Hydro Storage versus Battery Energy Storage Systems in India. How can a robust regulatory framework incentivize private investment in grid-scale storage? – GKToday",
+    "body": "Analyse the comparative advantages of Pumped Hydro Storage versus Battery Energy Storage Systems in India. How can a robust regulatory framework incentivize private investment in grid-scale storage? – GKToday",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Energy Storage Systems",
+      "Hydro Storage"
+    ],
+    "src": {
+      "t": "GK Today",
+      "u": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQbWt0RHZHRW1RdUJMS29hSkktdk1iaWQ5eFNGUlduaHIyNGxmNElPNVFHUTM4MzRPOWo0M091ek12RGl6R205RWdlVTExUDA2SGh1MU50bnR4WFFjYjNnVGFxaHZjSjM0SUFMSVQ1ZHJkS0VodWtkZzc3cmRKdl9BREJoVjJpWVhzNGdSQVdMV1ZfdzhNbGx5S1R4MVdQR3E5eUZyWUxNXzVzdE9ONm90WkJack1kMnUxSjNoRkNkdVMxRWpRLVczalZqbUhLcDdIakZLcm85eTQ2cnBkTzlBUS1qaV8tTlhIOEU4QXd5RkFqMFF6aHRReGVqZUFpaGFMWUp3SlNSTDBEUFZWdnc4ZkUtMHlNOERZeGtaZF9KdDBhR1pKU2hzXzRoYzJucXotVnRDakxfdEJmc3BxT3N6WXlULWFPODk4UDd6S3hyY0JTOVRvVFE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "Battery Energy Storage Systems",
+      "Hydro Storage"
+    ]
+  },
+  {
+    "id": "u-20261210-powerx-delivers-grid-scale-battery-energy-storage-",
+    "d": "2026-12-10",
+    "title": "PowerX Delivers Grid-Scale Battery Energy Storage Systems to Banpu Japan's Extra-High Voltage Storage Project",
+    "body": "PowerX Delivers Grid-Scale Battery Energy Storage Systems to Banpu Japan's Extra-High Voltage Storage Project",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Energy Storage Systems",
+      "Energy Storage Systems",
+      "Banpu Japan",
+      "PowerX Delivers"
+    ],
+    "src": {
+      "t": "Howl.Link",
+      "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zOUxhMTZGdkdfUjlUcGVMdDVfTm5EUGZrWU42cFRlN2FOQlRQWEV5b0JUb0F2UWlfS0NN?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "Energy Storage Systems",
+      "Banpu Japan",
+      "PowerX Delivers"
+    ]
+  },
+  {
+    "id": "u-20261210-experts-address-health-concerns-over-proposed-tran",
+    "d": "2026-12-10",
+    "title": "Experts address health concerns over proposed transmission lines",
+    "body": "Experts address health concerns over proposed transmission lines",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "WPTA | 21Alive | Fort Wayne, IN",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXJqNVM3a1lFOVdnV1dRcUxWMUxYb09wRlR3a0tIOTQ1bXBySXRhZHlodU1HNDE4YWFzZDhVTkxacmllRGdzeVJINlpjUU5aeHVCeWhjbTQtUC1iWVJtOWtINE1VcHV6SGZ6a0JRUjgwUXZ4S1FtelFwdUU4TGVUY0ZqZ3lETkU1TzdIazNCVDl0Y0FLdndsdkNJTzV3X0xhdkNTTG1Hdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-new-bill-would-give-virginia-localities-a-say-in-w",
+    "d": "2026-12-10",
+    "title": "New bill would give Virginia localities a say in where Valley Link can put controversial transmission lines",
+    "body": "New bill would give Virginia localities a say in where Valley Link can put controversial transmission lines",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Valley Link"
+    ],
+    "src": {
+      "t": "WRIC ABC 8News",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOajFSU2VzZ2dOSEFlOEprN1F1RTdTM0VzN2Jkck5ERDNZcXlQWGVZeFRYQnRHRnZ5d0NMUlZRMktSN1dDWTkwSWZVV3pSMmFGdUVTdmg1TGdtQzFkMmNrNWhlZENpcXRCVXBsTW5TSnItZzFYTFMzZkcyYzMwZ0pBOWdQcUhha0xwQlB6RjBiWW9DcGx5V2VWaWxR0gGfAUFVX3lxTE1Hb3I1SHdfaUlCdUpHRk41SjU5YXdoRi1mNEItdV9RaFFoUTZxQ19DSGdFMlFRQjl5QjhGQVY2WHNzbVBIdXhuRlREWVBWMnhBNW04T0pkYkZ1cFhkVk42bGNNVkFVZ0MxcWpzc2pjX0JmQVNvR3ZkbGNfdFMyWW5WS19waDAxMkMzSzRUdHp1YWV6cUEtZktoMHFhem1ORQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "Valley Link"
+    ]
+  },
+  {
+    "id": "u-20261210-hisense-expands-its-inverter-and-battery-storage-p",
+    "d": "2026-12-10",
+    "title": "Hisense expands its inverter and battery storage product portfolio in Vietnam.",
+    "body": "Hisense expands its inverter and battery storage product portfolio in Vietnam.",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Hisense"
+    ],
+    "src": {
+      "t": "Vietnam.vn",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm0wU1ZMUEJuN2Y3MDNMMkZCek5zdnI0bENYWkp6Xy1tQURJeHFqOHZzN2o5SnhsNUtlUWR0VnV3ZFdRZmw3S3ZjckhiMjdYOWVjZzlPeGN5UXFKeWxsLUZlcllmUU1BcDNhNHUxRW5EMENPNmtQQnBacC0zSHJudUhhcUxvSUNTbklFSlhHa3ZjN2xRc3lZZFA3bDM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "Hisense"
+    ]
+  },
+  {
+    "id": "u-20261210-apple-forays-into-offshore-wind-power-with-new-off",
+    "d": "2026-12-10",
+    "title": "Apple Forays into Offshore Wind Power with New Offtake Agreement in Germany",
+    "body": "Apple Forays into Offshore Wind Power with New Offtake Agreement in Germany",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [
+      "Apple"
+    ],
+    "src": {
+      "t": "Offshore Wind",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVZzNGZGMEJDaFNPRFpuNWlXdzRyUzhvVkRadmZKT0Qtanp2ZDQ3Umh4T3dRVWV6dTFjS2hWUTBCWW1TczNlOTVYWEhGMloyNDhVeHhoekN4OXRJaW52b3NDN1VXWktmZ3RaeDctTjg0bkZoMG81eUVpY2lmTkRhb2lnUktqZGhsUW5YaTNKZnBmQWswa2pQcnVIUXAtV2Q5bWl0MkxuZGtwSGQ3ejliM2tTR25JZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "u-20261210-apple-makes-first-offshore-wind-power-purchase-wit",
+    "d": "2026-12-10",
+    "title": "Apple Makes First Offshore Wind Power Purchase with 100MW EnBW Deal",
+    "body": "Apple Makes First Offshore Wind Power Purchase with 100MW EnBW Deal",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [
+      "Wind",
+      "Apple Makes First"
+    ],
+    "src": {
+      "t": "Offshore Engineer Magazine",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdU54OXRhM3pkRWIwSEFWWXQ1a2RtOXFCaDJWdHFxNXV4Rk1INmo5Q28wZHVzN01vS2RLMnFxbzJaTG5lSG9mOS1GOHhucE9TY3lWZy0xOExibkhvNEVNWldFeGtSNmpWR0NQa3NtMW5vRWYySzcyUWpTS0NvVGZJTU5OMFBRQkhCVVdLcVJrLUNRd1BOWUkzWkJmVFFrY0hkbUpOSUd5R0o?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "Wind",
+      "Apple Makes First"
+    ]
+  },
+  {
+    "id": "u-20261210-belvedere-square-gets-new-ev-charging-station-in-b",
+    "d": "2026-12-10",
+    "title": "Belvedere Square gets new EV charging station in Baltimore",
+    "body": "Belvedere Square gets new EV charging station in Baltimore",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yahoo",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFNXRXYzbnlfSFFIZFF6OE9fLURsYkFtTjZxUXFIb3o0enJFLU5lY0ZsbkxBNWVmc0NDdXZTa01OUkR5dG9xY0MybmVmUHNWRWdrck9oREQzRkFMdHBYUEltTE44d3l1dlRtcDc4N3NjZDFUWGRhci1DRG55aWFpSmxqRUdYeW9LMXc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
     "auto": true,
     "orgs": []
   },
@@ -509,6 +752,30 @@
     "auto": true,
     "orgs": [
       "Duke Energy"
+    ]
+  },
+  {
+    "id": "u-20261208-egypt-japan-s-fuji-electric-discuss-local-manufact",
+    "d": "2026-12-08",
+    "title": "Egypt, Japan’s Fuji Electric discuss local manufacturing of energy storage systems - Energy - Business",
+    "body": "Egypt, Japan’s Fuji Electric discuss local manufacturing of energy storage systems - Energy - Business",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Fuji Electric"
+    ],
+    "src": {
+      "t": "Ahram Online",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2d5X25GVWMxUWJ4YU52SDFWTjhVOUdyWTNXVC0wbFpJYUhkVzhQRFNwNklETE04QmtseTJWRUZmMG9WLWZ4SVZ6aFdwYnYxTkRXekoyX1h5TmZ1OVlxTURtRjNoanlGUi1RQ0llNm02YUFydHh3aEpJSGxIa0xaenF5bXFpZDVkRGU5YjJjZldzbFJoX0Q1Q0hqNXBUM2o5ZEQ2LXJzdTYzSnNKSlVlRW5UNkxwS0Rzb3NEblBlNEhOaUo1QjlqdW1BbmU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:13:12.396Z",
+    "auto": true,
+    "orgs": [
+      "Fuji Electric"
     ]
   },
   {

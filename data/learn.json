@@ -44,6 +44,20 @@
     },
     {
      "kind": "story",
+     "title": "Apple Forays into Offshore Wind Power with New Offtake Agreement in Germany",
+     "date": "2026-12-10",
+     "source": "Offshore Wind",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVZzNGZGMEJDaFNPRFpuNWlXdzRyUzhvVkRadmZKT0Qtanp2ZDQ3Umh4T3dRVWV6dTFjS2hWUTBCWW1TczNlOTVYWEhGMloyNDhVeHhoekN4OXRJaW52b3NDN1VXWktmZ3RaeDctTjg0bkZoMG81eUVpY2lmTkRhb2lnUktqZGhsUW5YaTNKZnBmQWswa2pQcnVIUXAtV2Q5bWl0MkxuZGtwSGQ3ejliM2tTR25JZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Apple Makes First Offshore Wind Power Purchase with 100MW EnBW Deal",
+     "date": "2026-12-10",
+     "source": "Offshore Engineer Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdU54OXRhM3pkRWIwSEFWWXQ1a2RtOXFCaDJWdHFxNXV4Rk1INmo5Q28wZHVzN01vS2RLMnFxbzJaTG5lSG9mOS1GOHhucE9TY3lWZy0xOExibkhvNEVNWldFeGtSNmpWR0NQa3NtMW5vRWYySzcyUWpTS0NvVGZJTU5OMFBRQkhCVVdLcVJrLUNRd1BOWUkzWkJmVFFrY0hkbUpOSUd5R0o?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Belgium will relaunch tender for 735 MW of offshore wind power in the Princess Elisabeth Zone after suspending it in 2025.",
      "date": "2026-12-09",
      "source": "Energía Estratégica",
@@ -55,20 +69,6 @@
      "date": "2026-12-09",
      "source": "The Apple Post",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3B1LXUwMEtCMjdoZDBweE1pMER5UTUtLW5EMkREdU5yNHdIQXBPeHA3Vl85ZzJaUFhUb0lRbkk0YmloRUp6UEpZdWtDakxiSjZGcTBBVXpzaUZxVWk0enM4SDJxWUhyNUNRek56T1ppdkFIQ2Q4c0hlcFJ3czV3LXp3NlgzNzlTQjhTVlRCak0yaXVKUndOcjI4Q25oZU14aG84VGxMSUxkQ0ZtbDBIVzNORjhnb3B5c3ZBX081U0FhSVM10gHKAUFVX3lxTE9FLVdZRmxKTmFmQ194YnYyQkkyODlvLTBFSzViSkVJc2hqbFlPMWFQYkF2RjJiUEhYZHdxN0ZvVWlwcDBTZEtLTDduT0lFbC1mX2hpWDBFUVdTNFhYVzdha29pQWNUTndtVFR3ZDM3NTVUS3pwemZJSHRqbnRCZmUwTk8wV3hGVlFkOVQ1OHFUOHZrM2RuZEFzdEpYUFBSNkJQNGpzQ2UzNS0ycEpScW0zek1XSFFMV3ZaazlxeGVPc05IdVByTVU2UXc?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "BIG MEGA Renewable Energy advances 102-MW Romanian wind farm",
-     "date": "2026-12-08",
-     "source": "Renewables Now",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1ZQSXhLQzczQlhMc3oyUnJfamU1TThwNU5fRnhGMXFaR3BxZ1daY002d3hhQUYwUGtIRERmX1FiSUlOOXRJVE83LWFhYm84cmprZEpSMjVXbjBTRzJiTHVHbWpoTWlKSEJIMk5xSEg2T2tGdklld0QxU2hSYU1ERFBUVHZFWU94aGI0MlpLYVktU3QwNlhSa2VjQ3RjMkZOV3c?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "PACE Panel Reports Inflation Reduction Act Impacts on Patient Costs and Drug Development",
-     "date": "2026-12-09",
-     "source": "GeneOnline",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaDhycnRtcnEybDFTMkpaMTZxMUxJTlF4RmZONjVDWm5abG9LOENwcFJFV3JMRkZ0STllWUdSRGE4dE1PcnVUTk9XbWwtekFwYlotUzYtLVJqX0NUS1pxbFRTYkhaemYzR3pNdW1wXzlFTlA4OHRjbWY2TkNxUmtGZFJSZW9KVXAwV1lZTVRFTTdwMWdvRHhFS040ZkVxc1RXbXRRMHpOMzF3STQ2X29xenFxeWRRMUk?oc=5"
     }
    ],
    "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost per unit of electricity over a plant's lifetime, including capital and fuel. However, LCOE alone is insufficient because it ignores time effects like intermittency, where renewable sources do not generate power when needed. Dispatchability refers to the ability to ramp up or down quickly to match demand swings.\n\nWithout dispatchability, energy cannot be sold at peak prices. The energy efficiency gap exists because policies focus on supply-side generation while ignoring demand-side conservation [13]. This gap suggests we must consider load-shifting strategies alongside building new plants.\n\nThermal storage allows buildings to charge during off-peak times and discharge during expensive peaks, adding value beyond simple generation [66]. We also need Levelized Avoided Cost (LACE), which measures savings from not having to build new capacity [14]. Recent WTO reports on US tax credits highlight how policy incentives drive these economic decisions [World Trade Organization].",
@@ -132,24 +132,24 @@
     },
     {
      "kind": "story",
-     "title": "Battery Energy Storage Systems: How They Work and What Do They Mean for Loudoun?",
-     "date": "2026-12-08",
-     "source": "LoudounNow.com",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTU9HakpPZGMwMjNRaVdDRHFRMTFYVFp4NFM1bTh4dlFxQVM5UHpFYjFMUDdXSzhiUXYwLURiYUJ2ZzNDRm9vNFJpQkduTHN5ekpIajU4MUdqZUZJa3djVk9YNllRbnh1U3FYX25CdlcyWXRVVmgxQVI3YWlKWUs2NFNVTXlCZlhoODFvN3l0b01fcHB6eDFxMnhPajZ5RDVIby1WeW1RSHViTkFrQTZuZ0M5LTVLQktjamtXYlY5Tmp3eEx2VUViTWM5Y2xCOFY2dU9VZjJwWVVkQ1dob1ZzZDJGRTFTS2NVaDdLMFZoNGdwZw?oc=5"
+     "title": "CATL begins batch production of sodium-ion energy storage systems, ships first products",
+     "date": "2026-12-10",
+     "source": "CnEVPost",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWE5OFJJMUp0bHhsUDVFOXlTS0dDblgtTTFGd2U2dHc3dFZfZEwwOTZlWnVYdWxJbTJjQkpQUEpJRTctTjlxMXk3aVVTRVZncGJjY0l3NThfMlIwQTRYRGNqbVdqMlhrbllCbTFNdF9hVTlPUkVNNHhfeXhsSjlxZG12TDM3aHBKTlRua251Zk5Maks3R0E?oc=5"
     },
     {
      "kind": "story",
-     "title": "One technology — different business objectives: how Ukrainian enterprises use energy storage systems",
-     "date": "2026-12-08",
-     "source": "Українські Національні Новини (УНН)",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2JIbzRaVFBBRDl3aVFzbEpCNmlaaVNmbTl2ODMtYmItbGdmamFIZmZCTWwzdFUzcFRXUF9LWFE3OGlEZXdJdGRPcWh4amNKZi02VFdZNXFfUTg0NURSMjh1RU1Pa2NyZE5fcjlFRk5obmh4YjZlWDFmS2RnaGNEVTBEemctaWk3cFNtdnFPVGpJY2phRGcya1VMMlFIN2lXUndsNjZELTA5OTd1QmxNdlVLMEVDa3Q2MnRvTtIBuwFBVV95cUxNZi1qZkZHMC16TzJ0SUVwRlhJOHc0eF8tRGprenlwbVpFWXlTcXlfbEtuZnBEd0hmcXJaYmVfb1Y4NkNlaTlTM2tXclVXMWRmWkZBYXJjRGdSVHkwUlVSbkx4OXlLX1BaVGVFN25PSTVvRnhqeVVQNVNnbzhfZkluMkZUakVTMFlobG1QVlppOWxUZlVFNWhzejFuTm40Z1YwdXRnUzA5eVZ2Mm1hekFJS3F4MVVwR1ItSl8w?oc=5"
+     "title": "Analyse the comparative advantages of Pumped Hydro Storage versus Battery Energy Storage Systems in India. How can a robust regulatory framework incentivize private investment in grid-scale storage? – GKToday",
+     "date": "2026-12-10",
+     "source": "GK Today",
+     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQbWt0RHZHRW1RdUJMS29hSkktdk1iaWQ5eFNGUlduaHIyNGxmNElPNVFHUTM4MzRPOWo0M091ek12RGl6R205RWdlVTExUDA2SGh1MU50bnR4WFFjYjNnVGFxaHZjSjM0SUFMSVQ1ZHJkS0VodWtkZzc3cmRKdl9BREJoVjJpWVhzNGdSQVdMV1ZfdzhNbGx5S1R4MVdQR3E5eUZyWUxNXzVzdE9ONm90WkJack1kMnUxSjNoRkNkdVMxRWpRLVczalZqbUhLcDdIakZLcm85eTQ2cnBkTzlBUS1qaV8tTlhIOEU4QXd5RkFqMFF6aHRReGVqZUFpaGFMWUp3SlNSTDBEUFZWdnc4ZkUtMHlNOERZeGtaZF9KdDBhR1pKU2hzXzRoYzJucXotVnRDakxfdEJmc3BxT3N6WXlULWFPODk4UDd6S3hyY0JTOVRvVFE?oc=5"
     },
     {
      "kind": "story",
-     "title": "Sri Lanka Cabinet to approve 25 energy storage systems of 600 MWh",
-     "date": "2026-12-08",
-     "source": "EconomyNext",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV21LWmJTNFRXMXllWG9aOXJvbGFjbUc2U1JPSzFmRXIyekhsUTQyRXJQTkV3QjdSY3FIZXFhU2Y2cE84TXdDSXRwVjJud1FJZTdPU2E0TkJrM1BMUHlaOVRTZ0hheDh5Y1Zoemt0di1pTU5vbUpkSmIzT0hZVFNxTHN4MHc4STFPYTZiUnpUbWl1OFNBdS1OaFNscmgtUQ?oc=5"
+     "title": "PowerX Delivers Grid-Scale Battery Energy Storage Systems to Banpu Japan's Extra-High Voltage Storage Project",
+     "date": "2026-12-10",
+     "source": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zOUxhMTZGdkdfUjlUcGVMdDVfTm5EUGZrWU42cFRlN2FOQlRQWEV5b0JUb0F2UWlfS0NN?oc=5"
     },
     {
      "kind": "story",
@@ -224,24 +224,24 @@
     },
     {
      "kind": "story",
-     "title": "Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
-     "date": "2026-12-09",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXFCMktoOTNsQWtib1RPc1ZtbVBtTEMxNlpFVGJUaDhjcVQ2TFY5bnFpVFBkdGNlN2ZweGtGVWp6dTFYelR3dHNfR2JwVENsNW5yTm1tMlpuVWRtWklpaEs1M1FWUGFpZUs3V1I4UHFGUXltdGxwMTA3NkREZHhzRlROQ0hib0NDTWJKU2x0UV84LWRDN3hQR0VhREs?oc=5"
+     "title": "NAM, Allies to DOE: Protect Bulk-Power Systems Without Disrupting Supply Chains and Undermining Grid Reliability",
+     "date": "2026-12-11",
+     "source": "National Association of Manufacturers - NAM",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDBFaVFpd2o2M19Ob3FScWplWlpxUm9nRTFpb1RnYzNicm5kRjJQV2RYWGlndVVjbkY2TFNjczFfVGJWb2I4eURKWjAtZEU3M1V2Wmg3NEd2eWxwRnpIckdoS011cGFZMkhnbVpmVjhUWkltVlRGd1FXenlhal9Vd2xXVFBqbHRaN3VyaHF5enV0WTk0Nm1LamRZQzVGb0laVUpxZk9zQlcySVFjQ3ZXYTZ3NkpPMFBkYXl4Yi03TVVoNDF5ZWc?oc=5"
     },
     {
      "kind": "story",
-     "title": "Saudi Arabia Smart Grid 2026 (SASG26)",
-     "date": "2026-12-09",
-     "source": "Hitachi Energy",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2NUYVhwSV91aWhPemxTWVBVZnhzanBWQzZmM3ZOcDlmNmlVbkVBSDdvcExvOUFmX0pyQlc0M3hXbDZObUhGbG1lNDRid0RQZDJMb1JwTU1yeTZ1dGdPbk1CaHNlMDBnbTlyNzhvMjQ5clJOVG15eXV6clc5Vm0wR2JnWldaS2szWEZ0UDNQU0VGUjZfVnNBdnlFYnRQMDN2a1VsQ3NvRkVsX3l5RmdoNUdFUWRuQQ?oc=5"
+     "title": "Experts address health concerns over proposed transmission lines",
+     "date": "2026-12-10",
+     "source": "WPTA | 21Alive | Fort Wayne, IN",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXJqNVM3a1lFOVdnV1dRcUxWMUxYb09wRlR3a0tIOTQ1bXBySXRhZHlodU1HNDE4YWFzZDhVTkxacmllRGdzeVJINlpjUU5aeHVCeWhjbTQtUC1iWVJtOWtINE1VcHV6SGZ6a0JRUjgwUXZ4S1FtelFwdUU4TGVUY0ZqZ3lETkU1TzdIazNCVDl0Y0FLdndsdkNJTzV3X0xhdkNTTG1Hdw?oc=5"
     },
     {
      "kind": "story",
-     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price and Data",
-     "date": "2026-12-08",
-     "source": "Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40UFptTk8zR09lNXFrVDFCcEZCZHFNdDBjOHpONk5xbmpWSTBTYjZ1OFZ0ajNDX1VJZjMwVmZaOVYzQ1NkX19sQnhSeWY3eEladW8yYnk3QWNGaWVFYkFkWFA5MktQek9j?oc=5"
+     "title": "New bill would give Virginia localities a say in where Valley Link can put controversial transmission lines",
+     "date": "2026-12-10",
+     "source": "WRIC ABC 8News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOajFSU2VzZ2dOSEFlOEprN1F1RTdTM0VzN2Jkck5ERDNZcXlQWGVZeFRYQnRHRnZ5d0NMUlZRMktSN1dDWTkwSWZVV3pSMmFGdUVTdmg1TGdtQzFkMmNrNWhlZENpcXRCVXBsTW5TSnItZzFYTFMzZkcyYzMwZ0pBOWdQcUhha0xwQlB6RjBiWW9DcGx5V2VWaWxR0gGfAUFVX3lxTE1Hb3I1SHdfaUlCdUpHRk41SjU5YXdoRi1mNEItdV9RaFFoUTZxQ19DSGdFMlFRQjl5QjhGQVY2WHNzbVBIdXhuRlREWVBWMnhBNW04T0pkYkZ1cFhkVk42bGNNVkFVZ0MxcWpzc2pjX0JmQVNvR3ZkbGNfdFMyWW5WS19waDAxMkMzSzRUdHp1YWV6cUEtZktoMHFhem1ORQ?oc=5"
     },
     {
      "kind": "story",
@@ -513,10 +513,10 @@
     },
     {
      "kind": "story",
-     "title": "Smart Grid Award Finalist: Wattsmart Battery VPP Program",
-     "date": "2026-12-03",
-     "source": "POWER Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWFKbVBEc001SDVHNDEwWmstdFBvdkoxajZuR0xmT1lHeTNnLW1QRVlWOUJFYUNUamp0ZlQtZUhnSmlvTXloTGRvX2o0elNibkFIVFo4bE9hZFJmQ05pMUYyejZYYWJIWDZLSU1uWVM5ZjNXbDlCMF9WN0M1VW5oa294M0cwTmQ2?oc=5"
+     "title": "Hisense expands its inverter and battery storage product portfolio in Vietnam.",
+     "date": "2026-12-10",
+     "source": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm0wU1ZMUEJuN2Y3MDNMMkZCek5zdnI0bENYWkp6Xy1tQURJeHFqOHZzN2o5SnhsNUtlUWR0VnV3ZFdRZmw3S3ZjckhiMjdYOWVjZzlPeGN5UXFKeWxsLUZlcllmUU1BcDNhNHUxRW5EMENPNmtQQnBacC0zSHJudUhhcUxvSUNTbklFSlhHa3ZjN2xRc3lZZFA3bDM?oc=5"
     },
     {
      "kind": "story",
@@ -597,10 +597,10 @@
     },
     {
      "kind": "story",
-     "title": "Police investigate vandalism at Mission EV charging station",
-     "date": "2026-12-09",
-     "source": "Mission City Record",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjBkTU5kclhNZTFVQzBzd1dOalF4c19HbnV1SFRWbjI4UGs3VDRyU1FLX3JQbWdDblJIaU5hRmVjYnJFYUdzNU9DRXk2QmFCMy1tQUNLOEVpOXhtSHhBcEF3WE5XZGxWOXQySHo0MEZpc0hRSTlrbTQ1UURRaHpydTlqMTdDRWJWZGtYNkk1bHF1TTVsUGpEQ0x6QmdqT0dxU3Zj?oc=5"
+     "title": "Belvedere Square gets new EV charging station in Baltimore",
+     "date": "2026-12-10",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFNXRXYzbnlfSFFIZFF6OE9fLURsYkFtTjZxUXFIb3o0enJFLU5lY0ZsbkxBNWVmc0NDdXZTa01OUkR5dG9xY0MybmVmUHNWRWdrck9oREQzRkFMdHBYUEltTE44d3l1dlRtcDc4N3NjZDFUWGRhci1DRG55aWFpSmxqRUdYeW9LMXc?oc=5"
     },
     {
      "kind": "story",

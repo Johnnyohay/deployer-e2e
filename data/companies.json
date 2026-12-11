@@ -185,7 +185,7 @@
     ],
     "about": "Systems for storing electrical energy to balance grid load and provide backup power.",
     "aliases": [],
-    "latest": "2026-12-08: Battery Energy Storage Systems: How They Work and What Do They Mean for Loudoun?",
+    "latest": "2026-12-10: Analyse the comparative advantages of Pumped Hydro Storage versus Battery Energy Storage Systems in India. How can a robust regulatory framework incentivize private investment in grid-scale storage? – GKToday",
     "addedAt": "2026-12-08T00:28:19.534Z"
   },
   {
@@ -253,5 +253,19 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-10T01:27:42.793Z"
+  },
+  {
+    "id": "energy-storage-systems",
+    "name": "Energy Storage Systems",
+    "kind": "technology",
+    "type": "Technology",
+    "sectors": [
+      "batterystoragesystems",
+      "gridmodernizationtransmi"
+    ],
+    "about": "Grid-scale battery energy storage systems deployed for high-voltage storage projects, including LFP technology and smart grid integration.",
+    "aliases": [],
+    "latest": "2026-12-10: PowerX Delivers Grid-Scale Battery Energy Storage Systems to Banpu Japan's Extra-High Voltage Storage Project",
+    "addedAt": "2026-12-11T04:22:12.765Z"
   }
 ]
