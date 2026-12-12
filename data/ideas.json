@@ -1,5 +1,38 @@
 [
   {
+    "id": "i-20261212-2026-12-11",
+    "t": "2026-12-11",
+    "what": "A startup building modular, containerized battery storage for sub-stations in emerging markets (e.g., India/Kerala) faces a pivot from pure hardware sales to 'storage-as-a-service' models. The news on KSEB's proposal for 50 decentralized systems and CATL's sodium-ion production suggests the market is shifting toward cost-effective, localized solutions that don't rely solely on lithium supply chains.",
+    "why": "The combination of grid instability in developing regions (Kerala crisis) and global manufacturing shifts (CATL sodium-ion, Hisense Vietnam expansion) creates a window for businesses that can deploy storage faster than traditional utility-scale projects. Investors should look for teams solving the 'connectivity' bottleneck mentioned by Lapp Group, as this is the current friction point for adoption.",
+    "sectors": [
+      "batterystoragesystems",
+      "energypolicyfinance"
+    ],
+    "at": "2026-12-12"
+  },
+  {
+    "id": "i-20261212-2026-12-11",
+    "t": "2026-12-11",
+    "what": "Virtual power plants (VPPs) are moving from theoretical hype to regulatory reality due to new permitting laws that streamline aggregation. However, success depends on solving the 'last mile' of grid interconnection and proving reliability to utility operators.",
+    "why": "Stories about VPPs finally taking off under new laws, coupled with the Texas data center audit showing speculative buildouts, indicate a bifurcation in the market: reliable, aggregated demand response is viable, while speculative infrastructure without end-use contracts is not. The deal structure must prioritize regulatory compliance and proven dispatch capability over sheer scale.",
+    "sectors": [
+      "gridmodernizationtransmi",
+      "batterystoragesystems"
+    ],
+    "at": "2026-12-12"
+  },
+  {
+    "id": "i-20261212-2026-12-10",
+    "t": "2026-12-10",
+    "what": "EV charging infrastructure startups are facing a dual threat: physical vandalism (Mission City) and bureaucratic red tape that increases deployment costs. The solution lies in 'frictionless' payment systems and simplified permitting, not just better hardware.",
+    "why": "With news on red tape blocking EV networks and vandalism at stations, the viable business model is one that integrates with existing local utility grids to bypass complex permitting (like the Virginia bill context) and offers robust security features. Pure-play charging hardware startups are becoming a 'dumb pipe' without these operational moats.",
+    "sectors": [
+      "evcharginginfrastructure",
+      "energypolicyfinance"
+    ],
+    "at": "2026-12-12"
+  },
+  {
     "id": "i-20261205-2026-12-05",
     "t": "2026-12-05",
     "what": "A deal structure that pairs a grid-forming flow battery operator with a 5G modem provider to sell 'autonomous substation' packages, leveraging the China study tour and Samsung SDI's US LFP shipments.",

@@ -88,5 +88,70 @@
     "long": "Carbon removal encompasses technologies that actively extract carbon dioxide from the atmosphere or industrial emission streams and store it in geological formations or biomass for long periods. Unlike mitigation, which prevents new emissions, removal addresses historical accumulation to achieve negative emissions necessary for net-zero goals. Direct Air Capture (DAC) is a prominent example, requiring significant energy input but offering the ability to remove CO2 regardless of its source. For climate tech investors, this sector faces unique challenges regarding cost per ton and scalability, making it distinct from renewable generation in terms of business model and risk profile.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
     "at": "2026-12-05"
+  },
+  {
+    "term": "EV",
+    "aliases": [],
+    "topic": "main",
+    "short": "An automobile powered by a battery instead of gasoline, representing the core hardware asset in the transportation electrification market.",
+    "long": "For an investor, EVs are not just cars; they are the primary vehicle for decarbonizing personal and commercial transport. The business model relies on selling the unit and managing the subsequent lifecycle through charging infrastructure and battery recycling. Unlike internal combustion engines, EVs have zero tailpipe emissions but require significant grid capacity and supply chain management for lithium and cobalt. Understanding EV economics involves analyzing total cost of ownership versus fuel savings, which drives adoption rates and creates demand for complementary services like fast-charging networks.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-12"
+  },
+  {
+    "term": "MW",
+    "aliases": [],
+    "topic": "main",
+    "short": "A standard unit measuring the rate of power generation or consumption, equivalent to one million watts.",
+    "long": "In energy infrastructure, MW quantifies the scale of projects you evaluate. A 100-MW wind farm generates enough electricity to power roughly 10,000 homes simultaneously. Investors must distinguish between capacity (MW) and energy output (MWh), as generation hours vary by weather and location. When reviewing a project proposal, ask how many MW are installed versus how much energy is actually produced annually. This distinction determines revenue projections, grid integration costs, and the return on investment for large-scale renewable assets.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-12"
+  },
+  {
+    "term": "GRID",
+    "aliases": [
+      "Power Grid"
+    ],
+    "topic": "main",
+    "short": "The interconnected network of wires and digital systems that transports electricity from generators to consumers.",
+    "long": "The grid is the critical bottleneck for renewable energy adoption. Upgrading it requires massive capital expenditure to handle intermittent sources like wind and solar. A smart grid integrates digital technology to balance supply and demand in real-time, preventing blackouts and optimizing flow. For venture capitalists, investing in grid modernization means backing software firms that manage load balancing or hardware companies building high-voltage transmission lines. The business case hinges on reliability, cost reduction through efficiency, and enabling higher renewable penetration without compromising stability.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-12"
+  },
+  {
+    "term": "ETF",
+    "aliases": [],
+    "topic": "main",
+    "short": "A financial basket that tracks a specific sector or index, allowing investors to buy exposure to many companies with a single trade.",
+    "long": "An ETF is a vehicle for diversified investment rather than direct business ownership. When an ETF like the Clean Edge Smart Grid fund performs well, it indicates broad market confidence in the sector's growth trajectory. For a VC entering this space, understanding ETFs helps gauge aggregate sentiment and liquidity. However, ETFs do not offer the same control or downside protection as equity stakes in individual startups. Investors should view ETF performance as a barometer for industry health but remain cautious about relying on them for active portfolio management compared to direct venture investments.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-12"
+  },
+  {
+    "term": "PM",
+    "aliases": [],
+    "topic": "main",
+    "short": "The elected leader of a country whose decisions on policy and infrastructure directly impact energy projects.",
+    "long": "Political stability is often the single biggest risk factor for international energy deals. A change in PM can alter tax codes, subsidy structures, or regulatory frameworks overnight. When evaluating cross-border transmission lines or renewable tenders, assess the tenure and ideology of the current PM. In some regions, a new administration may prioritize green energy while others focus on fossil fuels. Understanding local political dynamics allows investors to anticipate policy shifts that could accelerate or derail long-term infrastructure investments.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-12"
+  },
+  {
+    "term": "GW",
+    "aliases": [],
+    "topic": "main",
+    "short": "A unit of power equal to one billion watts, typically used to describe massive energy generation facilities.",
+    "long": "Gigawatts represent the scale of utility-level power plants, such as large offshore wind farms or nuclear stations. One GW can power millions of households continuously. Unlike smaller commercial projects, GW-scale developments involve complex permitting, international coordination, and specialized engineering. For investors, this scale implies higher capital requirements but also greater potential revenue streams. The business model often involves long-term Power Purchase Agreements (PPAs) with governments or corporations to guarantee income over decades.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-12"
+  },
+  {
+    "term": "LFP",
+    "aliases": [],
+    "topic": "main",
+    "short": "A specific type of rechargeable battery chemistry known for safety and low cost but lower energy density.",
+    "long": "LFP batteries dominate the EV market due to their thermal stability and cheaper raw materials compared to nickel-based chemistries. However, they store less energy per kilogram, making them less ideal for long-range electric aircraft or heavy-duty trucks requiring high energy density. Investors must weigh the trade-off between cost and range when backing battery startups. The business case for LFP is strongest in mass-market passenger cars where price sensitivity outweighs range anxiety, but niche applications demanding higher density may require alternative technologies.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-12"
   }
 ]

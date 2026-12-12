@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "15 new stories since the last brief. The busiest areas: grid modernization & transmission and battery storage systems.",
+  "stories": [
+    {
+      "tag": "Battery Storage Systems",
+      "h": "Battery Energy Storage Systems: Anforderungen an Connectivity",
+      "what": "Battery Energy Storage Systems: Anforderungen an Connectivity",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261211-battery-energy-storage-systems-anforderungen-an-co"
+    },
+    {
+      "tag": "Energy Policy & Finance",
+      "h": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+      "what": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+      "you": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+      "ref": "u-20261211-joe-manchin-s-biggest-mistake-on-the-inflation-red"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "POWERGRID Forms 51:49 Joint Venture With Nepal Electricity Authority For Cross-Border Transmission Lines",
+      "what": "POWERGRID Forms 51:49 Joint Venture With Nepal Electricity Authority For Cross-Border Transmission Lines",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261211-powergrid-forms-51-49-joint-venture-with-nepal-ele"
+    },
+    {
+      "tag": "Renewable Generation",
+      "h": "Apple signs its first offshore wind power purchase agreement",
+      "what": "Apple signs its first offshore wind power purchase agreement",
+      "you": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+      "ref": "u-20261211-apple-signs-its-first-offshore-wind-power-purchase"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "EV charging station in works for Barry’s Bay",
+      "what": "EV charging station in works for Barry’s Bay",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261211-ev-charging-station-in-works-for-barry-s-bay"
+    }
+  ],
+  "watch": {
+    "h": "Sri Lanka Cabinet to approve 25 energy storage systems of 600 MWh",
+    "why": "Around December 15. Approval marks a significant step in expanding regional energy storage capacity."
+  },
+  "idea": {
+    "h": "2026-12-05",
+    "why": "A deal structure that pairs a grid-forming flow battery operator with a 5G modem provider to sell 'autonomous substation' packages, leveraging the China study tour and Samsung SDI's US LFP shipments. The convergence of hardware supply chain maturation (US-made LFP) and software intelligence (5G modems for automation) creates a defensible moat against pure-play battery vendors who lack grid control capabilities."
+  },
+  "auto": true
+}

@@ -5,15 +5,15 @@
     "state": "By late 2026, the global battery storage market is projected to reach USD 575.57 billion by 2034, driven by renewable integration and data center demand. Commercial expansion continues with CATL beginning batch production of sodium-ion systems, Samsung SDI shipping first U.S.-made LFP batteries, and China connecting a 100 MW/400 MWh grid-forming vanadium plant. Simultaneously, regional challenges persist as Brazil's first auction remains suspended due to trading platform failures, while Sri Lanka approves 25 systems totaling 600 MWh and Egypt discusses local manufacturing with Japan's Fuji Electric.",
     "money": "Unit economics are shifting from pure CAPEX competition to value-based models where reliability is a strategic asset. Projects like PowerX delivering grid-scale systems to Banpu Japan and CATL's sodium-ion entry aim to reduce supply chain costs, while safety validation milestones such as BYD securing the world's first certification for sodium-ion batteries de-risk adoption.",
     "watch": "The next catalysts will be the successful completion of Brazil's suspended auction to test market liquidity and the finalization of ERC's new rules in the Philippines. Additionally, the commercial viability of CATL's sodium-ion technology entering Japan's competitive energy storage market will serve as a key indicator for long-duration storage economics.",
-    "briefedAt": "2026-12-11T04:18:41.085Z"
+    "briefedAt": "2026-12-12T04:04:51.989Z"
   },
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "US federal permitting reform passed but faces active local opposition in Virginia regarding Valley Link and in Indiana regarding health concerns for proposed lines, while Namibia and allies seek DOE protection for bulk systems without disrupting supply chains. Simultaneously, power players are uniting on reliability amid soaring demand, with Duke Energy highlighting post-storm investments and Armenia commissioning design work for regional interconnections connecting with Azerbaijan and Turkey.",
-    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and selling AI-driven software that integrates smart meters to resolve reliability warnings. Key monetization drivers include NVIDIA and SEW.AI targeting grid reliability and utility customer service through these integrations, supported by ETFs like the First Trust NASDAQ Clean Edge Smart Grid Infrastructure Fund showing sustained trading volume.",
-    "watch": "The execution of cross-border private capital deals for lines connecting Zambia-DRC, Uganda, and Armenia-Azerbaijan-Turkey remains the primary catalyst. Overcoming local opposition to transmission projects in Angola and successfully commercializing AI-integrated smart metering software to address reliability warnings will drive further market movement.",
-    "briefedAt": "2026-12-11T04:16:34.550Z"
+    "state": "Federal permitting reform passed but faces active local opposition in Virginia regarding Valley Link and Indiana health concerns, while Axia halted work after a fatal accident. Simultaneously, major players are advancing cross-border infrastructure: PowerGRID formed a 51:49 joint venture with Nepal for transmission lines, Armenia commissioned design work for interconnections with Azerbaijan and Turkey, and NTCSA targets 500 km of new lines. In the US, PJM proposed steps to shore up reliability, while data centers in Texas face audits revealing many lack end-use contracts.",
+    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and selling AI-driven software that integrates smart meters to resolve reliability warnings. Key monetization drivers include Emerson Electric expanding into grid reliability solutions and NVIDIA/SEW.AI targeting utility customer service, supported by ETFs like the First Trust NASDAQ Clean Edge Smart Grid Infrastructure Fund showing sustained trading volume.",
+    "watch": "The next catalyst is the successful execution of cross-border private capital deals for lines connecting Zambia-DRC, Uganda, and Armenia-Azerbaijan-Turkey. Overcoming local opposition to transmission projects in Angola and successfully commercializing AI-integrated smart metering software to address reliability warnings will drive further market movement.",
+    "briefedAt": "2026-12-12T04:06:07.614Z"
   },
   {
     "id": "renewablegeneration",
@@ -41,7 +41,7 @@
   },
   {
     "id": "energypolicyfinance",
-    "heat": 4,
+    "heat": 5,
     "state": "The World Trade Organization has issued a report finding that certain US tax credits under the Inflation Reduction Act violate international trade rules, creating uncertainty for cross-border energy and pharmaceutical projects. The PACE Panel reports these policy impacts are already increasing patient costs and hindering drug development timelines in affected sectors.",
     "money": "Revenue models relying on IRA tax credits face significant risk if WTO rulings force retroactive adjustments or elimination of those credits. Companies must now model scenarios where credit availability fluctuates based on international legal challenges rather than static government guarantees.",
     "watch": "The final WTO ruling date will determine whether companies can recover losses from previously claimed credits, directly affecting the capital allocation strategy for energy and health-tech ventures dependent on these incentives.",

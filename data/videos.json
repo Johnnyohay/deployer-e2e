@@ -1,12 +1,52 @@
 [
  {
+  "id": "1D0iz6scxgM",
+  "title": "GenAI isn't the only type that can deliver value",
+  "channel": "McKinsey & Company",
+  "topic": "batterystoragesystems",
+  "d": "2026-12-12T02:57:06+00:00",
+  "short": true,
+  "views": 199,
+  "desc": "“When someone is able to produce more than ever, execution is cheap,” says OpenAI chief economist Ronnie Chatterji. So what becomes more valuable as AI expands the frontiers of human productivity?"
+ },
+ {
+  "id": "mDHvK2NpOWI",
+  "title": "Could AI data centers be built in space?",
+  "channel": "McKinsey & Company",
+  "topic": "batterystoragesystems",
+  "d": "2026-12-12T00:55:16+00:00",
+  "short": true,
+  "views": 203,
+  "desc": "With AI demand rising, infrastructure can hardly scale fast enough. From data centers in space to data centers on Earth producing heat and water as well as compute, AI infrastructure of the future could look and feel very different by 2040."
+ },
+ {
+  "id": "z6_GGHX8pIw",
+  "title": "What Will Data Centers Look Like in 2040?",
+  "channel": "McKinsey & Company",
+  "topic": "batterystoragesystems",
+  "d": "2026-12-12T00:15:10+00:00",
+  "short": false,
+  "views": 358,
+  "desc": "With AI demand rising, infrastructure can hardly scale fast enough. From data centers in space to data centers on Earth producing heat and water as well as compute, AI infrastructure of the future could look and feel very different by 2040."
+ },
+ {
+  "id": "sq0fDuVhFAA",
+  "title": "Is AI an existential threat to consulting?",
+  "channel": "McKinsey & Company",
+  "topic": "batterystoragesystems",
+  "d": "2026-12-11T17:08:08+00:00",
+  "short": true,
+  "views": 1555,
+  "desc": "McKinsey Senior Partner and North America Chair Eric Kutcher says he's \"incredibly bullish\" about this moment in consulting."
+ },
+ {
   "id": "4bX_9AB131o",
   "title": "The opportunity for business strategy today",
   "channel": "McKinsey & Company",
   "topic": "batterystoragesystems",
   "d": "2026-12-11T02:40:11+00:00",
   "short": true,
-  "views": 20,
+  "views": 363,
   "desc": "In a world of accelerating change, strategy can no longer be confined to periodic planning cycles."
  },
  {
@@ -16,7 +56,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-11T02:26:01+00:00",
   "short": false,
-  "views": 119,
+  "views": 3700,
   "desc": "In a world of accelerating change, strategy can no longer be confined to periodic planning cycles."
  },
  {
@@ -26,7 +66,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-10T17:56:35+00:00",
   "short": true,
-  "views": 633,
+  "views": 1530,
   "desc": "“When someone is able to produce more than ever, execution is cheap,” says OpenAI chief economist Ronnie Chatterji. So what becomes more valuable as AI expands the frontiers of human productivity?"
  },
  {
@@ -36,7 +76,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-10T16:08:46+00:00",
   "short": false,
-  "views": 1407,
+  "views": 2827,
   "desc": "“When someone is able to produce more than ever, execution is cheap,” says OpenAI chief economist Ronnie Chatterji. So what becomes more valuable as AI expands the frontiers of human productivity?"
  },
  {
@@ -46,7 +86,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-08T18:10:38+00:00",
   "short": false,
-  "views": 2120,
+  "views": 2453,
   "desc": "How can the world meet rising energy demand while strengthening energy security, affordability, and resilience?"
  },
  {
@@ -66,7 +106,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-07T16:23:00+00:00",
   "short": false,
-  "views": 1171,
+  "views": 1238,
   "desc": "Agentic AI is transforming customer service. But can AI-powered contact centers become engines of customer loyalty and revenue growth? The future of customer experience (CX) is changing fast."
  },
  {
@@ -76,7 +116,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-06T22:05:19+00:00",
   "short": true,
-  "views": 509,
+  "views": 526,
   "desc": "As AI changes how consumers discover brands and make purchasing decisions, campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. A set of key capabilities can help CMOs close the gap."
  },
  {
@@ -86,7 +126,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-05T20:58:00+00:00",
   "short": false,
-  "views": 2778,
+  "views": 2835,
   "desc": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. So what separates healthy hierarchies from harmful ones?"
  },
  {
@@ -96,7 +136,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-04T17:34:23+00:00",
   "short": true,
-  "views": 1362,
+  "views": 1380,
   "desc": "As AI changes how consumers discover brands and make purchasing decisions, campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. A set of key capabilities can help CMOs close the gap."
  },
  {
@@ -106,7 +146,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-04T04:09:35+00:00",
   "short": false,
-  "views": 3404,
+  "views": 3439,
   "desc": "Banking is still the largest profit pool in the world. But new technologies and rising competition present challenges that could change the game. Global banking is on a roll."
  },
  {
@@ -116,7 +156,7 @@
   "topic": "batterystoragesystems",
   "d": "2026-12-04T01:09:20+00:00",
   "short": false,
-  "views": 231,
+  "views": 233,
   "desc": "In this episode, Scott Cooney sits down with Jon Williams, CEO of Viridi Energy, a multinational corporation with energy storage manufacturing in Buffalo and California, to discuss the future of manufacturing in the United States, energy storage inside residential buildings, and…"
  },
  {

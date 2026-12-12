@@ -1,5 +1,29 @@
 [
   {
+    "id": "u-20261212-hanoi-power-sector-accelerating-digitalization-and",
+    "d": "2026-12-12",
+    "title": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
+    "body": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Power Sector"
+    ],
+    "src": {
+      "t": "Vietnam.vn",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVpLS3MxZzR2TS1uRmtJNHpUcG1oMkpQanFfSjNGeURTX0RkZmt3bG5lQTRwcXFFVzdVMk5QS2tsUWpBdkpyMkNaNDU0VGd3ZWcwLUk2dVg5UER1QUNFTDBSaExlRXRyZnhsdzMzODdZUHF0azRMLWRxanlpVm5tMDdSQ2FJT0lrWl96OFM5UVp5X1paNjR4Sg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "Power Sector"
+    ]
+  },
+  {
     "id": "u-20261211-nam-allies-to-doe-protect-bulk-power-systems-witho",
     "d": "2026-12-11",
     "title": "NAM, Allies to DOE: Protect Bulk-Power Systems Without Disrupting Supply Chains and Undermining Grid Reliability",
@@ -24,6 +48,283 @@
       "NAM",
       "DOE"
     ]
+  },
+  {
+    "id": "u-20261211-virtual-power-plants-may-finally-take-off-under-ne",
+    "d": "2026-12-11",
+    "title": "Virtual power plants may finally take off under new permitting law",
+    "body": "Most of the excitement — and anger — over the new energy permitting law has focused on how it will change the rules for major infrastructure like transmission lines, solar and wind farms, and gas plants and pipelines.",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Canary Media",
+      "u": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-most-data-centers-planned-in-texas-have-no-end-use",
+    "d": "2026-12-11",
+    "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+    "body": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Utility Dive",
+      "u": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-battery-energy-storage-systems-anforderungen-an-co",
+    "d": "2026-12-11",
+    "title": "Battery Energy Storage Systems: Anforderungen an Connectivity",
+    "body": "Battery Energy Storage Systems: Anforderungen an Connectivity",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Energy Storage Systems",
+      "Energy Storage Systems"
+    ],
+    "src": {
+      "t": "Lapp Group",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2lKa0k5cG8xcmpJckRyTG5IVlhMN3JtTThnZ3NMY1hlWk5mMEI3RWo2cS1GQmd6V1dZU3NZWDQwMEFscl9OVTVaSzhRVDFNYUJybHRCZG5aRDhsOTBFYlF3Y01HZHBYZ1JQdk9xZFFWVG02WWN4QUhWSjN4bllqaGtkblJJa2RzbEw0QVBBYlJSM3JpWDBF?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "Battery Energy Storage"
+    ]
+  },
+  {
+    "id": "u-20261211-keralam-power-crisis-kseb-proposes-50-decentralise",
+    "d": "2026-12-11",
+    "title": "Keralam power crisis: KSEB proposes 50 decentralised battery energy storage systems at sub-stations",
+    "body": "Keralam power crisis: KSEB proposes 50 decentralised battery energy storage systems at sub-stations",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Energy Storage Systems",
+      "Energy Storage Systems",
+      "KSEB"
+    ],
+    "src": {
+      "t": "The Hindu",
+      "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONU5DRk9UMzFnLWxIM3ZPQndybkh2QUhoZThJRWtMWGxQSzJHNlk0ZXUzdjhqSWZfdVpzM3lvR2Y4cDRQcExoRkdMMHRZaUNXbHpLOWlzbHBOMGtodkFFYzJ4YlN4UlhMdzJSRFRjMUpkVGgtVHI3WWlOencxNUNSaldGd2RtOHVmX0JPYXR4SU5XQWtqamxwTVJYSEVKVWlmZXVhWmg4OUtXVWl4MFJUOGVlRUNsYjhZa3A0a2YzVWdjYXB6RWFCOXhiZDlFVjBQVVRnb3IwQUstRGVlU0ZueDAtUWpXbFJsQnZGYnlyNjVUYXVUUUZv0gH-AUFVX3lxTE1MM2JTVExZTTF2YTVGbnFkdTdmeVNuMmdUN04tS01Odk5JejlSSGZmSVozTUJKWi1fQkdaZGhlWk1HMWNPNlVWZ0lSRUZKalQxM3JILTRVT2tmUU5fRXlyU0R1QW9qQlBUMThna1F5S0JsQWRTWEdXTTlCRzcwZjhLQlVCM0d5U0FUZzNnaWltMUI5dURQUEROUXVGdVYteHVRN0J3MmFvVEUxSXhtWG01Rmg5ZEt5YV91M1lQdnJGWGZuVHJCTzNzcDJoZEZaMVZySDhwb0ZOY2hHbE4xRXpaMmRMVE5NZVV2N0w4endPY2cwa29lM1ZHZHZVYkRB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "KSEB"
+    ]
+  },
+  {
+    "id": "u-20261211-u-s-tariff-probe-targets-imported-batteries-and-en",
+    "d": "2026-12-11",
+    "title": "U.S. tariff probe targets imported batteries and energy storage systems",
+    "body": "U.S. tariff probe targets imported batteries and energy storage systems",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Energy Storage Systems"
+    ],
+    "src": {
+      "t": "Traders Union",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnVCNnVzN2dMSXAyUVZWSEtfTW9nUXZsaXVjZHFHM1AwZjJyQzZscHU0dkFsM05jUGxXN3JVMHBFSVhfbDdKQzlEeFpyQk9hLUVrS0FYRDM5RUlrVklUNEpMVlpUU2h0bTVXZjJ1RTVBWHZpRnpySXN5U0RLWVUwTE9RVlZSNk92WTJJREMyWklhZGduWGYtZkk5b3lJOGo3TEhCWGp5bTV4VFRhMGgxMg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-limestone-county-landowners-push-back-against-prop",
+    "d": "2026-12-11",
+    "title": "Limestone County landowners push back against proposed transmission lines, offer alternative routes",
+    "body": "Limestone County landowners push back against proposed transmission lines, offer alternative routes",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "KXXV",
+      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOC1lT08wRFBtVXNoeVBCYjRjUmh6RWJDbUJOMENTUjUtNTRaMWFzOFRfT25sOUdSaHdRcHNJVmNiN2Q3Y1dMVkVFbGs5cDJEdURlaGNkc09TRTZlOVFKekphdnRQUGNQZ2d4dTQyeHlUaHN2c0ZjRWpZYnFWaFJnU3Z4STJJendFTTY4dm1QNEtocTE3RnJ6MzI5dy1ZbEdfdmUzeFItWEs5WHpRbzlDTlczZFpLdzhiTjNUZzRmQ09aTTB5RTlmQjBjdkZObWs4?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-emerson-electric-emr-expands-into-grid-reliability",
+    "d": "2026-12-11",
+    "title": "Emerson Electric (EMR) Expands Into Grid Reliability Solutions",
+    "body": "Emerson Electric (EMR) Expands Into Grid Reliability Solutions",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Emerson Electric",
+      "Solutions",
+      "EMR"
+    ],
+    "src": {
+      "t": "Simply Wall St",
+      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1VBOTBzdmdkdnlTd05naVJWZ3lxSFdCcC1KMmtMWlhfUktfS1lEUVl0MEFxeEZjRno4NTRoUXJzYlRfU01PU2NfWXlLbHR3WWMyTktWMHhOVEJzamQyNlBpa1JhcEJpTjV3eFhuVG5VU1h4aGVQQU9ZNUtJNEtoNUo0OElEdm5CUnJ6bmxscDFzYjJRc0JOQ3RyUHdkcDROTmVLcDN3aHFubmg3WG5fVWlITFpHRU8xSVBsNW5Pd2FHSFFSd0QtLUJDLXhRY25SdWYw0gHYAUFVX3lxTFBDbGU0UG1wSEVKcExIaV9rSW1Odm5WdGp4dnFzcnRQdjNrQ1ZBdi1TckpPMUlYeGRkQUtpVXBxOHdnZE1pUEIxSDVtM3ZOLUhhamVFQmxod3AyUVhRWWdrYkNXWUduenYyUjZDX18tdXM5TjYwUUFiVk53OVZyTTB6N0c0RHc3Q3lyQ1E4TXNNUlhidi1BT1A4S2puQ1VxT0kyNnNYT2ttS25haGlKWnVSR2NUemFhdDFCclJtMVI5RmpFSUZERDBrSEN2YzR6TDREM1dfUmszYw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "Emerson Electric",
+      "Solutions",
+      "EMR"
+    ]
+  },
+  {
+    "id": "u-20261211-ntcsa-targets-construction-of-500-km-of-transmissi",
+    "d": "2026-12-11",
+    "title": "NTCSA targets construction of 500 km of transmission lines in this financial year",
+    "body": "NTCSA targets construction of 500 km of transmission lines in this financial year",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "NTCSA"
+    ],
+    "src": {
+      "t": "Mining Weekly",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ1JncnotTW1sb1VqWGp4TXM5TGlTZDN4RGVveTFGUHlDZXR1QzdwQmR2QjVCTWVveEdfT3JtYVBSTERXNkRLT0pLd1g4c0x3X1lJaDd4a05KWmMxOWd1M0ZIYkdtQ3NVWEZvUlFwcEI3WXBQR3RZMzcxWlNRa1kxU1VpYmo0MThOYWxwS3BHYjdIUDVKY250UzJOSm1nSWF6S2ZOYkEtYXNVTGt6YlZNN1dPRTdDSy15dmIzdUdHeEl3cDZOd0hCWA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "NTCSA"
+    ]
+  },
+  {
+    "id": "u-20261211-powergrid-forms-51-49-joint-venture-with-nepal-ele",
+    "d": "2026-12-11",
+    "title": "POWERGRID Forms 51:49 Joint Venture With Nepal Electricity Authority For Cross-Border Transmission Lines",
+    "body": "POWERGRID Forms 51:49 Joint Venture With Nepal Electricity Authority For Cross-Border Transmission Lines",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "Partnership",
+    "companies": [
+      "Nepal Electricity Authority",
+      "Border Transmission Lines"
+    ],
+    "src": {
+      "t": "Sahi",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOE9JZHJLYmw1S1oydExnTzF6ZWxCMmZyLTUtT3FVenotYXFmUjM5UDRiLVBBUkZYck93TzdIbTBLQW83ckpVWVJWUWVEcjBsV3hVNWpEdmRxOVM0NHYzVXFWaE9QbkV6SGs0cGNBZ0Fia01PZ1RqRFF0Wk1ZZzBVTW1nM3RjRmMxazEtSDV2N0wzZEJobE14dDF0MWU3WDBTN25xY0tOVmF4RF9CTGtuMmdLdnNLZTF1RGk0SFlaY1I3b2N4NkQ3RTl3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "Nepal Electricity Authority",
+      "Border Transmission Lines"
+    ]
+  },
+  {
+    "id": "u-20261211-apple-signs-its-first-offshore-wind-power-purchase",
+    "d": "2026-12-11",
+    "title": "Apple signs its first offshore wind power purchase agreement",
+    "body": "Apple signs its first offshore wind power purchase agreement",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [
+      "Apple"
+    ],
+    "src": {
+      "t": "Ocean Energy Resources",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVQyOTVvcXBoY04xVENycUF1MXVPbG5QdnBUZjdIWEo4S3I4R0d3cXJnc3phOHJoQW96Z3lJa294UTVOYkxlWW9JQkRzUVdwa29kYlhSR1lwWnJ1SmpkM1J3TUtkdmh5eDFnSFVTc1MzN0F5RTgxV0U4cTk0OEN6ZXdSc1NIeHZmZGNlWUNXdk8tLURzVGZtanRhSU9LVldlZlYwdDd3X3ZkUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "u-20261211-ev-charging-station-in-works-for-barry-s-bay",
+    "d": "2026-12-11",
+    "title": "EV charging station in works for Barry’s Bay",
+    "body": "EV charging station in works for Barry’s Bay",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "My Barry's Bay Now",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU1scnJyN2hPT1A0MGlGYVI3Q1dfWG04VnRIcnJ6Qi1nVXl5R2xzeTlaanhsaGhqcEZORzRlbkpjLUx5V3hUWG03bGRESzI5YXU1bnk1dFF2WUlXV2VVdElGcTltNVYxc3hJZFJQZHotUVlsSW1RZGk5X2NaQVo3ZlkyWmpQcHpBX2QzV2UxMy1tdGhwR2pnbVMwY3U?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-joe-manchin-s-biggest-mistake-on-the-inflation-red",
+    "d": "2026-12-11",
+    "title": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+    "body": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+    "why": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "type": "News",
+    "companies": [
+      "Inflation Reduction Act"
+    ],
+    "src": {
+      "t": "Heatmap News",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wZjVUeF9ueVR0QnZOQmZXclJUTC1CeDIxNkExcDVtWTFKaVNyMTZheU5tQWQ0bF9WcE0yYy01ZjhibHJzSlljQW9VOExoMGpiSzM4a2xCY194T2JnZGdkSVJYejM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261210-when-red-tape-pulls-the-plug-on-ev-charging",
@@ -287,6 +588,26 @@
     "orgs": []
   },
   {
+    "id": "u-20261210-axia-halts-work-on-transmission-lines-after-accide",
+    "d": "2026-12-10",
+    "title": "Axia halts work on transmission lines after accident that killed 6.",
+    "body": "Axia halts work on transmission lines after accident that killed 6.",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Canal Solar",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWp5b0ZIb0hJVzVZWUFrdHRWM0JsX05kU3Z0RnF3d1c1WUtJQ1FJSUdQcDdfdnlNNUF1VHlXUlhQMkltUHlScEJ4NU5GTmdmVTJudXRlU25zREg3Skh0QkFqemJHdnVVV1MxbEE0cjBSeGNJSHd5emFNVkFQWFlJUmN4aUNTeTE5bDhjYlFYWDNxTVFF?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261209-should-you-invest-in-the-first-trust-nasdaq-clean-",
     "d": "2026-12-09",
     "title": "Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
@@ -415,6 +736,30 @@
     "addedAt": "2026-12-10T01:22:14.834Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261209-pjm-proposes-new-steps-to-shore-up-grid-reliabilit",
+    "d": "2026-12-09",
+    "title": "PJM proposes new steps to shore up grid reliability",
+    "body": "PJM proposes new steps to shore up grid reliability",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "PJM"
+    ],
+    "src": {
+      "t": "Daily Energy Insider",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa1d6TVJPVlYtMy1VdzFTcDN6a29MMTVzdXdMTVZ1SGtDMzZhV3FRSjFkemVWb0lRenI4RmJNRncxOHdnTC1BNDdlT3kzOVFtRlRxN1pJcVdSM0RYbzVjZk42Nk5MRDRPZ0tUd1NSWlFGdkdxVjlkLWxoakpSanREbGxqOC1ieUc0LVN6cm9ZTmFJbi1yZFVxeXp3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T04:00:20.179Z",
+    "auto": true,
+    "orgs": [
+      "PJM"
+    ]
   },
   {
     "id": "u-20261208-battery-energy-storage-systems-how-they-work-and-w",

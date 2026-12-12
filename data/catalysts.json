@@ -398,6 +398,193 @@
     "ref": "u-20261207-new-developments-in-safety-validation-for-sodium-i"
   },
   {
+    "id": "c-20270115-apple-signs-first-offshore-wind-power-purchase-agr",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Apple signs first offshore wind power purchase agreement in Germany",
+    "why": "Marks a significant step for corporate renewable energy procurement and grid integration.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261210-apple-forays-into-offshore-wind-power-with-new-off"
+  },
+  {
+    "id": "c-20270115-apple-makes-first-offshore-wind-power-purchase-wit",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Apple makes first offshore wind power purchase with 100MW EnBW deal",
+    "why": "Demonstrates growing corporate demand for offshore wind capacity.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261210-apple-makes-first-offshore-wind-power-purchase-wit"
+  },
+  {
+    "id": "c-20270115-catl-begins-batch-production-of-sodium-ion-energy-",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "CATL begins batch production of sodium-ion energy storage systems",
+    "why": "Signals mass-market readiness for next-generation battery technology.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261210-catl-begins-batch-production-of-sodium-ion-energy-"
+  },
+  {
+    "id": "c-20270115-powerx-delivers-grid-scale-battery-energy-storage-",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "PowerX delivers grid-scale battery energy storage systems to Banpu Japan's Extra-High Voltage Storage Project",
+    "why": "Highlights advancement in high-voltage transmission and large-scale storage deployment.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261210-powerx-delivers-grid-scale-battery-energy-storage-"
+  },
+  {
+    "id": "c-20270115-hisense-expands-its-inverter-and-battery-storage-p",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Hisense expands its inverter and battery storage product portfolio in Vietnam",
+    "why": "Reflects growing infrastructure investment and manufacturing capacity in Southeast Asia.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261210-hisense-expands-its-inverter-and-battery-storage-p"
+  },
+  {
+    "id": "c-20270115-apple-signs-its-first-offshore-wind-power-purchase",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Apple signs its first offshore wind power purchase agreement",
+    "why": "Indicates a major milestone in corporate renewable energy strategy and grid contracts.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261211-nam-allies-to-doe-protect-bulk-power-systems-witho"
+  },
+  {
+    "id": "c-20270115-virtual-power-plants-may-finally-take-off-under-ne",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Virtual power plants may finally take off under new permitting law",
+    "why": "Suggests regulatory changes could unlock significant capacity for distributed energy resources.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261211-virtual-power-plants-may-finally-take-off-under-ne"
+  },
+  {
+    "id": "c-20270115-most-data-centers-planned-in-texas-have-no-end-use",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Most data centers planned in Texas 'have no end-use customer under contract'",
+    "why": "Raises concerns about grid reliability and the need for actual demand matching infrastructure buildout.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261211-most-data-centers-planned-in-texas-have-no-end-use"
+  },
+  {
+    "id": "c-20270115-keralam-power-crisis-kseb-proposes-50-decentralise",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Keralam power crisis: KSEB proposes 50 decentralised battery energy storage systems at sub-stations",
+    "why": "Addresses immediate grid stability needs through distributed storage deployment.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261211-keralam-power-crisis-kseb-proposes-50-decentralise"
+  },
+  {
+    "id": "c-20270115-u-s-tariff-probe-targets-imported-batteries-and-en",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "U.S. tariff probe targets imported batteries and energy storage systems",
+    "why": "Impacts global supply chains and pricing for critical grid infrastructure components.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261211-u-s-tariff-probe-targets-imported-batteries-and-en"
+  },
+  {
+    "id": "c-20270115-limestone-county-landowners-push-back-against-prop",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Limestone County landowners push back against proposed transmission lines, offer alternative routes",
+    "why": "Highlights community opposition and the challenges of siting new transmission infrastructure.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261211-limestone-county-landowners-push-back-against-prop"
+  },
+  {
+    "id": "c-20270115-emerson-electric-emr-expands-into-grid-reliability",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Emerson Electric (EMR) Expands Into Grid Reliability Solutions",
+    "why": "Indicates strategic growth in critical infrastructure maintenance and reliability services.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261211-emerson-electric-emr-expands-into-grid-reliability"
+  },
+  {
+    "id": "c-20270115-ntcsa-targets-construction-of-500-km-of-transmissi",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "NTCSA targets construction of 500 km of transmission lines in this financial year",
+    "why": "Demonstrates aggressive capital expenditure on grid expansion projects.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261211-ntcsa-targets-construction-of-500-km-of-transmissi"
+  },
+  {
+    "id": "c-20270115-powergrid-forms-51-49-joint-venture-with-nepal-ele",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "POWERGRID Forms 51:49 Joint Venture With Nepal Electricity Authority For Cross-Border Transmission Lines",
+    "why": "Facilitates international energy infrastructure cooperation and cross-border power flow.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261211-powergrid-forms-51-49-joint-venture-with-nepal-ele"
+  },
+  {
+    "id": "c-20270115-joe-manchin-s-biggest-mistake-on-the-inflation-red",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+    "why": "Suggests ongoing legislative scrutiny and potential policy shifts affecting energy finance.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "ref": "u-20261211-joe-manchin-s-biggest-mistake-on-the-inflation-red"
+  },
+  {
+    "id": "c-20270115-pjm-proposes-new-steps-to-shore-up-grid-reliabilit",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "PJM proposes new steps to shore up grid reliability",
+    "why": "Indicates proactive measures by a major grid operator to prevent future outages.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261209-pjm-proposes-new-steps-to-shore-up-grid-reliabilit"
+  },
+  {
+    "id": "c-20270115-egypt-japan-s-fuji-electric-discuss-local-manufact",
+    "d": "2027-01-15",
+    "approx": false,
+    "title": "Egypt, Japan’s Fuji Electric discuss local manufacturing of energy storage systems",
+    "why": "Promotes regional supply chain development and technology transfer in North Africa.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261208-egypt-japan-s-fuji-electric-discuss-local-manufact"
+  },
+  {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",
     "d": "2027-03-01",
     "approx": true,

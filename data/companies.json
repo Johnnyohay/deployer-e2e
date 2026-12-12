@@ -57,7 +57,7 @@
       "IRA",
       "US Clean Energy Law"
     ],
-    "latest": "2026-12-09: PACE Panel Reports Inflation Reduction Act Impacts on Patient Costs and Drug Development"
+    "latest": "2026-12-11: Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act"
   },
   {
     "id": "lithium-iron-phosphate",
@@ -185,7 +185,7 @@
     ],
     "about": "Systems for storing electrical energy to balance grid load and provide backup power.",
     "aliases": [],
-    "latest": "2026-12-10: Analyse the comparative advantages of Pumped Hydro Storage versus Battery Energy Storage Systems in India. How can a robust regulatory framework incentivize private investment in grid-scale storage? – GKToday",
+    "latest": "2026-12-11: Battery Energy Storage Systems: Anforderungen an Connectivity",
     "addedAt": "2026-12-08T00:28:19.534Z"
   },
   {
@@ -265,7 +265,21 @@
     ],
     "about": "Grid-scale battery energy storage systems deployed for high-voltage storage projects, including LFP technology and smart grid integration.",
     "aliases": [],
-    "latest": "2026-12-10: PowerX Delivers Grid-Scale Battery Energy Storage Systems to Banpu Japan's Extra-High Voltage Storage Project",
+    "latest": "2026-12-11: Battery Energy Storage Systems: Anforderungen an Connectivity",
     "addedAt": "2026-12-11T04:22:12.765Z"
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "renewablegeneration",
+      "energypolicyfinance"
+    ],
+    "about": "Major technology company entering offshore wind power generation through new purchase agreements and investments in Germany.",
+    "aliases": [],
+    "latest": "2026-12-11: Apple signs its first offshore wind power purchase agreement",
+    "addedAt": "2026-12-12T04:08:27.970Z"
   }
 ]

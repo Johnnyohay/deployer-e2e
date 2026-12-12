@@ -44,6 +44,13 @@
     },
     {
      "kind": "story",
+     "title": "Apple signs its first offshore wind power purchase agreement",
+     "date": "2026-12-11",
+     "source": "Ocean Energy Resources",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVQyOTVvcXBoY04xVENycUF1MXVPbG5QdnBUZjdIWEo4S3I4R0d3cXJnc3phOHJoQW96Z3lJa294UTVOYkxlWW9JQkRzUVdwa29kYlhSR1lwWnJ1SmpkM1J3TUtkdmh5eDFnSFVTc1MzN0F5RTgxV0U4cTk0OEN6ZXdSc1NIeHZmZGNlWUNXdk8tLURzVGZtanRhSU9LVldlZlYwdDd3X3ZkUQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Apple Forays into Offshore Wind Power with New Offtake Agreement in Germany",
      "date": "2026-12-10",
      "source": "Offshore Wind",
@@ -55,13 +62,6 @@
      "date": "2026-12-10",
      "source": "Offshore Engineer Magazine",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdU54OXRhM3pkRWIwSEFWWXQ1a2RtOXFCaDJWdHFxNXV4Rk1INmo5Q28wZHVzN01vS2RLMnFxbzJaTG5lSG9mOS1GOHhucE9TY3lWZy0xOExibkhvNEVNWldFeGtSNmpWR0NQa3NtMW5vRWYySzcyUWpTS0NvVGZJTU5OMFBRQkhCVVdLcVJrLUNRd1BOWUkzWkJmVFFrY0hkbUpOSUd5R0o?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Belgium will relaunch tender for 735 MW of offshore wind power in the Princess Elisabeth Zone after suspending it in 2025.",
-     "date": "2026-12-09",
-     "source": "Energía Estratégica",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeG1PanVvRC1RR0hJelFPVFN0QWdENWdoTVlNWWxjMlRUdUdxaGJhRk9DZFgtbkUtUG1mY1MycnJtRXdmbXJGRDhyT3UtZ3lJaHB6cjRNMXZIMW9VS0htLVhFNDVBSm1fazBtWGNCUzR2R0JkTU1nOFl6WjBOWWxTSGlYTlhrTUxOUHVGNFpmTWRzTnlwZ2JMUEllWEZ6TFNDS3QtUGl3ZXBlWDhnMEltSnFaSmkydFc4WnVfeE83ZUh4RUIzNEpDdGtEUEdOYmFRdXFsYTZjXzB2YlBVMkJfTGpySFFZaXdCN0E?oc=5"
     },
     {
      "kind": "story",
@@ -132,24 +132,24 @@
     },
     {
      "kind": "story",
-     "title": "CATL begins batch production of sodium-ion energy storage systems, ships first products",
-     "date": "2026-12-10",
-     "source": "CnEVPost",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWE5OFJJMUp0bHhsUDVFOXlTS0dDblgtTTFGd2U2dHc3dFZfZEwwOTZlWnVYdWxJbTJjQkpQUEpJRTctTjlxMXk3aVVTRVZncGJjY0l3NThfMlIwQTRYRGNqbVdqMlhrbllCbTFNdF9hVTlPUkVNNHhfeXhsSjlxZG12TDM3aHBKTlRua251Zk5Maks3R0E?oc=5"
+     "title": "Battery Energy Storage Systems: Anforderungen an Connectivity",
+     "date": "2026-12-11",
+     "source": "Lapp Group",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2lKa0k5cG8xcmpJckRyTG5IVlhMN3JtTThnZ3NMY1hlWk5mMEI3RWo2cS1GQmd6V1dZU3NZWDQwMEFscl9OVTVaSzhRVDFNYUJybHRCZG5aRDhsOTBFYlF3Y01HZHBYZ1JQdk9xZFFWVG02WWN4QUhWSjN4bllqaGtkblJJa2RzbEw0QVBBYlJSM3JpWDBF?oc=5"
     },
     {
      "kind": "story",
-     "title": "Analyse the comparative advantages of Pumped Hydro Storage versus Battery Energy Storage Systems in India. How can a robust regulatory framework incentivize private investment in grid-scale storage? – GKToday",
-     "date": "2026-12-10",
-     "source": "GK Today",
-     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQbWt0RHZHRW1RdUJMS29hSkktdk1iaWQ5eFNGUlduaHIyNGxmNElPNVFHUTM4MzRPOWo0M091ek12RGl6R205RWdlVTExUDA2SGh1MU50bnR4WFFjYjNnVGFxaHZjSjM0SUFMSVQ1ZHJkS0VodWtkZzc3cmRKdl9BREJoVjJpWVhzNGdSQVdMV1ZfdzhNbGx5S1R4MVdQR3E5eUZyWUxNXzVzdE9ONm90WkJack1kMnUxSjNoRkNkdVMxRWpRLVczalZqbUhLcDdIakZLcm85eTQ2cnBkTzlBUS1qaV8tTlhIOEU4QXd5RkFqMFF6aHRReGVqZUFpaGFMWUp3SlNSTDBEUFZWdnc4ZkUtMHlNOERZeGtaZF9KdDBhR1pKU2hzXzRoYzJucXotVnRDakxfdEJmc3BxT3N6WXlULWFPODk4UDd6S3hyY0JTOVRvVFE?oc=5"
+     "title": "Keralam power crisis: KSEB proposes 50 decentralised battery energy storage systems at sub-stations",
+     "date": "2026-12-11",
+     "source": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONU5DRk9UMzFnLWxIM3ZPQndybkh2QUhoZThJRWtMWGxQSzJHNlk0ZXUzdjhqSWZfdVpzM3lvR2Y4cDRQcExoRkdMMHRZaUNXbHpLOWlzbHBOMGtodkFFYzJ4YlN4UlhMdzJSRFRjMUpkVGgtVHI3WWlOencxNUNSaldGd2RtOHVmX0JPYXR4SU5XQWtqamxwTVJYSEVKVWlmZXVhWmg4OUtXVWl4MFJUOGVlRUNsYjhZa3A0a2YzVWdjYXB6RWFCOXhiZDlFVjBQVVRnb3IwQUstRGVlU0ZueDAtUWpXbFJsQnZGYnlyNjVUYXVUUUZv0gH-AUFVX3lxTE1MM2JTVExZTTF2YTVGbnFkdTdmeVNuMmdUN04tS01Odk5JejlSSGZmSVozTUJKWi1fQkdaZGhlWk1HMWNPNlVWZ0lSRUZKalQxM3JILTRVT2tmUU5fRXlyU0R1QW9qQlBUMThna1F5S0JsQWRTWEdXTTlCRzcwZjhLQlVCM0d5U0FUZzNnaWltMUI5dURQUEROUXVGdVYteHVRN0J3MmFvVEUxSXhtWG01Rmg5ZEt5YV91M1lQdnJGWGZuVHJCTzNzcDJoZEZaMVZySDhwb0ZOY2hHbE4xRXpaMmRMVE5NZVV2N0w4endPY2cwa29lM1ZHZHZVYkRB?oc=5"
     },
     {
      "kind": "story",
-     "title": "PowerX Delivers Grid-Scale Battery Energy Storage Systems to Banpu Japan's Extra-High Voltage Storage Project",
-     "date": "2026-12-10",
-     "source": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zOUxhMTZGdkdfUjlUcGVMdDVfTm5EUGZrWU42cFRlN2FOQlRQWEV5b0JUb0F2UWlfS0NN?oc=5"
+     "title": "U.S. tariff probe targets imported batteries and energy storage systems",
+     "date": "2026-12-11",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnVCNnVzN2dMSXAyUVZWSEtfTW9nUXZsaXVjZHFHM1AwZjJyQzZscHU0dkFsM05jUGxXN3JVMHBFSVhfbDdKQzlEeFpyQk9hLUVrS0FYRDM5RUlrVklUNEpMVlpUU2h0bTVXZjJ1RTVBWHZpRnpySXN5U0RLWVUwTE9RVlZSNk92WTJJREMyWklhZGduWGYtZkk5b3lJOGo3TEhCWGp5bTV4VFRhMGgxMg?oc=5"
     },
     {
      "kind": "story",
@@ -224,6 +224,13 @@
     },
     {
      "kind": "story",
+     "title": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
+     "date": "2026-12-12",
+     "source": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVpLS3MxZzR2TS1uRmtJNHpUcG1oMkpQanFfSjNGeURTX0RkZmt3bG5lQTRwcXFFVzdVMk5QS2tsUWpBdkpyMkNaNDU0VGd3ZWcwLUk2dVg5UER1QUNFTDBSaExlRXRyZnhsdzMzODdZUHF0azRMLWRxanlpVm5tMDdSQ2FJT0lrWl96OFM5UVp5X1paNjR4Sg?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "NAM, Allies to DOE: Protect Bulk-Power Systems Without Disrupting Supply Chains and Undermining Grid Reliability",
      "date": "2026-12-11",
      "source": "National Association of Manufacturers - NAM",
@@ -231,17 +238,10 @@
     },
     {
      "kind": "story",
-     "title": "Experts address health concerns over proposed transmission lines",
-     "date": "2026-12-10",
-     "source": "WPTA | 21Alive | Fort Wayne, IN",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXJqNVM3a1lFOVdnV1dRcUxWMUxYb09wRlR3a0tIOTQ1bXBySXRhZHlodU1HNDE4YWFzZDhVTkxacmllRGdzeVJINlpjUU5aeHVCeWhjbTQtUC1iWVJtOWtINE1VcHV6SGZ6a0JRUjgwUXZ4S1FtelFwdUU4TGVUY0ZqZ3lETkU1TzdIazNCVDl0Y0FLdndsdkNJTzV3X0xhdkNTTG1Hdw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "New bill would give Virginia localities a say in where Valley Link can put controversial transmission lines",
-     "date": "2026-12-10",
-     "source": "WRIC ABC 8News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOajFSU2VzZ2dOSEFlOEprN1F1RTdTM0VzN2Jkck5ERDNZcXlQWGVZeFRYQnRHRnZ5d0NMUlZRMktSN1dDWTkwSWZVV3pSMmFGdUVTdmg1TGdtQzFkMmNrNWhlZENpcXRCVXBsTW5TSnItZzFYTFMzZkcyYzMwZ0pBOWdQcUhha0xwQlB6RjBiWW9DcGx5V2VWaWxR0gGfAUFVX3lxTE1Hb3I1SHdfaUlCdUpHRk41SjU5YXdoRi1mNEItdV9RaFFoUTZxQ19DSGdFMlFRQjl5QjhGQVY2WHNzbVBIdXhuRlREWVBWMnhBNW04T0pkYkZ1cFhkVk42bGNNVkFVZ0MxcWpzc2pjX0JmQVNvR3ZkbGNfdFMyWW5WS19waDAxMkMzSzRUdHp1YWV6cUEtZktoMHFhem1ORQ?oc=5"
+     "title": "Virtual power plants may finally take off under new permitting law",
+     "date": "2026-12-11",
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law"
     },
     {
      "kind": "story",
@@ -513,10 +513,10 @@
     },
     {
      "kind": "story",
-     "title": "Hisense expands its inverter and battery storage product portfolio in Vietnam.",
-     "date": "2026-12-10",
-     "source": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm0wU1ZMUEJuN2Y3MDNMMkZCek5zdnI0bENYWkp6Xy1tQURJeHFqOHZzN2o5SnhsNUtlUWR0VnV3ZFdRZmw3S3ZjckhiMjdYOWVjZzlPeGN5UXFKeWxsLUZlcllmUU1BcDNhNHUxRW5EMENPNmtQQnBacC0zSHJudUhhcUxvSUNTbklFSlhHa3ZjN2xRc3lZZFA3bDM?oc=5"
+     "title": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+     "date": "2026-12-11",
+     "source": "Heatmap News",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wZjVUeF9ueVR0QnZOQmZXclJUTC1CeDIxNkExcDVtWTFKaVNyMTZheU5tQWQ0bF9WcE0yYy01ZjhibHJzSlljQW9VOExoMGpiSzM4a2xCY194T2JnZGdkSVJYejM?oc=5"
     },
     {
      "kind": "story",
@@ -590,17 +590,17 @@
     },
     {
      "kind": "story",
+     "title": "EV charging station in works for Barry’s Bay",
+     "date": "2026-12-11",
+     "source": "My Barry's Bay Now",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU1scnJyN2hPT1A0MGlGYVI3Q1dfWG04VnRIcnJ6Qi1nVXl5R2xzeTlaanhsaGhqcEZORzRlbkpjLUx5V3hUWG03bGRESzI5YXU1bnk1dFF2WUlXV2VVdElGcTltNVYxc3hJZFJQZHotUVlsSW1RZGk5X2NaQVo3ZlkyWmpQcHpBX2QzV2UxMy1tdGhwR2pnbVMwY3U?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Belvedere Square gets new EV charging station",
      "date": "2026-12-10",
      "source": "WBAL-TV",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRzluZFlJN3U1MzJ3QVpETnkzY3NJdmRmOUh4aE1MdmpqVi1nd0k3c05SNFJUR2x3a1d4UWxZWWozQnM2d0VmNlhMTkhibzE4WDNVeTljR0JDNnlfV0U4OVJKQ0IwRDdsNkpDZ0VYYUYyaFBuYUlaMkk1VTRiU0EyTkl5QWQzX0lITWI5UzFGOA?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Belvedere Square gets new EV charging station in Baltimore",
-     "date": "2026-12-10",
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFNXRXYzbnlfSFFIZFF6OE9fLURsYkFtTjZxUXFIb3o0enJFLU5lY0ZsbkxBNWVmc0NDdXZTa01OUkR5dG9xY0MybmVmUHNWRWdrck9oREQzRkFMdHBYUEltTE44d3l1dlRtcDc4N3NjZDFUWGRhci1DRG55aWFpSmxqRUdYeW9LMXc?oc=5"
     },
     {
      "kind": "story",
@@ -687,17 +687,17 @@
     },
     {
      "kind": "story",
+     "title": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
+     "date": "2026-12-11",
+     "source": "Heatmap News",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wZjVUeF9ueVR0QnZOQmZXclJUTC1CeDIxNkExcDVtWTFKaVNyMTZheU5tQWQ0bF9WcE0yYy01ZjhibHJzSlljQW9VOExoMGpiSzM4a2xCY194T2JnZGdkSVJYejM?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "PACE Panel Reports Inflation Reduction Act Impacts on Patient Costs and Drug Development",
      "date": "2026-12-09",
      "source": "GeneOnline",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaDhycnRtcnEybDFTMkpaMTZxMUxJTlF4RmZONjVDWm5abG9LOENwcFJFV3JMRkZ0STllWUdSRGE4dE1PcnVUTk9XbWwtekFwYlotUzYtLVJqX0NUS1pxbFRTYkhaemYzR3pNdW1wXzlFTlA4OHRjbWY2TkNxUmtGZFJSZW9KVXAwV1lZTVRFTTdwMWdvRHhFS040ZkVxc1RXbXRRMHpOMzF3STQ2X29xenFxeWRRMUk?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Energy Storage Systems Market: USD 575.57 Billion Opportunity by 2034 as Reliable Power Becomes a Strategic Asset, reports Maximize Market Research",
-     "date": "2026-12-03",
-     "source": "PR Newswire",
-     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZTduaWNIZFkyejQ1WjhBWmFJVHJiZ25Oa2l2UUg4NUx1TUl4WWxLaEtUOVJ3OTdrenpjSWJCN1RHUk5FLUJ6MHAzd0xpYWFYc2hjVkJCcXlSa0thazlDVEdhQ0RHVjdvdEI5alhJb2hsbm1YX2xYaThHeUZGWlJuWkVqUEZEdWFwVUNTaTd0SGtZUWhFakE5VkVGbEp6SVE1S3ZIZ1NoM1ZoRk81STRzbEl4cW5NVE8tZWJiclAzdEc2YUV6dEo3cS1XMkhJeEtfRDJDdElIS3I0VC1xRzFUeXR0YUt1LUhWbDNVb29haWl3WnIxM1NRekRINlNJN2kyN0IwcHhGVmNiRHdHb25kaG9weVc5QWNhNkJfNklOSHVKRkNoZWpJUg?oc=5"
     }
    ],
    "lesson": "Startups often confuse having a great battery with building a profitable business. This module teaches you to filter hype by demanding Unit Economics, the true cost of revenue versus cost of goods sold, before investing. A company can have cheap batteries but lose money if its operational costs exceed earnings per share [Levelized cost of electricity - Wikipedia]. You must verify their Path to Profitability, a roadmap showing exactly when they will turn cash flow positive. Many climate tech firms fail because they assume government subsidies replace the need for early revenue. They ignore that customers pay for reliability, not just clean energy.\n\nTechnology Risk is the chance your core invention won't work at scale or cost less than competitors. For example, a new solid-state battery might be superior in the lab but too expensive to manufacture today [Grid energy storage - Wikipedia]. A Regulatory Moat protects you if laws force adoption, like carbon taxes making your credits valuable. However, policy changes can erode this advantage quickly. Market Timing asks if you are entering before or after the trend peaks. Finally, Valuation Multiples determine price based on growth expectations, not just current profits. An ETF tracking electrification tech shows how markets price these risks collectively [Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C]. The energy storage market is projected to reach USD 575.57 Billion by 2034, creating a massive opportunity but also fierce competition [Energy Storage Systems Market: USD 575.57 Billion Opportunity by 2034]. Investors must check if local communities support the infrastructure, as seen in recent Kitsap community meetings discussing battery systems [Battery Energy Storage Systems discussed at Kitsap community meeting].",
