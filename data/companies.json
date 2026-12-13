@@ -171,7 +171,7 @@
     ],
     "about": "Encompasses technologies enabling the transition to electric mobility and electrified industrial processes, often integrated with smart grid capabilities for efficient energy distribution.",
     "aliases": [],
-    "latest": "2026-12-07: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
+    "latest": "2026-12-11: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
     "addedAt": "2026-12-06T19:11:29.302Z"
   },
   {
@@ -199,7 +199,7 @@
     ],
     "about": "A financial instrument tracking companies involved in electrification and smart grid technologies.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-11: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
     "addedAt": "2026-12-08T00:28:19.534Z"
   },
   {
@@ -212,7 +212,7 @@
     ],
     "about": "ETF focused on smart grid infrastructure and clean energy technology sectors.",
     "aliases": [],
-    "latest": "2026-12-09: Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
+    "latest": "2026-12-12: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (NASDAQ:GRID) Stock Short Interest Rises 198.6%",
     "addedAt": "2026-12-08T22:24:03.021Z"
   },
   {
@@ -225,7 +225,7 @@
     ],
     "about": "ETF targeting electrification technologies and smart grid development.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-11: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
     "addedAt": "2026-12-08T22:24:03.021Z"
   },
   {
@@ -238,7 +238,7 @@
     ],
     "about": "Asset management firm that issues ETFs focused on clean energy and smart grid infrastructure.",
     "aliases": [],
-    "latest": "2026-12-08: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price and Data",
+    "latest": "2026-12-12: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (NASDAQ:GRID) Stock Short Interest Rises 198.6%",
     "addedAt": "2026-12-10T01:27:42.793Z"
   },
   {
@@ -251,7 +251,7 @@
     ],
     "about": "Investment management company offering ETFs in electrification and smart grid technologies.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-11: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
     "addedAt": "2026-12-10T01:27:42.793Z"
   },
   {
@@ -281,5 +281,18 @@
     "aliases": [],
     "latest": "2026-12-11: Apple signs its first offshore wind power purchase agreement",
     "addedAt": "2026-12-12T04:08:27.970Z"
+  },
+  {
+    "id": "grid",
+    "name": "Grid",
+    "kind": "infrastructureproject",
+    "type": "Infrastructure Project",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "about": "Smart grid infrastructure and electrification technologies for modernizing energy transmission and distribution.",
+    "aliases": [],
+    "latest": "2026-12-11: Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+    "addedAt": "2026-12-13T02:38:13.339Z"
   }
 ]

@@ -44,6 +44,13 @@
     },
     {
      "kind": "story",
+     "title": "Sunrise Wind Powers On!",
+     "date": "2026-12-12",
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/"
+    },
+    {
+     "kind": "story",
      "title": "Apple signs its first offshore wind power purchase agreement",
      "date": "2026-12-11",
      "source": "Ocean Energy Resources",
@@ -58,39 +65,37 @@
     },
     {
      "kind": "story",
-     "title": "Apple Makes First Offshore Wind Power Purchase with 100MW EnBW Deal",
-     "date": "2026-12-10",
-     "source": "Offshore Engineer Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdU54OXRhM3pkRWIwSEFWWXQ1a2RtOXFCaDJWdHFxNXV4Rk1INmo5Q28wZHVzN01vS2RLMnFxbzJaTG5lSG9mOS1GOHhucE9TY3lWZy0xOExibkhvNEVNWldFeGtSNmpWR0NQa3NtMW5vRWYySzcyUWpTS0NvVGZJTU5OMFBRQkhCVVdLcVJrLUNRd1BOWUkzWkJmVFFrY0hkbUpOSUd5R0o?oc=5"
-    },
-    {
-     "kind": "story",
      "title": "Apple makes its first offshore wind power investment through German energy deal",
      "date": "2026-12-09",
      "source": "The Apple Post",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3B1LXUwMEtCMjdoZDBweE1pMER5UTUtLW5EMkREdU5yNHdIQXBPeHA3Vl85ZzJaUFhUb0lRbkk0YmloRUp6UEpZdWtDakxiSjZGcTBBVXpzaUZxVWk0enM4SDJxWUhyNUNRek56T1ppdkFIQ2Q4c0hlcFJ3czV3LXp3NlgzNzlTQjhTVlRCak0yaXVKUndOcjI4Q25oZU14aG84VGxMSUxkQ0ZtbDBIVzNORjhnb3B5c3ZBX081U0FhSVM10gHKAUFVX3lxTE9FLVdZRmxKTmFmQ194YnYyQkkyODlvLTBFSzViSkVJc2hqbFlPMWFQYkF2RjJiUEhYZHdxN0ZvVWlwcDBTZEtLTDduT0lFbC1mX2hpWDBFUVdTNFhYVzdha29pQWNUTndtVFR3ZDM3NTVUS3pwemZJSHRqbnRCZmUwTk8wV3hGVlFkOVQ1OHFUOHZrM2RuZEFzdEpYUFBSNkJQNGpzQ2UzNS0ycEpScW0zek1XSFFMV3ZaazlxeGVPc05IdVByTVU2UXc?oc=5"
     }
    ],
-   "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost per unit of electricity over a plant's lifetime, including capital and fuel. However, LCOE alone is insufficient because it ignores time effects like intermittency, where renewable sources do not generate power when needed. Dispatchability refers to the ability to ramp up or down quickly to match demand swings.\n\nWithout dispatchability, energy cannot be sold at peak prices. The energy efficiency gap exists because policies focus on supply-side generation while ignoring demand-side conservation [13]. This gap suggests we must consider load-shifting strategies alongside building new plants.\n\nThermal storage allows buildings to charge during off-peak times and discharge during expensive peaks, adding value beyond simple generation [66]. We also need Levelized Avoided Cost (LACE), which measures savings from not having to build new capacity [14]. Recent WTO reports on US tax credits highlight how policy incentives drive these economic decisions [World Trade Organization].",
+   "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost per unit of electricity over a plant's lifetime, including capital and fuel costs. However, LCOE alone is insufficient because it ignores time. It treats energy as a static commodity rather than a dynamic resource that must match demand [Levelized cost of electricity - Wikipedia].\n\nIntermittency refers to the inability of sources like wind or solar to generate power on demand. A sunny day does not guarantee power when factories need it. This creates a mismatch between supply and demand, which LCOE fails to capture. Dispatchability is the ability of a system to ramp up or down quickly to meet these swings. Without dispatchability, cheap intermittent energy cannot replace expensive baseload power reliably.\n\nSystem LCOE adds the cost of storage and grid upgrades needed to manage intermittency. Avoided Cost measures how much money a project saves by preventing waste or pollution, often favoring efficiency over generation [Levelized cost of electricity - Wikipedia]. The Energy Efficiency Gap exists because demand-side conservation is overlooked in favor of supply-side expansion [Levelized cost of electricity - Wikipedia].\n\nRecent stories show the shift. Apple signed its first offshore wind purchase agreement in Germany, signaling a move beyond simple solar/wind to integrated systems [Apple signs its first offshore wind power purchase agreement]. Lithium-ion battery costs have dropped 99% since 1991, making storage viable for dispatchability [Grid energy storage - Wikipedia]. Thermal storage in buildings allows load-shifting, storing heat when cheap and releasing it when expensive [Grid energy storage - Wikipedia].\n\nVCs must look beyond LCOE. They need LCOS (Levelized Cost of Storage) to value batteries correctly based on scale and purpose [Levelized cost of electricity - Wikipedia]. Ignoring these factors leads to funding projects that are cheap to build but useless when the grid needs power.",
    "check": [
     {
-     "q": "Why is LCOE insufficient for judging renewable energy projects?",
-     "a": "Because it ignores intermittency and dispatchability, failing to account for when power is needed versus produced."
+     "q": "Why is LCOE insufficient for judging energy projects?",
+     "a": "Because it ignores time effects like intermittency and fails to account for dispatchability or system-wide integration costs."
     },
     {
-     "q": "What is the energy efficiency gap phenomenon?",
-     "a": "It is the lack of consideration for demand-side conservation in investment strategies compared to supply-side generation [13]."
+     "q": "What is the Energy Efficiency Gap?",
+     "a": "It is the observed lack of consideration and implementation of demand-side energy conservation in investment strategies."
     },
     {
-     "q": "How does thermal storage help with economics?",
-     "a": "It enables load-shifting by consuming power when cheap and discharging when prices are high, adding value beyond simple generation [66]."
+     "q": "How does Apple's recent deal illustrate a shift in strategy?",
+     "a": "By signing an offshore wind PPA, Apple moves from simple generation to integrated power purchasing and likely storage management."
+    },
+    {
+     "q": "What is the significance of the 99% drop in battery costs?",
+     "a": "It makes Levelized Cost of Storage (LCOS) viable for various scales, enabling dispatchability to fix intermittency issues."
     }
    ],
    "ask": [
-    "How would you apply LACE to a project involving solar farms in a grid-heavy area?",
-    "What role does the WTO report on US tax credits play in your investment thesis?"
+    "What other metrics should a VC consider alongside LCOE before investing in a renewable project?",
+    "How would you explain the difference between LCOS and LCOE to a non-technical board member?",
+    "Can you suggest one specific type of storage that might be best for daily load-shifting versus seasonal storage?"
    ],
-   "writtenAt": "2026-12-05T21:37:36.484Z",
+   "writtenAt": "2026-12-13T02:48:50.343Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -231,10 +236,17 @@
     },
     {
      "kind": "story",
-     "title": "NAM, Allies to DOE: Protect Bulk-Power Systems Without Disrupting Supply Chains and Undermining Grid Reliability",
-     "date": "2026-12-11",
-     "source": "National Association of Manufacturers - NAM",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDBFaVFpd2o2M19Ob3FScWplWlpxUm9nRTFpb1RnYzNicm5kRjJQV2RYWGlndVVjbkY2TFNjczFfVGJWb2I4eURKWjAtZEU3M1V2Wmg3NEd2eWxwRnpIckdoS011cGFZMkhnbVpmVjhUWkltVlRGd1FXenlhal9Vd2xXVFBqbHRaN3VyaHF5enV0WTk0Nm1LamRZQzVGb0laVUpxZk9zQlcySVFjQ3ZXYTZ3NkpPMFBkYXl4Yi03TVVoNDF5ZWc?oc=5"
+     "title": "Transmission Lines Archives",
+     "date": "2026-12-12",
+     "source": "The River 95.3",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Q09hLVMxTnpFVHRfOVhsMGFsdERUV1JpS2R2Nnd0ZU4zSHo2ZFFkRUtLV2VZbmFCVklqd3RoVGczUDgzYWlnU0V0TTNXVS1uaHZKMlNHVUtpck0?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "PLN to Build 2000ckm Transmission Lines Across Three Islands",
+     "date": "2026-12-12",
+     "source": "Tempo.co English",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEhmckY3d1FsWG5mdkk5SnRhelh4WTYzMExCYUN5dHV6WElZZUFodnYwc1dMNTA0R2VpekRZc3FWZkJyclBOVXBiZlF4azdTNnpqM0tzWm1ITGd3YThYQ3VCUDFfYjZxSmdkXzZxV0NmRm9yVkZNeHZsVGcxTlBaUzlFcjgyaXFxaC11Sk82UXlRZTk3N3dWRA?oc=5"
     },
     {
      "kind": "story",
@@ -242,13 +254,6 @@
      "date": "2026-12-11",
      "source": "Canary Media",
      "url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law"
-    },
-    {
-     "kind": "story",
-     "title": "Financing Transmission Lines in Uganda",
-     "date": "2026-12-02",
-     "source": "IEA - International Energy Agency",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44MFlaU1RUUWdMaGgwWWY4bDhvMWxRZXZUNXBVVk5vSXBQTlNEX0dGdHlTSVNwbmhPVU1ESnNIRW1UaTJCWVkwVzE1NkNlYjNkQ092MGNyem1MZEZQSnpzQTRyb1cyM0lpbFA2S0NTZkdpMmkt?oc=5"
     }
    ],
    "lesson": "You are building a VC portfolio focused on grid modernization, not just generation. The core challenge is monetizing reliability and congestion without traditional utility tariffs. In the past, utilities paid for capacity via fixed rates. Today, markets pay for specific services like frequency regulation or black start capability [Levelized cost of electricity - Wikipedia]. Black start capability means a generator can restart the entire grid after a total blackout, a critical service often provided by gas turbines or specialized storage systems.\n\nGrid congestion occurs when transmission lines are overloaded, forcing generators to curtail output even if there is excess energy. This creates negative spot prices during surplus and high prices during shortages [Levelized cost of electricity - Wikipedia]. Congestion pricing allows these price differences to exist, letting flexible assets earn money by shifting power from cheap times to expensive times. Your clients need to find businesses that can arbitrage these prices or provide essential grid services like backup power during outages.\n\nEnergy storage is a key solution, replacing the flexibility lost when fossil fuels decline [Grid energy storage - Wikipedia]. It smooths renewable variations and relieves congestion. However, transmission expansion takes decades due to permitting delays. This creates a gap where storage must do more work than ever before. Projects in regions like Uganda face financing hurdles for new lines, highlighting the need for innovative funding models beyond traditional loans [Financing Transmission Lines in Uganda].\n\nLook for companies offering demand-side response or advanced storage that can act as virtual power plants. Avoid pure hardware plays without a clear path to revenue from grid services. The goal is reliability, not just cheap electricity.",
@@ -590,17 +595,17 @@
     },
     {
      "kind": "story",
+     "title": "Vassar Library Adds EV Charging Station",
+     "date": "2026-12-12",
+     "source": "tuscolatoday.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRXNlTHNtV3k1ckFrdXU3YkhWenV1VS11ZXpGaXB0RmVCcFUxbFc1TFJoelFuUjhOTGdfT2ZhMzY4bHdBN1hWSkpnYUlLdkF3dFVoOHdlMFFKa0h0N09IYi0xTldtY3ZZelJoVG9ta1IyRnV2b0EyNDlkQ1JzVkg4N0l6TnlnbEZRc2xhdGhrZU5UU1V2VlM2Z2Qwc3NZLU9jYVFqQVIzZEdSY1dGZWtYZHVCRXZIOFdpUmNTalQ2ZFc?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "EV charging station in works for Barry’s Bay",
      "date": "2026-12-11",
      "source": "My Barry's Bay Now",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU1scnJyN2hPT1A0MGlGYVI3Q1dfWG04VnRIcnJ6Qi1nVXl5R2xzeTlaanhsaGhqcEZORzRlbkpjLUx5V3hUWG03bGRESzI5YXU1bnk1dFF2WUlXV2VVdElGcTltNVYxc3hJZFJQZHotUVlsSW1RZGk5X2NaQVo3ZlkyWmpQcHpBX2QzV2UxMy1tdGhwR2pnbVMwY3U?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Belvedere Square gets new EV charging station",
-     "date": "2026-12-10",
-     "source": "WBAL-TV",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRzluZFlJN3U1MzJ3QVpETnkzY3NJdmRmOUh4aE1MdmpqVi1nd0k3c05SNFJUR2x3a1d4UWxZWWozQnM2d0VmNlhMTkhibzE4WDNVeTljR0JDNnlfV0U4OVJKQ0IwRDdsNkpDZ0VYYUYyaFBuYUlaMkk1VTRiU0EyTkl5QWQzX0lITWI5UzFGOA?oc=5"
     },
     {
      "kind": "story",
@@ -673,17 +678,17 @@
     },
     {
      "kind": "story",
+     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+     "date": "2026-12-11",
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veFRaNDh0alVjQXo4d1BYdkNuOWhXR0RZLU1tcU1DX2wwTV9xY2FqZUFVb2NpbGF3dmVnUU5hSXFpSnZxRkg2NktKZ3ozNXh1dXpUZWNhZVNxcHgzR3VXb1hoQjVwc2lBaXc?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
      "date": "2026-12-07",
      "source": "Yahoo Finance UK",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZHM4bjNHQTZDZmhIbmJRSGVpOVpnSVF5Vnc4ODNHdTE4S3cwa2NXNVcxdUFyRWw2cmtLMWNjRC1RWnlMTTh5ZlV0MjhqZDBUcU4xbzlkMUNuRWZENWpaa2pUVTM?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
-     "date": "2026-12-06",
-     "source": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40TUVMSjVLV21iMGFsYzNDOXdEYWJ1UWE5bndqZHJ4ckwxVWN6S2N6MThOc1F3TWJCNl9oMUkzYzd4ZzhnYVZjOTZ5em9PMnk5Q3F0WUJCNlVlc2lMY09hOQ?oc=5"
     },
     {
      "kind": "story",

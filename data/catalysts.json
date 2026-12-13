@@ -585,6 +585,50 @@
     "ref": "u-20261208-egypt-japan-s-fuji-electric-discuss-local-manufact"
   },
   {
+    "id": "c-20270115-most-data-centers-planned-in-texas-have-no-end-use",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Most data centers planned in Texas have no end-use customer under contract",
+    "why": "The lack of contracted end-use customers suggests a high risk of stranded assets and potential project cancellations or delays.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261211-most-data-centers-planned-in-texas-have-no-end-use"
+  },
+  {
+    "id": "c-20270115-jindal-s-2-000-mw-solar-park-in-rajasthan-ready-aw",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Jindal's 2,000 MW Solar Park in Rajasthan Ready, Awaits Transmission Lines",
+    "why": "The completion of a large solar park without transmission lines highlights the bottleneck effect on renewable generation capacity.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261211-jindal-s-2-000-mw-solar-park-in-rajasthan-ready-aw"
+  },
+  {
+    "id": "c-20270115-ev-charging-station-in-works-for-barry-s-bay",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "EV charging station in works for Barry's Bay",
+    "why": "The installation of EV infrastructure supports the transition to electric mobility and aligns with broader electrification goals.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261211-ev-charging-station-in-works-for-barry-s-bay"
+  },
+  {
+    "id": "c-20270115-axia-halts-work-on-transmission-lines-after-accide",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Axia halts work on transmission lines after accident that killed 6",
+    "why": "The safety incident caused a halt in construction, highlighting the risks and regulatory scrutiny associated with grid infrastructure projects.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261210-axia-halts-work-on-transmission-lines-after-accide"
+  },
+  {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",
     "d": "2027-03-01",
     "approx": true,
