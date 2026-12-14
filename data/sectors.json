@@ -33,7 +33,7 @@
   },
   {
     "id": "carbonremovalsequestrati",
-    "heat": 5,
+    "heat": 4,
     "state": "Direct Air Capture (DAC) remains a capital-intensive technology with high operational costs, though recent deployments are moving toward integration with existing infrastructure. Spiritus successfully deployed its DAC system at an oil field in Texas, utilizing captured CO2 for Enhanced Oil Recovery (EOR) without requiring new pipeline construction.",
     "money": "The unit economics currently rely heavily on the revenue stream from selling sequestered CO2 to oil operators for EOR projects, which offsets the high energy and material costs of capturing carbon directly from the atmosphere. Without this industrial off-take, the business model faces significant challenges in achieving profitability due to the lack of a low-cost alternative to traditional fossil fuel extraction.",
     "watch": "The next catalyst will be scaling these pilot projects to demonstrate consistent EOR performance over longer periods and securing larger, multi-year contracts with major energy producers. Investors will watch for data proving that Spiritus's pipeline-free approach can handle higher volumes while maintaining cost parity with conventional transport methods.",

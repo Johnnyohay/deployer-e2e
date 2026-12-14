@@ -1,5 +1,98 @@
 [
   {
+    "id": "u-20261213-momentum-calls-for-diversified-energy-storage-syst",
+    "d": "2026-12-13",
+    "title": "Momentum calls for diversified energy storage systems",
+    "body": "Momentum calls for diversified energy storage systems",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Energy Storage Systems",
+      "Momentum"
+    ],
+    "src": {
+      "t": "Times of Malta",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXRqSVRoNGNxM0hBdnpZSmJLRVUxbnJmVWZBOGg1SXBTcU5aZDR1aEJjZWVZcUlxU0xudWo4eUE2d3ZXV3dLZ3lZTWR3UzhMWHB6V05mNWJLUEhkZ1dmcHZvZ1RPbG9ZOFkzRmdKR2s1czZqRWNXVFlxQUR2TkhKc3BRaUhVVXRHNldmYmh4TFF6NXNk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:24:27.440Z",
+    "auto": true,
+    "orgs": [
+      "Momentum"
+    ]
+  },
+  {
+    "id": "u-20261213-uzbekistan-commissions-energy-storage-systems-exce",
+    "d": "2026-12-13",
+    "title": "Uzbekistan commissions energy storage systems exceeding 3,000 MWh",
+    "body": "Uzbekistan commissions energy storage systems exceeding 3,000 MWh",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Energy Storage Systems"
+    ],
+    "src": {
+      "t": "UzDaily.uz",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ2ZZRmlTMVdVOVQ1dGNydzJPdjFwZVdWZG05em93c253blFidHk3Uld3aXNpV09HWi1uNktwak1iUzJ4Qzd3SF9QbnprTTh3d2c0aXNadE5tZGRMbFFWV1k2NUhZU3RVQTlaOW9FSjdPUEdFRk9pWUNuZm04SlhPRE81cGhjUVBCWENtVWs1UEN2UUc0NlE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:24:27.440Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-first-trust-nasdaq-clean-edge-smart-grid-infrastru",
+    "d": "2026-12-13",
+    "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
+    "body": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+      "First Trust",
+      "Grid"
+    ],
+    "src": {
+      "t": "Yahoo! Finance Canada",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcXBmbTd5TzdRanB2TWhsWFRYRFJHbDl4UlZ1Z2tQSVU5UXE3NV8tQlFUVVNYaVJjX2FRWHBLanVWd0pGaXcwZ1AzWEYxdjE1TVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:24:27.440Z",
+    "auto": true,
+    "orgs": [
+      "First Trust"
+    ]
+  },
+  {
+    "id": "u-20261213-thousands-lose-power-on-northern-vancouver-island-",
+    "d": "2026-12-13",
+    "title": "Thousands lose power on northern Vancouver Island after severe weather damages transmission lines",
+    "body": "Thousands lose power on northern Vancouver Island after severe weather damages transmission lines",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Philippine Canadian Inquirer",
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTGJQYk92M3c4a200T0lKemdnNlgydXNIZHdHRnhpWjRTTHIydzNJVTRybXdwYmMyRF9hNFpjeUNVRmoxZExQVWo4TlV0Nl95NkNqUmNxV25LMHVldWl1aEZ0RXVPRWMtVUs1VmJFaXdhejlzb3lTNnY4ZUFFNGdhbGJSOFI0Wk4tWHhnc1JtREhoTXJZWlU0azJPMGJ4bF9qUnR2SlBEU0lESXRtbm5LWFNUYWJiQWh3RmNyc1ZERkpVVEFSOW9uSXJpa2lGejMwX1JrVA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:24:27.440Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261212-hanoi-power-sector-accelerating-digitalization-and",
     "d": "2026-12-12",
     "title": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
