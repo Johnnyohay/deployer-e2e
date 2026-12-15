@@ -629,6 +629,182 @@
     "ref": "u-20261210-axia-halts-work-on-transmission-lines-after-accide"
   },
   {
+    "id": "c-20270115-potential-new-tariffs-on-imported-batteries-and-en",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Potential New Tariffs on Imported Batteries and Energy Storage Systems",
+    "why": "Ongoing tariff probes by the US government suggest potential regulatory changes that could impact global supply chains for battery energy storage.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261214-new-tariffs-on-imported-batteries-and-energy-stora"
+  },
+  {
+    "id": "c-20270115-potential-tariff-probes-on-imported-batteries-and-",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Potential Tariff Probes on Imported Batteries and Energy Storage Systems",
+    "why": "The initiation of tariff probes indicates a regulatory environment shift that may affect the cost and availability of imported energy storage components.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261214-us-government-opens-tariff-probes-into-imported-ba"
+  },
+  {
+    "id": "c-20270115-evolving-regulatory-framework-for-data-centres-and",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Evolving Regulatory Framework for Data Centres and Battery Energy Storage in Australia",
+    "why": "Australia is expected to finalize its regulatory framework by the end of the year, impacting how data centers and storage systems are managed.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261214-data-centres-and-battery-energy-storage-systems-au"
+  },
+  {
+    "id": "c-20270115-rising-market-for-mobile-energy-storage-systems-th",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Rising Market for Mobile Energy Storage Systems Through 2036",
+    "why": "Market analysis projects continued growth in mobile energy storage systems over the next decade.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261214-mobile-energy-storage-systems-market-2026-2036-ris"
+  },
+  {
+    "id": "c-20270115-saudi-smart-grid-conference-highlights-21-energy-s",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Saudi Smart Grid Conference Highlights 21 Energy Storage Projects",
+    "why": "The conference focuses on upcoming energy storage initiatives within Saudi Arabia's smart grid infrastructure.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261214-14th-saudi-smart-grid-conference-opens-under-energ"
+  },
+  {
+    "id": "c-20270115-powergrid-and-nepal-electricity-authority-form-jv-",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "POWERGRID and Nepal Electricity Authority Form JV for Cross-Border Transmission Lines",
+    "why": "This joint venture aims to enhance regional grid reliability through new 400 kV transmission infrastructure.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261214-powergrid-and-nepal-electricity-authority-form-jv-"
+  },
+  {
+    "id": "c-20270115-gridco-prepares-to-energise-new-transmission-lines",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "GRIDCo Prepares to Energise New Transmission Lines in Kumasi",
+    "why": "New transmission lines are expected to improve power supply reliability in Kumasi by the end of the week.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261214-kumasi-to-enjoy-improved-power-supply-as-gridco-pr"
+  },
+  {
+    "id": "c-20270115-coal-may-be-back-to-boost-grid-reliability",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Coal May Be Back To Boost Grid Reliability",
+    "why": "Industry analysis suggests coal might play a renewed role in grid reliability, though challenges remain.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261214-coal-may-be-back-to-boost-grid-reliability-but-mor"
+  },
+  {
+    "id": "c-20270115-apple-signs-first-offshore-wind-deal-to-power-devi",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Apple Signs First Offshore Wind Deal to Power Devices",
+    "why": "This deal represents a major corporate commitment to renewable energy generation for device manufacturing.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261214-apple-signs-its-first-offshore-wind-deal-to-power-"
+  },
+  {
+    "id": "c-20270115-china-solar-pv-news-hithium-inverters-battery-stor",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "China Solar PV News: HiTHIUM Inverters & Battery Storage Conference",
+    "why": "The conference highlights advancements in solar photovoltaic inverters and battery storage technologies.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261214-china-solar-pv-news-snippets-hithium-at-taiyangnew"
+  },
+  {
+    "id": "c-20270115-police-shooting-at-ev-charging-station-under-inves",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Police Shooting at EV Charging Station Under Investigation",
+    "why": "This incident highlights safety concerns within the rapidly expanding EV charging infrastructure sector.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261214-police-shooting-at-ev-charging-station-under-inves"
+  },
+  {
+    "id": "c-20270115-momentum-calls-for-diversified-energy-storage-syst",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Momentum Calls for Diversified Energy Storage Systems",
+    "why": "Industry momentum suggests a need for varied energy storage solutions to ensure grid stability.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261213-momentum-calls-for-diversified-energy-storage-syst"
+  },
+  {
+    "id": "c-20270115-uzbekistan-commissions-energy-storage-systems-exce",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Uzbekistan Commissions Energy Storage Systems Exceeding 3,000 MWh",
+    "why": "This commissioning represents a significant capacity addition to Uzbekistan's energy grid.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261213-uzbekistan-commissions-energy-storage-systems-exce"
+  },
+  {
+    "id": "c-20270115-first-trust-nasdaq-clean-edge-smart-grid-infrastru",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund Performance",
+    "why": "Investors are monitoring the performance of this index which tracks companies involved in smart grid infrastructure.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261213-first-trust-nasdaq-clean-edge-smart-grid-infrastru"
+  },
+  {
+    "id": "c-20270115-thousands-lose-power-on-northern-vancouver-island-",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Thousands Lose Power on Northern Vancouver Island After Severe Weather",
+    "why": "Severe weather events continue to test the resilience of transmission lines and local power grids.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261213-thousands-lose-power-on-northern-vancouver-island-"
+  },
+  {
+    "id": "c-20270115-ravindra-energy-s-partner-eim-begins-operations-at",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Ravindra Energy's Partner EIM Begins Operations at India's Largest EV Charging Station",
+    "why": "This marks the operational start of a major EV charging facility in India.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261213-ravindra-energy-s-partner-eim-begins-operations-at"
+  },
+  {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",
     "d": "2027-03-01",
     "approx": true,

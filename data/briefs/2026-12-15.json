@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "13 new stories since the last brief. The busiest areas: battery storage systems and grid modernization & transmission.",
+  "stories": [
+    {
+      "tag": "Battery Storage Systems",
+      "h": "Data centres and battery energy storage systems: Australia’s evolving regulatory framework",
+      "what": "Data centres and battery energy storage systems: Australia’s evolving regulatory framework",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261214-data-centres-and-battery-energy-storage-systems-au"
+    },
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "NGK Obtains Approval in Principle from ClassNK for Shipboard CO2 Capture System Applying Direct Air Capture Technologies",
+      "what": "NGK Obtains Approval in Principle from ClassNK for Shipboard CO2 Capture System Applying Direct Air Capture Technologies",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261215-ngk-obtains-approval-in-principle-from-classnk-for"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "14th Saudi Smart Grid Conference opens under energy minister’s patronage, highlighting 21 energy storage projects",
+      "what": "14th Saudi Smart Grid Conference opens under energy minister’s patronage, highlighting 21 energy storage projects",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261214-14th-saudi-smart-grid-conference-opens-under-energ"
+    },
+    {
+      "tag": "Renewable Generation",
+      "h": "Apple Signs its First Offshore Wind Deal to Power Devices with Renewable Energy",
+      "what": "Apple Signs its First Offshore Wind Deal to Power Devices with Renewable Energy",
+      "you": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+      "ref": "u-20261214-apple-signs-its-first-offshore-wind-deal-to-power-"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "Police shooting at EV charging station under investigation",
+      "what": "Police shooting at EV charging station under investigation",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261214-police-shooting-at-ev-charging-station-under-inves"
+    }
+  ],
+  "watch": {
+    "h": "Sri Lanka Cabinet to approve 25 energy storage systems of 600 MWh",
+    "why": "Around December 15. Approval marks a significant step in expanding regional energy storage capacity."
+  },
+  "idea": {
+    "h": "2026-12-11",
+    "why": "A startup building modular, containerized battery storage for sub-stations in emerging markets (e.g., India/Kerala) faces a pivot from pure hardware sales to 'storage-as-a-service' models. The news on KSEB's proposal for 50 decentralized systems and CATL's sodium-ion production suggests the market is shifting toward cost-effective, localized solutions that don't rely solely on lithium supply chains. The combination of grid instability in developing regions (Kerala crisis) and global manufacturing shifts (CATL sodium-ion, Hisense Vietnam expansion) creates a window for businesses that can deploy storage faster than traditional utility-scale projects. Investors should look for teams solving the 'connectivity' bottleneck mentioned by Lapp Group, as this is the current friction point for adoption."
+  },
+  "auto": true
+}

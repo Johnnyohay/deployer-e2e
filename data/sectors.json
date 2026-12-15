@@ -1,19 +1,19 @@
 [
   {
     "id": "batterystoragesystems",
-    "heat": 5,
-    "state": "By late 2026, the global battery storage market is projected to reach USD 575.57 billion by 2034, driven by renewable integration and data center demand. Commercial expansion continues with CATL beginning batch production of sodium-ion systems, Samsung SDI shipping first U.S.-made LFP batteries, and China connecting a 100 MW/400 MWh grid-forming vanadium plant. Simultaneously, regional challenges persist as Brazil's first auction remains suspended due to trading platform failures, while Sri Lanka approves 25 systems totaling 600 MWh and Egypt discusses local manufacturing with Japan's Fuji Electric.",
+    "heat": 4,
+    "state": "By late 2026, the global battery storage market is on track to reach USD 575.57 billion by 2034, driven by renewable integration and data center demand. Commercial expansion continues with CATL beginning batch production of sodium-ion systems, Samsung SDI shipping first U.S.-made LFP batteries, and China connecting a 100 MW/400 MWh grid-forming vanadium plant. Regional challenges persist as Brazil's first auction remains suspended due to trading platform failures, while Sri Lanka approves 25 systems totaling 600 MWh and Egypt discusses local manufacturing with Japan's Fuji Electric.",
     "money": "Unit economics are shifting from pure CAPEX competition to value-based models where reliability is a strategic asset. Projects like PowerX delivering grid-scale systems to Banpu Japan and CATL's sodium-ion entry aim to reduce supply chain costs, while safety validation milestones such as BYD securing the world's first certification for sodium-ion batteries de-risk adoption.",
     "watch": "The next catalysts will be the successful completion of Brazil's suspended auction to test market liquidity and the finalization of ERC's new rules in the Philippines. Additionally, the commercial viability of CATL's sodium-ion technology entering Japan's competitive energy storage market will serve as a key indicator for long-duration storage economics.",
-    "briefedAt": "2026-12-12T04:04:51.989Z"
+    "briefedAt": "2026-12-15T08:25:49.194Z"
   },
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "Federal permitting reform advanced but faces active local opposition in Virginia regarding Valley Link's routing and Indiana health concerns, while Axia halted operations after a fatal accident killing six workers. Simultaneously, cross-border infrastructure is advancing with PowerGRID forming a 51:49 joint venture with Nepal, Armenia commissioning design work for interconnections with Azerbaijan and Turkey, and NTCSA targeting 500 km of new lines. In the US, PJM proposed steps to shore up reliability while data center audits in Texas reveal many lack end-use contracts, and major players like Emerson Electric are expanding into grid reliability solutions.",
+    "state": "Federal permitting reform advanced but faces active local opposition in Virginia regarding Valley Link's routing and Indiana health concerns, while Axia halted operations after a fatal accident killing six workers. Simultaneously, cross-border infrastructure is advancing with POWERGRID forming a 51:49 joint venture with Nepal for two 400 kV lines, NTCSA targeting 500 km of new lines, and PLN planning 2,000 km across three islands. In the US, virtual power plants may finally take off under new permitting law, though most data centers planned in Texas lack end-use customer contracts.",
     "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and selling AI-driven software that integrates smart meters to resolve reliability warnings. Key monetization drivers include Emerson Electric's expansion into grid reliability solutions and NVIDIA/SEW.AI targeting utility customer service, supported by ETFs like the First Trust NASDAQ Clean Edge Smart Grid Infrastructure Fund showing sustained trading volume.",
     "watch": "The next catalyst is the successful execution of cross-border private capital deals for lines connecting Zambia-DRC, Uganda, and Armenia-Azerbaijan-Turkey. Overcoming local opposition to transmission projects in Angola and successfully commercializing AI-integrated smart metering software to address reliability warnings will drive further market movement.",
-    "briefedAt": "2026-12-13T02:42:08.314Z"
+    "briefedAt": "2026-12-15T08:27:48.813Z"
   },
   {
     "id": "renewablegeneration",
@@ -21,7 +21,7 @@
     "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, accounting for over half of the world's total. Simultaneously, a 102-MW project advanced in Romania and Apple secured its first 100-MW purchase agreement with EnBW in Germany, signaling growing commercial interest. Despite this deployment, unit economics remain unproven as no independent data confirms whether these projects generate sufficient revenue to cover their high capital expenditures without ongoing subsidies.",
     "money": "Unit economics are currently unverified because no independent data exists on whether large-scale projects generate enough revenue to cover their high capital expenditures. The sector's viability hinges on proving that massive capacity deployed, particularly in China, can sustain itself without continuing reliance on subsidies.",
     "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers. Confirmation of whether these projects can sustain themselves without subsidies will determine if the business model is viable.",
-    "briefedAt": "2026-12-11T04:14:39.794Z"
+    "briefedAt": "2026-12-15T08:23:50.123Z"
   },
   {
     "id": "evcharginginfrastructure",
@@ -33,7 +33,7 @@
   },
   {
     "id": "carbonremovalsequestrati",
-    "heat": 4,
+    "heat": 3,
     "state": "Direct Air Capture (DAC) remains a capital-intensive technology with high operational costs, though recent deployments are moving toward integration with existing infrastructure. Spiritus successfully deployed its DAC system at an oil field in Texas, utilizing captured CO2 for Enhanced Oil Recovery (EOR) without requiring new pipeline construction.",
     "money": "The unit economics currently rely heavily on the revenue stream from selling sequestered CO2 to oil operators for EOR projects, which offsets the high energy and material costs of capturing carbon directly from the atmosphere. Without this industrial off-take, the business model faces significant challenges in achieving profitability due to the lack of a low-cost alternative to traditional fossil fuel extraction.",
     "watch": "The next catalyst will be scaling these pilot projects to demonstrate consistent EOR performance over longer periods and securing larger, multi-year contracts with major energy producers. Investors will watch for data proving that Spiritus's pipeline-free approach can handle higher volumes while maintaining cost parity with conventional transport methods.",
