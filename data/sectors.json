@@ -10,10 +10,10 @@
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "Federal permitting reform advanced but faces active local opposition in Virginia regarding Valley Link's routing and Indiana health concerns, while Axia halted operations after a fatal accident killing six workers. Simultaneously, cross-border infrastructure is advancing with POWERGRID forming a 51:49 joint venture with Nepal for two 400 kV lines, NTCSA targeting 500 km of new lines, and PLN planning 2,000 km across three islands. In the US, virtual power plants may finally take off under new permitting law, though most data centers planned in Texas lack end-use customer contracts.",
-    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and selling AI-driven software that integrates smart meters to resolve reliability warnings. Key monetization drivers include Emerson Electric's expansion into grid reliability solutions and NVIDIA/SEW.AI targeting utility customer service, supported by ETFs like the First Trust NASDAQ Clean Edge Smart Grid Infrastructure Fund showing sustained trading volume.",
+    "state": "The PJM capacity auction proceeded despite consumer court complaints, while the First Trust NASDAQ Clean Edge Smart Grid Infrastructure Fund saw short interest rise 198.6% amid sustained trading volume. Cross-border expansion continues with POWERGRID and Nepal forming a JV for two 400 kV lines, PLN planning 2,000 km across three islands, and South Africa targeting 14,500 km by 2034 to support 56 GW capacity. However, grid reliability is under threat globally, with transmission line tripping causing collapses in Nigeria (838.8MW loss) and Vancouver Island, alongside local opposition in Texas threatening new projects.",
+    "money": "Unit economics depend on high-voltage DC lines reducing bulk transfer costs and AI-driven software integrating smart meters to resolve reliability warnings. Revenue streams are bolstered by major players like Emerson Electric expanding into grid solutions and NVIDIA/SEW.AI targeting utility customer service, supported by ETF trading volumes that reflect market confidence in these technical assets.",
     "watch": "The next catalyst is the successful execution of cross-border private capital deals for lines connecting Zambia-DRC, Uganda, and Armenia-Azerbaijan-Turkey. Overcoming local opposition to transmission projects in Angola and successfully commercializing AI-integrated smart metering software to address reliability warnings will drive further market movement.",
-    "briefedAt": "2026-12-16T05:03:53.043Z"
+    "briefedAt": "2026-12-16T20:16:09.399Z"
   },
   {
     "id": "renewablegeneration",
@@ -26,10 +26,10 @@
   {
     "id": "evcharginginfrastructure",
     "heat": 5,
-    "state": "The US market is projected to reach $97.53 billion by 2031 with a 19.5% CAGR, anchored by major openings like LA's largest non-Tesla station and XPeng's planned Australia megawatt-class site. Simultaneously, India scales rapidly with BLive targeting 100 stations by 2027 and Ravindra Energy's Partner EIM beginning operations at its largest station, while the Philippines sees Vinfast expansion in Cagayan de Oro. Operational risks persist through a fatal Delhi fire that killed four people and ongoing police investigations into vandalism at Mission EV stations.",
-    "money": "Revenue models depend on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks exemplified by the Delhi fire.",
-    "watch": "Regulatory clarity on battery thermal management standards following the fatal Delhi fires, alongside the completion of BLive's 100-station India rollout to test scalability in diverse climates.",
-    "briefedAt": "2026-12-16T05:00:08.907Z"
+    "state": "The global market is projected to reach $169.1 billion by 2036 with an 18.2% CAGR, driven by major openings including LA's largest non-Tesla station (CHAdeMO support), IONNA's second-largest Dallas site, and XPENG's planned Australia megawatt-class facility. Simultaneously, India scales rapidly with BLive targeting 100 stations by 2027 and Ravindra Energy launching its largest station via Partner EIM, while the Philippines sees Vinfast expansion in Cagayan de Oro. Operational risks persist through a fatal Delhi fire killing four people, ongoing police investigations into vandalism at Mission EV stations, and a recent shooting at an under-investigated station.",
+    "money": "Unit Economics rely on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks exemplified by the Delhi fire. Regulatory barriers continue to increase build costs, yet municipal awards like the $16,667 grant for Chester Energy offer potential pathways to offset these expenses.",
+    "watch": "The next catalyst is regulatory clarity on battery thermal management standards following the fatal Delhi fires, alongside the completion of BLive's 100-station India rollout to test scalability in diverse climates.",
+    "briefedAt": "2026-12-16T20:17:31.541Z"
   },
   {
     "id": "carbonremovalsequestrati",

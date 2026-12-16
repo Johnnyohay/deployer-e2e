@@ -817,6 +817,17 @@
     "ref": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s"
   },
   {
+    "id": "c-20270301-canada-smart-grid-investment-implementation",
+    "d": "2027-03-01",
+    "approx": true,
+    "title": "Canada Smart Grid Investment Implementation",
+    "why": "The Government of Canada is investing in smart grid technology to improve electricity reliability and affordability, with implementation expected in early 2027.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261216-government-of-canada-canada-invests-in-smart-grid-"
+  },
+  {
     "id": "c-20270315-keralam-power-crisis-four-battery-energy-storage-s",
     "d": "2027-03-15",
     "approx": false,
