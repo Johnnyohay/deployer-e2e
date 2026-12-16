@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-16",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "11 new stories since the last brief. The busiest areas: grid modernization & transmission and ev charging infrastructure.",
+  "stories": [
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Japan Smart Grid Market | Global Market to Reach US$372.43",
+      "what": "Japan Smart Grid Market | Global Market to Reach US$372.43",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261215-japan-smart-grid-market-global-market-to-reach-us-"
+    },
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "atNorth to explore the use of data center waste heat for direct air capture at DEN02 data center in Denmark",
+      "what": "atNorth to explore the use of data center waste heat for direct air capture at DEN02 data center in Denmark",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261215-atnorth-to-explore-the-use-of-data-center-waste-he"
+    },
+    {
+      "tag": "Battery Storage Systems",
+      "h": "Vayron Energy brings energy storage systems from major Chinese company Risen to Cyprus",
+      "what": "Vayron Energy brings energy storage systems from major Chinese company Risen to Cyprus",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261214-vayron-energy-brings-energy-storage-systems-from-m"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "EV charging station opens in Owensboro",
+      "what": "EV charging station opens in Owensboro",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261215-ev-charging-station-opens-in-owensboro"
+    }
+  ],
+  "watch": {
+    "h": "Belgium Offshore Wind Tender Relaunch",
+    "why": "Around January 15. Relaunch of a tender for 735 MW of offshore wind power after a suspension in 2025."
+  },
+  "idea": {
+    "h": "2026-12-11",
+    "why": "Virtual power plants (VPPs) are moving from theoretical hype to regulatory reality due to new permitting laws that streamline aggregation. However, success depends on solving the 'last mile' of grid interconnection and proving reliability to utility operators. Stories about VPPs finally taking off under new laws, coupled with the Texas data center audit showing speculative buildouts, indicate a bifurcation in the market: reliable, aggregated demand response is viable, while speculative infrastructure without end-use contracts is not. The deal structure must prioritize regulatory compliance and proven dispatch capability over sheer scale."
+  },
+  "auto": true
+}
