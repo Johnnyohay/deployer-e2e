@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-17",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "22 new stories since the last brief. The busiest areas: grid modernization & transmission and carbon removal & sequestration.",
+  "stories": [
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "Deep Sky Announces Direct Air Capture Carbon Removal Agreement With Air New Zealand",
+      "what": "Deep Sky Announces Direct Air Capture Carbon Removal Agreement With Air New Zealand",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261217-deep-sky-announces-direct-air-capture-carbon-remov"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Call for Authors for the Third Edition of a Smart Grid / Grid Modernization Book",
+      "what": "I am the editor and coauthor of a Smart Grid book first published in 2013 (Smart Grids | Infrastructure, Technology, and Solutions | Stuart Borla [https://www.taylorfrancis.com/books/edit/10.1201/b13003/smart-grids-stuart-borlase]) with a second edition in…",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261217-call-for-authors-for-the-third-edition-of-a-smart-"
+    },
+    {
+      "tag": "Renewable Generation",
+      "h": "Apple Follows Google in Tapping EnBW Offshore Wind Power – Green Electricity for iPhones and Other Devices",
+      "what": "Apple Follows Google in Tapping EnBW Offshore Wind Power – Green Electricity for iPhones and Other Devices",
+      "you": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+      "ref": "u-20261217-apple-follows-google-in-tapping-enbw-offshore-wind"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "PROJECT WATCH: Cagayan de Oro opens Mindanao’s first 1.5-MW EV Charging Station",
+      "what": "PROJECT WATCH: Cagayan de Oro opens Mindanao’s first 1.5-MW EV Charging Station",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261216-project-watch-cagayan-de-oro-opens-mindanao-s-firs"
+    }
+  ],
+  "watch": {
+    "h": "Belgium Offshore Wind Tender Relaunch",
+    "why": "Around January 15. Relaunch of a tender for 735 MW of offshore wind power after a suspension in 2025."
+  },
+  "idea": {
+    "h": "2026-12-10",
+    "why": "EV charging infrastructure startups are facing a dual threat: physical vandalism (Mission City) and bureaucratic red tape that increases deployment costs. The solution lies in 'frictionless' payment systems and simplified permitting, not just better hardware. With news on red tape blocking EV networks and vandalism at stations, the viable business model is one that integrates with existing local utility grids to bypass complex permitting (like the Virginia bill context) and offers robust security features. Pure-play charging hardware startups are becoming a 'dumb pipe' without these operational moats."
+  },
+  "auto": true
+}

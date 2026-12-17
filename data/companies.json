@@ -102,7 +102,7 @@
       "CCUS",
       "Direct Air Capture"
     ],
-    "latest": "2026-12-15: NGK Obtains Approval in Principle from ClassNK for Shipboard CO2 Capture System Applying Direct Air Capture Technologies"
+    "latest": "2026-12-17: Deep Sky Announces Direct Air Capture Carbon Removal Agreement With Air New Zealand"
   },
   {
     "id": "green-climate-fund",
@@ -279,7 +279,7 @@
     ],
     "about": "Major technology company entering offshore wind power generation through new purchase agreements and investments in Germany.",
     "aliases": [],
-    "latest": "2026-12-14: Apple Signs its First Offshore Wind Deal to Power Devices with Renewable Energy",
+    "latest": "2026-12-17: Apple Follows Google in Tapping EnBW Offshore Wind Power – Green Electricity for iPhones and Other Devices",
     "addedAt": "2026-12-12T04:08:27.970Z"
   },
   {
@@ -292,7 +292,59 @@
     ],
     "about": "Smart grid infrastructure and electrification technologies for modernizing energy transmission and distribution.",
     "aliases": [],
-    "latest": "2026-12-16: Will PJM’s capacity auction be allowed to stand?",
+    "latest": "2026-12-17: Call for Authors for the Third Edition of a Smart Grid / Grid Modernization Book",
     "addedAt": "2026-12-13T02:38:13.339Z"
+  },
+  {
+    "id": "austin-energy",
+    "name": "Austin Energy",
+    "kind": "infrastructureproject",
+    "type": "Infrastructure Project",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "about": "Public utility in Austin, TX, managing and repairing transmission lines across Lady Bird Lake.",
+    "aliases": [],
+    "latest": "2026-12-17: Austin Energy to Repair Transmission Lines Across Lady Bird Lake",
+    "addedAt": "2026-12-17T17:12:39.238Z"
+  },
+  {
+    "id": "pjm",
+    "name": "PJM",
+    "kind": "infrastructureproject",
+    "type": "Infrastructure Project",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "about": "Regional transmission organization handling capacity auctions and grid reliability initiatives.",
+    "aliases": [],
+    "latest": "2026-12-16: Will PJM’s capacity auction be allowed to stand?",
+    "addedAt": "2026-12-17T17:12:39.238Z"
+  },
+  {
+    "id": "ngk",
+    "name": "NGK",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "about": "Japanese industrial conglomerate developing shipboard CO2 capture systems using direct air capture technologies.",
+    "aliases": [],
+    "latest": "2026-12-17: NGK obtains approval in principle from ClassNK for Shipboard CO2 Capture System applying direct Air Capture Technologies",
+    "addedAt": "2026-12-17T17:12:39.238Z"
+  },
+  {
+    "id": "classnk",
+    "name": "ClassNK",
+    "kind": "regulation",
+    "type": "Regulation",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "about": "Classification society providing approval in principle for NGK's shipboard CO2 capture system.",
+    "aliases": [],
+    "latest": "2026-12-17: NGK obtains approval in principle from ClassNK for Shipboard CO2 Capture System applying direct Air Capture Technologies",
+    "addedAt": "2026-12-17T17:12:39.238Z"
   }
 ]

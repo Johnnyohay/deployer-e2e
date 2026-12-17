@@ -10,10 +10,10 @@
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "The PJM capacity auction proceeded despite consumer court complaints, while the First Trust NASDAQ Clean Edge Smart Grid Infrastructure Fund saw short interest rise 198.6% amid sustained trading volume. Cross-border expansion continues with POWERGRID and Nepal forming a JV for two 400 kV lines, PLN planning 2,000 km across three islands, and South Africa targeting 14,500 km by 2034 to support 56 GW capacity. However, grid reliability is under threat globally, with transmission line tripping causing collapses in Nigeria (838.8MW loss) and Vancouver Island, alongside local opposition in Texas threatening new projects.",
-    "money": "Unit economics depend on high-voltage DC lines reducing bulk transfer costs and AI-driven software integrating smart meters to resolve reliability warnings. Revenue streams are bolstered by major players like Emerson Electric expanding into grid solutions and NVIDIA/SEW.AI targeting utility customer service, supported by ETF trading volumes that reflect market confidence in these technical assets.",
-    "watch": "The next catalyst is the successful execution of cross-border private capital deals for lines connecting Zambia-DRC, Uganda, and Armenia-Azerbaijan-Turkey. Overcoming local opposition to transmission projects in Angola and successfully commercializing AI-integrated smart metering software to address reliability warnings will drive further market movement.",
-    "briefedAt": "2026-12-16T20:16:09.399Z"
+    "state": "Grid modernization faces immediate operational and regulatory headwinds: PJM's capacity auction proceeded despite consumer court complaints, while FERC temporarily rejected reliability pricing. Simultaneously, infrastructure failures are causing grid collapses in Nigeria (838.8MW loss from four tripped lines) and ongoing repairs in Austin, Texas, amidst local opposition to new transmission projects. Conversely, global expansion continues with South Africa targeting 14,500 km of new lines by 2034 for 56 GW capacity, Canada investing in smart grid tech, and Tata Power signing a five-year MoU with Bhutan.",
+    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and strategic siting along highways to cut construction expenses by up to 26%. Revenue is bolstered by major players like Emerson Electric expanding into grid solutions and partnerships such as the Saudi Arabia smart grid conference highlighting 21 energy storage projects.",
+    "watch": "The next catalyst is the successful resolution of local opposition in Texas and Angola to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software to resolve reliability warnings and the finalization of FERC's regulatory stance on pricing will drive further market movement.",
+    "briefedAt": "2026-12-17T17:11:27.310Z"
   },
   {
     "id": "renewablegeneration",
@@ -34,10 +34,10 @@
   {
     "id": "carbonremovalsequestrati",
     "heat": 5,
-    "state": "Spiritus has successfully deployed a pipeline-free DAC system at a Texas oil field, capturing CO2 directly from the air and selling it to operators for Enhanced Oil Recovery (EOR). Simultaneously, NGK has received ClassNK approval in principle for its shipboard CO2 capture system utilizing DAC technology. However, recent analysis confirms that carbon capture remains financially unviable without strict regulation or industrial off-take agreements due to rising labor and equipment costs.",
-    "money": "Unit economics currently depend on the revenue offset provided by selling captured CO2 to oil operators for EOR projects, which is necessary to cover high energy and material expenses. Without this specific industrial demand, the technology cannot achieve profitability in its current cost structure.",
-    "watch": "The next catalyst will be NGK's deployment of its shipboard system to demonstrate operational viability at sea and Spiritus' ability to scale its Texas pilot with consistent EOR performance over longer periods. Investors will closely monitor data proving that these pipeline-free approaches can handle higher volumes while maintaining cost parity with conventional CO2 transport methods.",
-    "briefedAt": "2026-12-16T04:59:28.377Z"
+    "state": "Spiritus has operationalized a pipeline-free DAC system at a Texas oil field, selling captured CO2 to operators for Enhanced Oil Recovery (EOR), while NGK secured ClassNK approval in principle for its shipboard DAC capture system. Despite these milestones, carbon capture remains financially unviable without strict regulation or guaranteed industrial off-take agreements due to escalating labor and equipment costs.",
+    "money": "Unit economics rely entirely on the revenue offset provided by selling captured CO2 to oil operators for EOR projects to cover high energy and material expenses. Without this specific industrial demand, the technology cannot achieve profitability in its current cost structure.",
+    "watch": "The next catalyst is NGK's deployment of its shipboard system to demonstrate operational viability at sea and Spiritus' ability to scale its Texas pilot with consistent EOR performance over longer periods. Investors will monitor data proving these pipeline-free approaches can handle higher volumes while maintaining cost parity with conventional CO2 transport methods.",
+    "briefedAt": "2026-12-17T17:09:30.426Z"
   },
   {
     "id": "energypolicyfinance",

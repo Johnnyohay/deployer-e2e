@@ -309,6 +309,28 @@
     "ref": "u-20261209-saudi-arabia-smart-grid-2026-sasg26"
   },
   {
+    "id": "c-20261218-pjm-capacity-auction-proceeds-amidst-consumer-advo",
+    "d": "2026-12-18",
+    "approx": true,
+    "title": "PJM Capacity Auction Proceeds Amidst Consumer Advocacy Challenges",
+    "why": "Despite court complaints from consumer advocates, the PJM capacity auction proceeded as normal on December 16, 2026.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "ref": "u-20261216-will-pjm-s-capacity-auction-be-allowed-to-stand"
+  },
+  {
+    "id": "c-20270104-austin-energy-commences-lady-bird-lake-transmissio",
+    "d": "2027-01-04",
+    "approx": true,
+    "title": "Austin Energy Commences Lady Bird Lake Transmission Line Repairs",
+    "why": "The city of Austin confirmed it will begin repairs on transmission lines across Lady Bird Lake starting January 4, 2027.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261216-austin-energy-to-start-repairs-on-lady-bird-lake-t"
+  },
+  {
     "id": "c-20270115-belgium-offshore-wind-tender-relaunch",
     "d": "2027-01-15",
     "approx": true,
