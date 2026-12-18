@@ -65,10 +65,10 @@
     },
     {
      "kind": "story",
-     "title": "Apple makes its first offshore wind power investment through German energy deal",
-     "date": "2026-12-09",
-     "source": "The Apple Post",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3B1LXUwMEtCMjdoZDBweE1pMER5UTUtLW5EMkREdU5yNHdIQXBPeHA3Vl85ZzJaUFhUb0lRbkk0YmloRUp6UEpZdWtDakxiSjZGcTBBVXpzaUZxVWk0enM4SDJxWUhyNUNRek56T1ppdkFIQ2Q4c0hlcFJ3czV3LXp3NlgzNzlTQjhTVlRCak0yaXVKUndOcjI4Q25oZU14aG84VGxMSUxkQ0ZtbDBIVzNORjhnb3B5c3ZBX081U0FhSVM10gHKAUFVX3lxTE9FLVdZRmxKTmFmQ194YnYyQkkyODlvLTBFSzViSkVJc2hqbFlPMWFQYkF2RjJiUEhYZHdxN0ZvVWlwcDBTZEtLTDduT0lFbC1mX2hpWDBFUVdTNFhYVzdha29pQWNUTndtVFR3ZDM3NTVUS3pwemZJSHRqbnRCZmUwTk8wV3hGVlFkOVQ1OHFUOHZrM2RuZEFzdEpYUFBSNkJQNGpzQ2UzNS0ycEpScW0zek1XSFFMV3ZaazlxeGVPc05IdVByTVU2UXc?oc=5"
+     "title": "American Inflation Reduction Act Signed Into Law, Committing $370 Billion On Climate And Energy (Part 3)",
+     "date": "2026-12-16",
+     "source": "Legal 500",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVkllRXRpaTMyeXJXYV9IU05PU3B5dnJXZ3JIMUswQkVYWFVtbnROT2pseXp1WkUyOGI5dFpNWEtJOC1ZSldQQldlTEJwTlh3bmdIMWVSYTlwaDFkY00ybzRVcXh6d3pnTk1KbmYzN0o5NmItenJudF96RkxUZl9pNDNZUGQyRzZzd0k4Y0JodjBONTVfU2xjcWJkQTJuaXFZbnMya2ctZWVpblNkaGtrNWxkbkVLbG1MZEFHb2Z6WDVZQ2swWVg4ZkFKZW5rZkQ3MGNWaVZad3VCTjh3bTZUT2E1SVVickhlSV9qLWpKVXdZbnhaSkJrQVF5eFdZUDJSU2ZmZGxB?oc=5"
     }
    ],
    "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost per unit of electricity over a plant's lifetime, including capital and fuel costs. However, LCOE alone is insufficient because it ignores time. It treats energy as a static commodity rather than a dynamic resource that must match demand [Levelized cost of electricity - Wikipedia].\n\nIntermittency refers to the inability of sources like wind or solar to generate power on demand. A sunny day does not guarantee power when factories need it. This creates a mismatch between supply and demand, which LCOE fails to capture. Dispatchability is the ability of a system to ramp up or down quickly to meet these swings. Without dispatchability, cheap intermittent energy cannot replace expensive baseload power reliably.\n\nSystem LCOE adds the cost of storage and grid upgrades needed to manage intermittency. Avoided Cost measures how much money a project saves by preventing waste or pollution, often favoring efficiency over generation [Levelized cost of electricity - Wikipedia]. The Energy Efficiency Gap exists because demand-side conservation is overlooked in favor of supply-side expansion [Levelized cost of electricity - Wikipedia].\n\nRecent stories show the shift. Apple signed its first offshore wind purchase agreement in Germany, signaling a move beyond simple solar/wind to integrated systems [Apple signs its first offshore wind power purchase agreement]. Lithium-ion battery costs have dropped 99% since 1991, making storage viable for dispatchability [Grid energy storage - Wikipedia]. Thermal storage in buildings allows load-shifting, storing heat when cheap and releasing it when expensive [Grid energy storage - Wikipedia].\n\nVCs must look beyond LCOE. They need LCOS (Levelized Cost of Storage) to value batteries correctly based on scale and purpose [Levelized cost of electricity - Wikipedia]. Ignoring these factors leads to funding projects that are cheap to build but useless when the grid needs power.",
@@ -137,24 +137,24 @@
     },
     {
      "kind": "story",
+     "title": "US installs record 6.7 GW of energy storage systems — OilPrice",
+     "date": "2026-12-18",
+     "source": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeU9DUjhhaTFhamlPWHlQNEFvQWlLbHdQUU10ekZBOW03eXZrOGpRNDZDajlSQk5xMlMtMGFOdVJWTUhwUDVFVjlZZ1ZkVnVpcGlmZExFbFRWQTF6WFBfSnRyb1RNQWp1RTd0dXhUOGt1TTNGQkowbnlLZHhESjJSb2ViZ1NfM2VYSlIydlhYOXBSTGdYSW11cVAwS3hBOE5KNjl4SzNHZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "UL Solutions introduces certification pathway for DC energy storage systems",
+     "date": "2026-12-18",
+     "source": "scanx.trade",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzVGRHBUbDVPQnpINms5Y2o3ZGZHdHRDeVloR0JqMi0xTmZRRnJqc0VQY2pLR1ZrUTRSNThpdTIyeklOS0V6NEFBdHVyN0xjdmlkM3VvYllFQ1plNllhT3FIOWFaM1FoNVlTR0ZDRkpPa2cwNV8zb3NLT3g0MzhhY01CWUUwMXNWcnA5ZVpLRl9QRm9RX25jTXNHdjVKeEJZZ3lrczB5ekk0QzJFb2wtUXQzQUVyem00Y2JOTw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
      "date": "2026-12-15",
      "source": "Utility Dive",
      "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/"
-    },
-    {
-     "kind": "story",
-     "title": "New Tariffs on Imported Batteries and Energy Storage Systems Could Be Coming (via Passle)",
-     "date": "2026-12-14",
-     "source": "Baker Botts",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFFIZ2E2Z2FFT1NDOUhEM1lwMEw0UmtEejdBRC1zcEgyV1pLbnplOU10OHdNRE51emxhdnBqamJ2c2xXM3dlcnRRX2pCa0ZPUVlGMUxKZmVKZ3ZwNDVZYkc0RW1vczNveS10VEVIMG1majlyVU43aXZUMThDWE1ibWhZM0llRGo4bmlkRU5EUG83SlRoOVdNektWM0ludlZLcHk0bHBFZ3JzRDEtdUpQa0pabTRZbGxOdzVnZQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "US government opens tariff probes into imported batteries, energy storage systems",
-     "date": "2026-12-14",
-     "source": "pv magazine Global",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTdNeUt4bmtaU3IydENfaDd6aWlpa2lNSmZ2bWVJRDBzV3ZWYVVPa3FRZjRMTWR3RVJJdTM4WmlTVGNUYmpnTDZFQjBCUF9TblhPLVNrbzBuNVpVR3cyTXFTcjNiRlB3SDBnS1FhMk8tb0RtTEpUWnJUa1hJeG1VZmFXX2RuRnFGV3NlZFNaeExxZlNuRUJhVS1xZW9sb1doTVBjb0ZUdVlRWkdyekJYNjQ5UVRzLWRfRnVyNg?oc=5"
     },
     {
      "kind": "story",
@@ -514,10 +514,10 @@
     },
     {
      "kind": "story",
-     "title": "Battery storage project enhances grid reliability in Colorado",
-     "date": "2026-12-15",
-     "source": "Enlit World",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRnpodFVWdGU4dklwQWRNbGxMMWE1UjItUElDR3Z3ellfdlFGbW9qeGNEMklmNVVIc1Nqa3hXU292bzRwM28xY3FnbzhPSzI1TERRQmFzdGVLWXFmMjM3ZXhrTXlGR2I4dEYxS3AxTy11NkdpbHYwdEsyVmNMZ0c3a3NNYU1Eb0VqMVdQakE2b3UyXzA3S0Z1WA?oc=5"
+     "title": "CMS Announces Drug List For Inflation Reduction Act Price Negotiations",
+     "date": "2026-12-17",
+     "source": "Legal 500",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjJEcHd1cmxaODA3TFlJeWxtUTlreEdwVDduSlluaDM0VFM5N2p2Znk1bjE0RjBnQ2RjTE9BUmdsaHdteV9ZUlZzWUthdnZacmctLVJwcWNXVHhsSndpUmsxckpXTmxueE9fc1F0Q1FlQk5PT2MtM1dBbjNnRzVka19YM0loS1FCX1BtYV9sYkh2RHFVdTh2eWZTTjlfN2k3NFg1NG5qUF9VeFg2eU5qSTJpVVFoel9hSnZURGswWXNXVXJ4VkJLTEJIQXNaM1NqNHNqRXN5SlJsc0NiMGNKZ2IzM1dsV3ZHOWUzM0hvOA?oc=5"
     },
     {
      "kind": "story",
@@ -600,24 +600,24 @@
     },
     {
      "kind": "story",
+     "title": "Korean Solar EV Charging Station Debuts at Peru Congress",
+     "date": "2026-12-18",
+     "source": "Businesskorea",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRzdnbkNMT2ZMWDRHWGhzcFpURFhHSUp5MUp1NE9MOHR1bHpBbFY2YjlVejZNWXktV1dPclROV2t3aG1naUYyQWpQM3NiZDFXei1HV1dPSUk1LUpsaXRRV0RaYjlHWXRJdFh3aWRtbUZUNUdX?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Maruti Y43: Latest Spy Shots Show It In An EV Charging Station",
+     "date": "2026-12-18",
+     "source": "Cartoq",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmtZSmtnN3VHcU5XSmNqOFFWUzVpOTFBSDc1VFVVc2FiV09KWkJoOE5ZTk1JLUxybTdUUEYxRHlrVkxoLU1tZVQwTkRZbG9tb2tlS056RkgzLWQzaWM2NnNyQ25ENFpfR1Fpb1hkSVlMTWk5WUZwbmFoSXo4TThacFJBbm4zaWxxWVE?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco",
      "date": "2026-12-16",
      "source": "Morocco World News",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGo3bEItUjJ1U3JISUFKVzNUdmtBNER6SWFGN3Eyc0RFOWp3d056TTE0TGNPUzFlUkxwcHdsVGxvbTZTSDNPQ0lrTGpGQ0s3VXFjTzlpcFIyR1JFY01La3gwdk9fTThYRmh5dm1ZdEdxWWg0NENBUEo0ODhVMG5VTzZmWlRONUllbTluVzBnVkM1U1pZTDJGejYyczRSVW9lWjRQZkJ3c3JLWmJhRGxWRzJRLTAxWjFpcm1V?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "IONNA Opens Largest Dallas EV Charging Station",
-     "date": "2026-12-16",
-     "source": "Hoodline",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa3k4UFNFaFdBVjJmTkpKOGlQenVDZkJRVzUtall0dzY4ZExIRVI5ZlNkSDlOdWF0Skt1Q3B4V1FyZkQ4NkJnQlFEZzZxSU9QblpZNURiY2VHcVNQRUNIR3BSeWFZQVhoaUlpaDNGSDJEYUJfUkRnM0ZGSElTa3ZLaFlWSnhvcUcxY3lIenlrUERfZDF6V1Z4RXRrdjFtVW9UQndtNlBHTnlwT1lMVXZialhQcG9rUVBMc29aZnlSZkpqd3ljeVhCSHhCUmU3bHQw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "EV Charging Station Market to Reach USD 169.1 Billion by 2036 at 18.2% CAGR, Creating USD 137.3 Billion Opportunity",
-     "date": "2026-12-16",
-     "source": "EIN Presswire",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOenZJcTMzOS1DTGw5VlpIbVBoSnZhY3Nia3kwZzZld3ViUDBNZklWRHN5Z0xNQm1nY2YtSTZOdTJZN1pLb0xuS3p1R3hTclptZHBJcktUaV9tZjJVa29YODA5TF9BbnBkMER6VUI1SnRqMmVFTzA2am45TS1ObkswX0FKZ1VZeGFoUXBYTjBacHB4ZS1Jd3RyaWoteTlXeFRqcGxfXzc5aFRYdEctaG9VcmVCOVRZU2RkRUtRSnJwYXF0d19vRXhxNFJnNUJMeWZ6eFNTUHIweldRMVhkWkNWcHBIaS0yWHBNdzRuTnE5dm9NQQ?oc=5"
     }
    ],
    "lesson": "The EV charging shift is moving beyond selling hardware to recurring service fees and grid arbitrage. Recurring revenue comes from subscriptions or pay-per-kWh models, creating predictable cash flow unlike one-time car sales. Grid arbitrage allows energy storage systems to buy cheap electricity when supply is high and sell it back when prices spike. This stabilizes the grid without building new power plants [Grid energy storage - Wikipedia].\n\nDynamic pricing adjusts rates based on real-time demand, encouraging users to charge during off-peak hours. Charging networks are evolving from simple stations into smart nodes that manage load across a region. EV adoption rates drive this need for flexible infrastructure, as more cars mean higher peak loads [Levelized cost of electricity - Wikipedia].\n\nRecent stories illustrate this shift. Chester Energy received a climate award to upgrade municipal energy systems alongside EV stations, showing public-private collaboration [Patch]. XPENG is building Australia's first 1000kW station, requiring massive grid upgrades beyond standard hardware sales [Zecar]. LA opened its largest non-Tesla station with CHAdeMO support, highlighting the need for diverse network standards to match growing adoption rates [InsideEVs]. Meanwhile, Moldova studies Czech energy storage models to replicate their success in balancing intermittent renewables and managing load effectively [logos-pres.md].\n\nThis transition means investors must look past unit economics of chargers alone. The real value lies in how these assets interact with the wholesale market through arbitrage and how they manage aggregate demand. Companies that fail to integrate software and grid services will struggle as EV adoption accelerates.",
@@ -704,33 +704,28 @@
     },
     {
      "kind": "story",
-     "title": "Joe Manchin’s ‘Biggest Mistake’ on the Inflation Reduction Act",
-     "date": "2026-12-11",
-     "source": "Heatmap News",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wZjVUeF9ueVR0QnZOQmZXclJUTC1CeDIxNkExcDVtWTFKaVNyMTZheU5tQWQ0bF9WcE0yYy01ZjhibHJzSlljQW9VOExoMGpiSzM4a2xCY194T2JnZGdkSVJYejM?oc=5"
+     "title": "CMS Announces Drug List For Inflation Reduction Act Price Negotiations",
+     "date": "2026-12-17",
+     "source": "Legal 500",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjJEcHd1cmxaODA3TFlJeWxtUTlreEdwVDduSlluaDM0VFM5N2p2Znk1bjE0RjBnQ2RjTE9BUmdsaHdteV9ZUlZzWUthdnZacmctLVJwcWNXVHhsSndpUmsxckpXTmxueE9fc1F0Q1FlQk5PT2MtM1dBbjNnRzVka19YM0loS1FCX1BtYV9sYkh2RHFVdTh2eWZTTjlfN2k3NFg1NG5qUF9VeFg2eU5qSTJpVVFoel9hSnZURGswWXNXVXJ4VkJLTEJIQXNaM1NqNHNqRXN5SlJsc0NiMGNKZ2IzM1dsV3ZHOWUzM0hvOA?oc=5"
     }
    ],
-   "lesson": "Startups often confuse having a great battery with building a profitable business. This module teaches you to filter hype by demanding Unit Economics, the true cost of revenue versus cost of goods sold, before investing. A company can have cheap batteries but lose money if its operational costs exceed earnings per share [Levelized cost of electricity - Wikipedia]. You must verify their Path to Profitability, a roadmap showing exactly when they will turn cash flow positive. Many climate tech firms fail because they assume government subsidies replace the need for early revenue. They ignore that customers pay for reliability, not just clean energy.\n\nTechnology Risk is the chance your core invention won't work at scale or cost less than competitors. For example, a new solid-state battery might be superior in the lab but too expensive to manufacture today [Grid energy storage - Wikipedia]. A Regulatory Moat protects you if laws force adoption, like carbon taxes making your credits valuable. However, policy changes can erode this advantage quickly. Market Timing asks if you are entering before or after the trend peaks. Finally, Valuation Multiples determine price based on growth expectations, not just current profits. An ETF tracking electrification tech shows how markets price these risks collectively [Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C]. The energy storage market is projected to reach USD 575.57 Billion by 2034, creating a massive opportunity but also fierce competition [Energy Storage Systems Market: USD 575.57 Billion Opportunity by 2034]. Investors must check if local communities support the infrastructure, as seen in recent Kitsap community meetings discussing battery systems [Battery Energy Storage Systems discussed at Kitsap community meeting].",
+   "lesson": "Climate tech startups often fail because they confuse having a working prototype with building a profitable business. You must evaluate Unit Economics first: does the technology generate revenue faster than it burns cash? A battery storage firm might have great energy density, but if installation costs exceed government rebates, the math fails immediately [Levelized cost of electricity - Wikipedia]. Investors need to see a clear Path to Profitability where margins expand as volume grows, not shrink. Technology Risk is distinct from technical feasibility; it asks if the tech can scale without breaking or becoming obsolete. A new solid-state battery might work in a lab, but if supply chains cannot deliver chips at current prices, the risk is existential [Grid energy storage - Wikipedia].\n\nRegulatory Moats are often the only sustainable advantage in this sector. Policies like the Inflation Reduction Act create predictable demand, acting as a shield against competitors who lack political access [CMS Announces Drug List For Inflation Reduction Act Price Negotiations]. Market Timing determines if you enter before or after the infrastructure is ready. Valuation Multiples reflect investor confidence; early-stage climate tech often trades at high multiples based on potential, not cash flow, which creates dangerous leverage for founders.\n\nRecent stories show the urgency of this framework. The Canadian government investing in smart grid technology highlights the need for reliable, affordable solutions that require robust business models [Government of Canada - Canada invests in smart grid technology]. Tata Power signing a five-year MoU with Bhutan demonstrates how long-term contracts can stabilize revenue, aiding unit economics [Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation]. Conversely, the US negotiating drug prices under similar legislative frameworks shows how policy shifts directly impact cost structures and profitability across energy and health sectors [CMS Announces Drug List For Inflation Reduction Act Price Negotiations].",
    "check": [
     {
-     "q": "Why is Unit Economics critical for a climate-tech startup?",
-     "a": "It reveals if revenue truly covers all costs, distinguishing viable models from those relying solely on subsidies."
+     "q": "Why is Unit Economics more critical than technical specs for a climate tech startup?",
+     "a": "Because even the best technology fails if it cannot generate revenue faster than its cash burn rate."
     },
     {
-     "q": "What does a Regulatory Moat provide in this sector?",
-     "a": "It offers protection through laws or policies that mandate the adoption of specific technologies."
-    },
-    {
-     "q": "How do Valuation Multiples differ from current profits?",
-     "a": "Multiples price growth potential and risk, often valuing high-growth startups higher despite losses."
+     "q": "What does a Regulatory Moat provide that a patent alone often cannot?",
+     "a": "It creates predictable, long-term demand through policy support, shielding the business from market volatility."
     }
    ],
    "ask": [
-    "What specific financial metrics should you ask for in the first due diligence meeting?",
-    "How does local community opposition impact the Path to Profitability of a grid project?",
-    "In what ways can Technology Risk be quantified before investing?"
+    "What specific metric should you ask a founder to prove their Path to Profitability is realistic?",
+    "How does the recent Bhutan Power Corporation agreement illustrate a Regulatory Moat in action?"
    ],
-   "writtenAt": "2026-12-08T00:29:55.700Z",
+   "writtenAt": "2026-12-18T16:50:44.355Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   }
  ]

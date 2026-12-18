@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-18",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "7 new stories since the last brief. The busiest areas: battery storage systems and ev charging infrastructure.",
+  "stories": [
+    {
+      "tag": "Energy Policy & Finance",
+      "h": "American Inflation Reduction Act Signed Into Law, Committing $370 Billion On Climate And Energy (Part 3)",
+      "what": "American Inflation Reduction Act Signed Into Law, Committing $370 Billion On Climate And Energy (Part 3)",
+      "you": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+      "ref": "u-20261216-american-inflation-reduction-act-signed-into-law-c"
+    },
+    {
+      "tag": "Battery Storage Systems",
+      "h": "US installs record 6.7 GW of energy storage systems — OilPrice",
+      "what": "US installs record 6.7 GW of energy storage systems — OilPrice",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261218-us-installs-record-6-7-gw-of-energy-storage-system"
+    },
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "Integration of a novel direct air CApTure And uTiLisation sYStem for rEnewable fuel production",
+      "what": "Integration of a novel direct air CApTure And uTiLisation sYStem for rEnewable fuel production",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261215-integration-of-a-novel-direct-air-capture-and-util"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "Korean Solar EV Charging Station Debuts at Peru Congress",
+      "what": "Korean Solar EV Charging Station Debuts at Peru Congress",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261218-korean-solar-ev-charging-station-debuts-at-peru-co"
+    }
+  ],
+  "watch": {
+    "h": "PJM Capacity Auction Proceeds Amidst Consumer Advocacy Challenges",
+    "why": "Around December 18. Despite court complaints from consumer advocates, the PJM capacity auction proceeded as normal on December 16, 2026."
+  },
+  "idea": {
+    "h": "2026-12-05",
+    "why": "A deal structure that pairs a grid-forming flow battery operator with a 5G modem provider to sell 'autonomous substation' packages, leveraging the China study tour and Samsung SDI's US LFP shipments. The convergence of hardware supply chain maturation (US-made LFP) and software intelligence (5G modems for automation) creates a defensible moat against pure-play battery vendors who lack grid control capabilities."
+  },
+  "auto": true
+}

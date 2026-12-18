@@ -1,5 +1,97 @@
 [
   {
+    "id": "u-20261218-us-installs-record-6-7-gw-of-energy-storage-system",
+    "d": "2026-12-18",
+    "title": "US installs record 6.7 GW of energy storage systems — OilPrice",
+    "body": "US installs record 6.7 GW of energy storage systems — OilPrice",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Energy Storage Systems",
+      "OilPrice"
+    ],
+    "src": {
+      "t": "UA.NEWS",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeU9DUjhhaTFhamlPWHlQNEFvQWlLbHdQUU10ekZBOW03eXZrOGpRNDZDajlSQk5xMlMtMGFOdVJWTUhwUDVFVjlZZ1ZkVnVpcGlmZExFbFRWQTF6WFBfSnRyb1RNQWp1RTd0dXhUOGt1TTNGQkowbnlLZHhESjJSb2ViZ1NfM2VYSlIydlhYOXBSTGdYSW11cVAwS3hBOE5KNjl4SzNHZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:41:35.607Z",
+    "auto": true,
+    "orgs": [
+      "OilPrice"
+    ]
+  },
+  {
+    "id": "u-20261218-ul-solutions-introduces-certification-pathway-for-",
+    "d": "2026-12-18",
+    "title": "UL Solutions introduces certification pathway for DC energy storage systems",
+    "body": "UL Solutions introduces certification pathway for DC energy storage systems",
+    "why": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "type": "News",
+    "companies": [
+      "Energy Storage Systems",
+      "UL Solutions"
+    ],
+    "src": {
+      "t": "scanx.trade",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzVGRHBUbDVPQnpINms5Y2o3ZGZHdHRDeVloR0JqMi0xTmZRRnJqc0VQY2pLR1ZrUTRSNThpdTIyeklOS0V6NEFBdHVyN0xjdmlkM3VvYllFQ1plNllhT3FIOWFaM1FoNVlTR0ZDRkpPa2cwNV8zb3NLT3g0MzhhY01CWUUwMXNWcnA5ZVpLRl9QRm9RX25jTXNHdjVKeEJZZ3lrczB5ekk0QzJFb2wtUXQzQUVyem00Y2JOTw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:41:35.607Z",
+    "auto": true,
+    "orgs": [
+      "UL Solutions"
+    ]
+  },
+  {
+    "id": "u-20261218-korean-solar-ev-charging-station-debuts-at-peru-co",
+    "d": "2026-12-18",
+    "title": "Korean Solar EV Charging Station Debuts at Peru Congress",
+    "body": "Korean Solar EV Charging Station Debuts at Peru Congress",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Businesskorea",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRzdnbkNMT2ZMWDRHWGhzcFpURFhHSUp5MUp1NE9MOHR1bHpBbFY2YjlVejZNWXktV1dPclROV2t3aG1naUYyQWpQM3NiZDFXei1HV1dPSUk1LUpsaXRRV0RaYjlHWXRJdFh3aWRtbUZUNUdX?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:41:35.607Z",
+    "auto": true,
+    "orgs": [
+      "Peru Congress"
+    ]
+  },
+  {
+    "id": "u-20261218-maruti-y43-latest-spy-shots-show-it-in-an-ev-charg",
+    "d": "2026-12-18",
+    "title": "Maruti Y43: Latest Spy Shots Show It In An EV Charging Station",
+    "body": "Maruti Y43: Latest Spy Shots Show It In An EV Charging Station",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Cartoq",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmtZSmtnN3VHcU5XSmNqOFFWUzVpOTFBSDc1VFVVc2FiV09KWkJoOE5ZTk1JLUxybTdUUEYxRHlrVkxoLU1tZVQwTkRZbG9tb2tlS056RkgzLWQzaWM2NnNyQ25ENFpfR1Fpb1hkSVlMTWk5WUZwbmFoSXo4TThacFJBbm4zaWxxWVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:41:35.607Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261217-sierra-club-denounces-unlawful-louisiana-psc-appro",
     "d": "2026-12-17",
     "title": "Sierra Club Denounces Unlawful Louisiana PSC Approval of Meta Gas Plants",
@@ -356,6 +448,28 @@
       "ClassNK",
       "Air Capture Technologies"
     ]
+  },
+  {
+    "id": "u-20261217-cms-announces-drug-list-for-inflation-reduction-ac",
+    "d": "2026-12-17",
+    "title": "CMS Announces Drug List For Inflation Reduction Act Price Negotiations",
+    "body": "CMS Announces Drug List For Inflation Reduction Act Price Negotiations",
+    "why": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "type": "Product Launch",
+    "companies": [
+      "Inflation Reduction Act"
+    ],
+    "src": {
+      "t": "Legal 500",
+      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjJEcHd1cmxaODA3TFlJeWxtUTlreEdwVDduSlluaDM0VFM5N2p2Znk1bjE0RjBnQ2RjTE9BUmdsaHdteV9ZUlZzWUthdnZacmctLVJwcWNXVHhsSndpUmsxckpXTmxueE9fc1F0Q1FlQk5PT2MtM1dBbjNnRzVka19YM0loS1FCX1BtYV9sYkh2RHFVdTh2eWZTTjlfN2k3NFg1NG5qUF9VeFg2eU5qSTJpVVFoel9hSnZURGswWXNXVXJ4VkJLTEJIQXNaM1NqNHNqRXN5SlJsc0NiMGNKZ2IzM1dsV3ZHOWUzM0hvOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:41:35.607Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261216-will-pjm-s-capacity-auction-be-allowed-to-stand",
@@ -806,6 +920,28 @@
     "orgs": []
   },
   {
+    "id": "u-20261216-american-inflation-reduction-act-signed-into-law-c",
+    "d": "2026-12-16",
+    "title": "American Inflation Reduction Act Signed Into Law, Committing $370 Billion On Climate And Energy (Part 3)",
+    "body": "American Inflation Reduction Act Signed Into Law, Committing $370 Billion On Climate And Energy (Part 3)",
+    "why": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "type": "News",
+    "companies": [
+      "Inflation Reduction Act"
+    ],
+    "src": {
+      "t": "Legal 500",
+      "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVkllRXRpaTMyeXJXYV9IU05PU3B5dnJXZ3JIMUswQkVYWFVtbnROT2pseXp1WkUyOGI5dFpNWEtJOC1ZSldQQldlTEJwTlh3bmdIMWVSYTlwaDFkY00ybzRVcXh6d3pnTk1KbmYzN0o5NmItenJudF96RkxUZl9pNDNZUGQyRzZzd0k4Y0JodjBONTVfU2xjcWJkQTJuaXFZbnMya2ctZWVpblNkaGtrNWxkbkVLbG1MZEFHb2Z6WDVZQ2swWVg4ZkFKZW5rZkQ3MGNWaVZad3VCTjh3bTZUT2E1SVVickhlSV9qLWpKVXdZbnhaSkJrQVF5eFdZUDJSU2ZmZGxB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:41:35.607Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261215-ngk-obtains-approval-in-principle-from-classnk-for",
     "d": "2026-12-15",
     "title": "NGK Obtains Approval in Principle from ClassNK for Shipboard CO2 Capture System Applying Direct Air Capture Technologies",
@@ -1030,6 +1166,28 @@
     "orgs": [
       "IONNA"
     ]
+  },
+  {
+    "id": "u-20261215-integration-of-a-novel-direct-air-capture-and-util",
+    "d": "2026-12-15",
+    "title": "Integration of a novel direct air CApTure And uTiLisation sYStem for rEnewable fuel production",
+    "body": "Integration of a novel direct air CApTure And uTiLisation sYStem for rEnewable fuel production",
+    "why": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "type": "News",
+    "companies": [
+      "Carbon Capture Utilization and Storage"
+    ],
+    "src": {
+      "t": "Åbo Akademi",
+      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlBXalBMZmJKSDF5WkxGMzN2N0VYWFpyNDRINk02cHJfYUhwX3RmQXkxcVNkLWt3ejVtaGUteXR6cWtwalEtYVBkanRoejRuRlFJcHFxSU43NVZsZm44TW40aVRaRkdIMEV3Zk5oczZKVHd3OF9maXZqbnBEU3diNE9DbGItWmdwajh0T1NIeXFkZ3I5RjJHM1FGS291ODVmSjlRSm9KdzdoSGFlZkpUMmhPRktYOWZQRHpzWFpZSnJOQWM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:41:35.607Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261214-new-tariffs-on-imported-batteries-and-energy-stora",

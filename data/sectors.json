@@ -1,11 +1,11 @@
 [
   {
     "id": "batterystoragesystems",
-    "heat": 4,
-    "state": "By late 2026, the global battery storage market is on track to reach USD 575.57 billion by 2034, driven by renewable integration and data center demand. Commercial expansion continues with CATL beginning batch production of sodium-ion systems, Samsung SDI shipping first U.S.-made LFP batteries, and China connecting a 100 MW/400 MWh grid-forming vanadium plant. Regional challenges persist as Brazil's first auction remains suspended due to trading platform failures, while Sri Lanka approves 25 systems totaling 600 MWh and Egypt discusses local manufacturing with Japan's Fuji Electric.",
-    "money": "Unit economics are shifting from pure CAPEX competition to value-based models where reliability is a strategic asset. Projects like PowerX delivering grid-scale systems to Banpu Japan and CATL's sodium-ion entry aim to reduce supply chain costs, while safety validation milestones such as BYD securing the world's first certification for sodium-ion batteries de-risk adoption.",
-    "watch": "The next catalysts will be the successful completion of Brazil's suspended auction to test market liquidity and the finalization of ERC's new rules in the Philippines. Additionally, the commercial viability of CATL's sodium-ion technology entering Japan's competitive energy storage market will serve as a key indicator for long-duration storage economics.",
-    "briefedAt": "2026-12-15T08:25:49.194Z"
+    "heat": 3,
+    "state": "By late 2026, global utility-scale installations hit a record 6.7 GW, yet average pricing dropped 9% year-over-year from $938/kW to $857/kW as competition intensified. While CATL initiated batch production of sodium-ion systems and BYD secured the world's first safety certification for them, new tariffs are being probed by the US government on imported batteries, and mobile energy storage markets are projected to rise significantly through 2036. Simultaneously, regional expansion continues with Uzbekistan commissioning over 3,000 MWh, Sri Lanka approving 600 MWh across 25 systems, and Egypt discussing local manufacturing with Fuji Electric.",
+    "money": "Unit economics have shifted from pure CAPEX competition to value-based models where reliability is a strategic asset, evidenced by Chaucer launching a specialist insurance consortium to mitigate risk. Despite falling price averages in Q3 2026, the market remains driven by projects like PowerX delivering systems to Banpu Japan and new certification pathways for DC storage introduced by UL Solutions.",
+    "watch": "The next catalyst is the US government's outcome on tariff probes targeting imported batteries, which will directly impact global supply chains. Additionally, the successful commercialization of CATL's sodium-ion technology in competitive markets like Japan will serve as a critical indicator for long-duration storage economics.",
+    "briefedAt": "2026-12-18T16:48:16.929Z"
   },
   {
     "id": "gridmodernizationtransmi",
@@ -26,10 +26,10 @@
   {
     "id": "evcharginginfrastructure",
     "heat": 5,
-    "state": "The global market is projected to reach $169.1 billion by 2036 with an 18.2% CAGR, driven by major openings including LA's largest non-Tesla station (CHAdeMO support), IONNA's second-largest Dallas site, and XPENG's planned Australia megawatt-class facility. Simultaneously, India scales rapidly with BLive targeting 100 stations by 2027 and Ravindra Energy launching its largest station via Partner EIM, while the Philippines sees Vinfast expansion in Cagayan de Oro. Operational risks persist through a fatal Delhi fire killing four people, ongoing police investigations into vandalism at Mission EV stations, and a recent shooting at an under-investigated station.",
+    "state": "The global market is projected to reach $169.1 billion by 2036 with an 18.2% CAGR, driven by major openings including LA's largest non-Tesla station (CHAdeMO support), IONNA's second-largest Dallas site, and XPENG's planned Australia megawatt-class facility. Simultaneously, India scales rapidly with Ravindra Energy launching its largest station via Partner EIM and Mega Nirman updating progress for Agra and Shahabad, while the Philippines sees Vinfast expansion in Cagayan de Oro which now hosts Mindanao's first 1.5-MW station. Operational risks persist through a fatal Delhi fire killing four people, ongoing police investigations into vandalism at Mission EV stations, and a recent shooting at an under-investigated station.",
     "money": "Unit Economics rely on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks exemplified by the Delhi fire. Regulatory barriers continue to increase build costs, yet municipal awards like the $16,667 grant for Chester Energy offer potential pathways to offset these expenses.",
     "watch": "The next catalyst is regulatory clarity on battery thermal management standards following the fatal Delhi fires, alongside the completion of BLive's 100-station India rollout to test scalability in diverse climates.",
-    "briefedAt": "2026-12-16T20:17:31.541Z"
+    "briefedAt": "2026-12-18T16:49:36.841Z"
   },
   {
     "id": "carbonremovalsequestrati",
@@ -42,9 +42,9 @@
   {
     "id": "energypolicyfinance",
     "heat": 4,
-    "state": "The World Trade Organization has issued a report finding that certain US tax credits under the Inflation Reduction Act violate international trade rules, creating uncertainty for cross-border energy and pharmaceutical projects. The PACE Panel reports these policy impacts are already increasing patient costs and hindering drug development timelines in affected sectors.",
-    "money": "Revenue models relying on IRA tax credits face significant risk if WTO rulings force retroactive adjustments or elimination of those credits. Companies must now model scenarios where credit availability fluctuates based on international legal challenges rather than static government guarantees.",
-    "watch": "The final WTO ruling date will determine whether companies can recover losses from previously claimed credits, directly affecting the capital allocation strategy for energy and health-tech ventures dependent on these incentives.",
-    "briefedAt": "2026-12-10T01:22:46.571Z"
+    "state": "The US Inflation Reduction Act has been signed into law, committing $370 billion to climate and energy initiatives. However, a WTO panel recently issued a report finding that certain US tax credits under the IRA violate international trade rules, creating uncertainty for cross-border projects in energy and pharmaceuticals. This policy friction is already increasing patient costs and hindering drug development timelines.",
+    "money": "Revenue models dependent on IRA tax credits face significant risk if WTO rulings force retroactive adjustments or elimination of those credits. Companies must model scenarios where credit availability fluctuates based on international legal challenges rather than static government guarantees, directly affecting capital allocation strategies for ventures in these sectors.",
+    "watch": "The final WTO ruling date will determine whether companies can recover losses from previously claimed credits. CMS has recently announced a drug list for IRA price negotiations, which may further clarify or complicate the financial viability of specific therapeutic areas.",
+    "briefedAt": "2026-12-18T16:42:17.435Z"
   }
 ]
