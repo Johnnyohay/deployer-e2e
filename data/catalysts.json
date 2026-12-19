@@ -320,6 +320,75 @@
     "ref": "u-20261216-will-pjm-s-capacity-auction-be-allowed-to-stand"
   },
   {
+    "id": "c-20261225-us-installs-record-6-7-gw-of-energy-storage-system",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "US installs record 6.7 GW of energy storage systems",
+    "why": "The news reports a record installation volume that likely sets a new annual benchmark for the sector.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261218-us-installs-record-6-7-gw-of-energy-storage-system"
+  },
+  {
+    "id": "c-20261225-north-dakota-approves-battery-storage-wind-farm-gr",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+    "why": "This approval signals significant investment in local renewable generation and storage to support growing data center demand.",
+    "sectors": [
+      "batterystoragesystems",
+      "renewablegeneration",
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261218-north-dakota-approves-battery-storage-wind-farm-gr"
+  },
+  {
+    "id": "c-20261225-japan-to-boost-offshore-wind-power-with-financial-",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "Japan To Boost Offshore Wind Power With Financial Support",
+    "why": "Financial backing announced for offshore wind projects indicates a major policy shift to accelerate renewable generation capacity.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261218-japan-to-boost-offshore-wind-power-with-financial-"
+  },
+  {
+    "id": "c-20261225-tata-power-ddl-signs-five-year-mou-with-bhutan-pow",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "Tata Power-DDL signs five-year MoU with Bhutan Power Corporation for smart grid, metering and EV charging cooperation",
+    "why": "This international agreement outlines a long-term strategy to expand smart grid infrastructure and EV charging networks in Bhutan.",
+    "sectors": [
+      "evcharginginfrastructure",
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261217-tata-power-ddl-signs-five-year-mou-with-bhutan-pow"
+  },
+  {
+    "id": "c-20261225-american-inflation-reduction-act-signed-into-law-c",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "American Inflation Reduction Act Signed Into Law, Committing $370 Billion On Climate And Energy",
+    "why": "The signing of this legislation provides the primary funding mechanism for decades of climate tech and energy infrastructure development.",
+    "sectors": [
+      "energypolicyfinance"
+    ],
+    "ref": "u-20261216-american-inflation-reduction-act-signed-into-law-c"
+  },
+  {
+    "id": "c-20261225-pepco-moving-transmission-lines-underground-to-pro",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "Pepco moving transmission lines underground to protect power during winter storms",
+    "why": "Undergrounding transmission lines is a key strategy for improving grid resilience against extreme weather events.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261217-pepco-moving-transmission-lines-underground-to-pro"
+  },
+  {
     "id": "c-20270104-austin-energy-commences-lady-bird-lake-transmissio",
     "d": "2027-01-04",
     "approx": true,

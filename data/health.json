@@ -1,17 +1,17 @@
 {
- "checkedAt": "2026-12-18T16:41:35.607Z",
+ "checkedAt": "2026-12-19T15:44:47.951Z",
  "feeds": [
   {
    "name": "Canary Media",
    "url": "https://www.canarymedia.com/rss.rss",
    "items": 100,
-   "recent": 10
+   "recent": 11
   },
   {
    "name": "Latitude Media",
    "url": "https://latitudemedia.com/feed/",
    "items": 10,
-   "recent": 10
+   "recent": 9
   },
   {
    "name": "Carbon Brief",
@@ -23,7 +23,7 @@
    "name": "CleanTechnica",
    "url": "https://cleantechnica.com/feed/",
    "items": 45,
-   "recent": 42
+   "recent": 39
   },
   {
    "name": "McKinsey & Company (Energy)",
@@ -40,8 +40,8 @@
   {
    "name": "Energy Central",
    "url": "https://www.energycentral.com/rss/feed",
-   "items": 10,
-   "recent": 10
+   "items": 0,
+   "recent": 0
   },
   {
    "name": "Utility Dive",
@@ -64,14 +64,14 @@
   {
    "name": "Bloomberg Green",
    "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 4,
-   "recent": 3
+   "items": 3,
+   "recent": 2
   },
   {
    "name": "Reuters Energy",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 6,
-   "recent": 4
+   "items": 4,
+   "recent": 3
   },
   {
    "name": "The Climate Group",
@@ -101,37 +101,37 @@
    "name": "Google News: Battery Storage Systems",
    "url": "https://news.google.com/rss/search?q=%22lithium%20iron%20phosphate%22%20OR%20%22flow%20battery%22%20OR%20%22solid%20state%22%20OR%20%22grid%20storage%22%20OR%20%22energy%20storage%20systems%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 71
+   "recent": 66
   },
   {
    "name": "Google News: Grid Modernization & Transmission",
    "url": "https://news.google.com/rss/search?q=%22smart%20grid%22%20OR%20%22grid%20reliability%22%20OR%20%22transmission%20lines%22%20OR%20HVDC%20OR%20inverter%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 0,
-   "recent": 0
+   "items": 100,
+   "recent": 77
   },
   {
    "name": "Google News: Renewable Generation",
    "url": "https://news.google.com/rss/search?q=%22utility%20scale%20solar%22%20OR%20%22wind%20farm%22%20OR%20%22solar%20PV%22%20OR%20%22onshore%20wind%22%20OR%20%22offshore%20wind%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 84
+   "recent": 79
   },
   {
    "name": "Google News: EV Charging Infrastructure",
    "url": "https://news.google.com/rss/search?q=%22fast%20charging%22%20OR%20%22DC%20fast%20charger%22%20OR%20%22Level%202%20charging%22%20OR%20%22charging%20station%22%20OR%20%22fleet%20charging%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 78
+   "recent": 57
   },
   {
    "name": "Google News: Carbon Removal & Sequestration",
    "url": "https://news.google.com/rss/search?q=%22direct%20air%20capture%22%20OR%20DAC%20OR%20%22carbon%20credits%22%20OR%20%22CO2%20removal%22%20OR%20%22negative%20emissions%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 68
+   "recent": 61
   },
   {
    "name": "Google News: Energy Policy & Finance",
    "url": "https://news.google.com/rss/search?q=%22Inflation%20Reduction%20Act%22%20OR%20IRA%20OR%20%22IRA%20credits%22%20OR%2045Q%20OR%2045V%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 79
+   "recent": 73
   }
  ]
 }

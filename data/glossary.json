@@ -153,5 +153,68 @@
     "long": "LFP batteries dominate the EV market due to their thermal stability and cheaper raw materials compared to nickel-based chemistries. However, they store less energy per kilogram, making them less ideal for long-range electric aircraft or heavy-duty trucks requiring high energy density. Investors must weigh the trade-off between cost and range when backing battery startups. The business case for LFP is strongest in mass-market passenger cars where price sensitivity outweighs range anxiety, but niche applications demanding higher density may require alternative technologies.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
     "at": "2026-12-12"
+  },
+  {
+    "term": "CAGR",
+    "aliases": [],
+    "topic": "main",
+    "short": "Compound Annual Growth Rate measures the average yearly growth of a market or company over time.",
+    "long": "In venture capital, CAGR is your primary metric for assessing long-term investment viability. Unlike simple year-over-year comparisons which can be misleading due to volatility, CAGR smooths out fluctuations to show the true trajectory of value creation. For a climate-tech startup, a high CAGR suggests scalable demand and operational efficiency, while a low or negative CAGR often signals fundamental business model flaws or market saturation risks that could lead to capital loss.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-19"
+  },
+  {
+    "term": "USD",
+    "aliases": [],
+    "topic": "main",
+    "short": "The United States Dollar is the global standard currency used for pricing, valuation, and financial reporting in international markets.",
+    "long": "Understanding USD is critical because it serves as the benchmark for valuing climate tech assets globally. When news reports market opportunities in billions of USD or discusses ETF performance, these figures represent the universal language of finance. For an investor, recognizing USD-denominated metrics allows you to compare disparate projects fairly and understand the real purchasing power behind projected returns, avoiding confusion when local currencies fluctuate against the dollar.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-19"
+  },
+  {
+    "term": "UCITS",
+    "aliases": [],
+    "topic": "main",
+    "short": "UCITS is a regulatory framework that allows investors to buy shares in professional funds like ETFs with low risk and high liquidity.",
+    "long": "For an MBA entering climate VC, UCITS represents the gateway for European institutional capital. Funds structured under this regulation must meet strict transparency and diversification rules, making them attractive for large pension funds and insurance companies. If a climate tech project can attract a UCITS ETF listing, it signals to sophisticated investors that the asset class is safe, regulated, and ready for passive investment flows, which often dwarf early-stage venture capital funding.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-19"
+  },
+  {
+    "term": "WIRE",
+    "aliases": [],
+    "topic": "main",
+    "short": "WIRE is a major European stock exchange where companies list their shares to access public investment markets.",
+    "long": "Listing on WIRE transforms a climate tech company from a private startup into a public entity accessible to retail and institutional investors. This transition unlocks significant capital through secondary market trading and provides the credibility required for future mergers or acquisitions. For venture capitalists, backing a firm that lists on WIRE often means securing a liquid exit strategy rather than waiting years for a private sale, fundamentally changing the risk-reward profile of the investment.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-19"
+  },
+  {
+    "term": "ST",
+    "aliases": [],
+    "topic": "main",
+    "short": "ST refers to a Stock Exchange, the marketplace where shares are traded and companies raise capital from the public.",
+    "long": "In the context of climate infrastructure, ST denotes the transition from private equity to public markets. A company listed on a major exchange like WIRE or NYSE can now issue new shares to raise billions without diluting existing founders as much as private rounds allow. This distinction matters because it shifts the investment thesis from 'building a business' to 'managing a publicly traded asset,' requiring different governance and reporting standards that impact valuation multiples.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-19"
+  },
+  {
+    "term": "SDI",
+    "aliases": [],
+    "topic": "main",
+    "short": "SDI stands for Sustainable Development Goals, a set of 17 international targets designed to end poverty and protect the planet.",
+    "long": "Investors use SDI alignment to verify that a climate tech project addresses genuine global needs rather than creating niche markets. Projects mapped to specific goals, such as clean energy or responsible consumption, can access specialized impact funds and government grants. For a VC, demonstrating clear SDI progress is often a prerequisite for ESG screening by large institutional investors, making it a key differentiator between hype and a mission-aligned business model.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-19"
+  },
+  {
+    "term": "DC",
+    "aliases": [],
+    "topic": "main",
+    "short": "DC is Direct Current, the type of electricity used in batteries and electronics that requires conversion for most grids.",
+    "long": "In energy infrastructure, DC highlights the technical bottleneck of storing renewable power. Unlike AC, which travels efficiently over long distances, DC loses less energy during transmission but requires expensive converters at endpoints. A business model focusing on DC microgrids or solid-state batteries addresses this specific inefficiency, offering higher reliability and lower operational costs than traditional solutions, making it a high-value niche for specialized climate tech investors.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-19"
   }
 ]

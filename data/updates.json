@@ -1,5 +1,55 @@
 [
   {
+    "id": "u-20261219-yes-to-wind-sierra-club-elected-officials-partners",
+    "d": "2026-12-19",
+    "title": "Yes to Wind: Sierra Club, Elected Officials, Partners Celebrate 10 Years of American Offshore Wind Power",
+    "body": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering communities across the Northeast.",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [
+      "Sierra Club",
+      "Partners",
+      "Wind Power"
+    ],
+    "src": {
+      "t": "CleanTechnica",
+      "u": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": [
+      "Sierra Club",
+      "Partners",
+      "Wind Power"
+    ]
+  },
+  {
+    "id": "u-20261219-smart-grid-upgrades-spare-hoosiers-330-000-outage-",
+    "d": "2026-12-19",
+    "title": "Smart grid upgrades spare Hoosiers 330,000 outage hours",
+    "body": "Smart grid upgrades spare Hoosiers 330,000 outage hours",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Grid"
+    ],
+    "src": {
+      "t": "Kokomo Tribune",
+      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHM4VjJnOWh0ZmRFcDVtaFFVenlIRm1jNzRpaWdPVmdDanVkUVdiWTVMQ3RpY1ZPY050OHpocVRqOUxJZHRXNE9fMXBEd2dQOHZrTDBBcDMxSkFDMHlzMGZvRFZORXdfamZqQWY0UWZ6bG9aLUkyWVhGeXdKTGZnZW5qWXloU1dTdHBpY3NDcktvNVRBVkJZTDhYVkFza3phUk02ejNlZFNpWC1FUmhhemtaVlE3SzRheWp0dnVoTklPMC1VWDd5NzhrNEhiUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261218-us-installs-record-6-7-gw-of-energy-storage-system",
     "d": "2026-12-18",
     "title": "US installs record 6.7 GW of energy storage systems — OilPrice",
@@ -90,6 +140,117 @@
     "addedAt": "2026-12-18T16:41:35.607Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261218-nerc-report-outlines-new-approach-to-measuring-gri",
+    "d": "2026-12-18",
+    "title": "NERC report outlines new approach to measuring grid reliability",
+    "body": "NERC report outlines new approach to measuring grid reliability",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Grid",
+      "NERC"
+    ],
+    "src": {
+      "t": "Daily Energy Insider",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2Y3QllhTGtZUFpDTjIwb1NmVWVxOWtGLVFXUTlqaXdYYW5zdGxmaWpDLXZXTV85VVR3U05WYTRhdm5jN0p2SDJkbVVIbUFfYUJRYlQyWGU0cGt1bVNHWTlSS3RHc0RPdDF6MjZrNDhlN2pEQ2hBS25qTmVHV00zQV81bG1CSGpqMVBfbzduZFJ6bmdGcGo1RzJ6amdYbktHb01xSGNFM0c2Zw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": [
+      "NERC"
+    ]
+  },
+  {
+    "id": "u-20261218-landowners-fight-to-keep-transmission-lines-off-th",
+    "d": "2026-12-18",
+    "title": "Landowners fight to keep transmission lines off their property",
+    "body": "Landowners fight to keep transmission lines off their property",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "kcentv.com",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX0NNai02UVZhWUIzU3dwdzRhRlB4MVIzZUw1ZEdvZEdDYXhoaGVUX2YxTlBSeHhEdEhLZXNaMGFPeUlPcHg1eVFQbmtsUUlLdk1FYVRpMDdCaUliaWU0NS11YzFrS2hmV3VmSDVuTEJsM0toMUdvRWltUDN2cnRGTnplcHhHdmlTM0FuVTZId3BCMnJCX3RQQWFGN0RkUjlneDVPdWFucTJWTDd6SEFDSHZ6QnZEUUZGZ2FuTm9sZDdON2RLMC1VYjZoQXRuRFE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-crimea-loses-power-after-outage-on-mainland-transm",
+    "d": "2026-12-18",
+    "title": "Crimea loses power after outage on mainland transmission lines",
+    "body": "Crimea loses power after outage on mainland transmission lines",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Operativ Məlumat Mərkəzi",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeTNERnlnZkxCelJ3cXJ2Ry1OZW9pNXQzN2c3UndURUd5VUhCdXdyTXl6WkRsb1RYYlhqb29VMkVBMHRrYWN2TXZBVFcyNE0yUm9rZkYxT2U2aXRuWVpqWDF2R25TbGxyM1lqUWFXQ1VPOHBIaThHV2FsLWE4MTNucEpVeDRQTnNPR2VydTJuRmFuWnhKWGNxNEwzNDRhMHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-north-dakota-approves-battery-storage-wind-farm-gr",
+    "d": "2026-12-18",
+    "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+    "body": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [
+      "Grid"
+    ],
+    "src": {
+      "t": "North Dakota Monitor",
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVJ0QmhGb2F3N2ZXMGtjd1BucExxMWNVNkFRZHZpN0xnNERvVjQwLTY0YldXUjJoVHJsM2hGc0pYTTRVU21JQXFKMTVzRHRwSVp6OUg3SUZ2MzdEMEdvMzBKdjJFZ1A1eWhsS2p6MjJtN2wwZzRtRUdjc0oxWEVyMXRUYi1Ec0c5Q21ZT295S040N1lqY2t5OWJSbU0tdHY1WlhhbHRzRWtkXzZvT3J0ZDhXSUUyUHZCOUtR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-japan-to-boost-offshore-wind-power-with-financial-",
+    "d": "2026-12-18",
+    "title": "Japan To Boost Offshore Wind Power With Financial Support, Nikkei Reports",
+    "body": "Japan To Boost Offshore Wind Power With Financial Support, Nikkei Reports",
+    "why": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "type": "News",
+    "companies": [
+      "Offshore Wind Power"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTXdMYTltRW1FdDZJT2RiT2dxdnh3cVBubVNBcEVGZDRfeHViR09OeTFRTFBtZHc5bTB0eEdPbkNrem91TFFwTi0yZVp1THFFeU1mZzJTQlZZQkZNX2RocV9GYzR0Y21DOUxBbmh4VjVOWXBaQk9ZRjhUcGJTQi1VYThNMmpkSjR6dVNaVjc0U1hVcHlvdHhhMnpEX3R0MHpZaXhGR2lrR0U0TWlGS1h0aGtqbXp2WV9TaWNyVXAtWlB2aWROUkJIQ05tRVNtVkdWNy1nS1BOX1d6dw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": [
+      "Offshore Wind Power"
+    ]
   },
   {
     "id": "u-20261217-sierra-club-denounces-unlawful-louisiana-psc-appro",
@@ -470,6 +631,79 @@
     "addedAt": "2026-12-18T16:41:35.607Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261217-pepco-moving-transmission-lines-underground-to-pro",
+    "d": "2026-12-17",
+    "title": "Pepco moving transmission lines underground to protect power during winter storms",
+    "body": "Pepco moving transmission lines underground to protect power during winter storms",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Pepco"
+    ],
+    "src": {
+      "t": "WUSA9",
+      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSURQOUtjbXJZeldlNmtvQ09ESExDOVNpdEVqck5ZOXEyTllNbEVVUWhrSVBMX0t5eWcwM2ZqaXE3d2ZNQWFsN1JvclhjOW55Z3pwSE51eTQ1aXFJanMxdG5NY1pUVVZJdVVaelFjdXZtOUhFbmkybEFLSUNzb21MMzIyOURnT2ZqNHJGOExLaFpCSzR6VE16aC1yTmRVMGUtQWU0N0J1TFhzS1dxbGdZRVFyOXcyMmN2Nld2T2lONkQ4WXJnZ0xWSEdDcjBvakpaRU1rY21UMmZDaWdRam1XRGRhM3ZLcGJVWmc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": [
+      "Pepco"
+    ]
+  },
+  {
+    "id": "u-20261217-high-voltage-transmission-lines-provide-electricit",
+    "d": "2026-12-17",
+    "title": "High-voltage transmission lines provide electricity to data centers in Ashburn in Loudon County, Va., July 16, 2023. A newly passed law to regulate Ohio data centers is headed to Gov. Mike DeWine.",
+    "body": "High-voltage transmission lines provide electricity to data centers in Ashburn in Loudon County, Va., July 16, 2023. A newly passed law to regulate Ohio data centers is headed to Gov. Mike DeWine.",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Sandusky Register",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNHozbjJBTDBHQ3NTTkRiOGc4U2ZiYTBtU1gtM0ttd3dMTlNuMnd5WDFfTmFpQ0VWeUE5d3ZJeWYxaGFXMWRBV0N0XzgzN2ZkZnhicVNkems1VVg1RzZtV0V5OVlVQndfN0RuZQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-tata-power-ddl-signs-five-year-mou-with-bhutan-pow",
+    "d": "2026-12-17",
+    "title": "Tata Power-DDL signs five-year MoU with Bhutan Power Corporation for smart grid, metering and EV charging cooperation",
+    "body": "Tata Power-DDL signs five-year MoU with Bhutan Power Corporation for smart grid, metering and EV charging cooperation",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Grid",
+      "Tata Power",
+      "DDL",
+      "Bhutan Power Corporation"
+    ],
+    "src": {
+      "t": "PropNewsTime",
+      "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSEZmQjlaeFBubVVNYUhxUko5QUppNVRIZVUzUVc0YWRXWUdIR1lkOFJvSXdLYlNLOWlhdDJLSUJ1OWtMUkVvNndKTmx4UG14OWNLaFRyWXZNbkVBa3RVQ0ZSSGVoSGg1R3JVbE1yNkpHZ0JPZVctN21hdGRENDdxdXlTUUpUTHc2Ujh4T05RTTRQdGRNa3RPbTVHQXpHdlhMaGltd1FuYkpybDZYMG9mTlhsRUg0b3B5dm1SZGZvSjBnN2tCc1gzYmRPakFDc0c4Z0RrdjNZX1F0bGtRLW5zNmNPNlZjbzR3MFpqWlFpaDZxRWgzNTVpU0xkWVQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": [
+      "Tata Power",
+      "DDL",
+      "Bhutan Power Corporation"
+    ]
   },
   {
     "id": "u-20261216-will-pjm-s-capacity-auction-be-allowed-to-stand",
@@ -940,6 +1174,31 @@
     "addedAt": "2026-12-18T16:41:35.607Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261216-national-grid-study-examines-savings-from-building",
+    "d": "2026-12-16",
+    "title": "National Grid study examines savings from building transmission lines along existing corridors",
+    "body": "National Grid study examines savings from building transmission lines along existing corridors",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Grid",
+      "National Grid"
+    ],
+    "src": {
+      "t": "NewsBreak: Local News & Alerts",
+      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNERSeVVhY0RBSkd3ZXk5b01rblV0TzdmLV9xcGRjQzRmSy1KVWpfWWkwemI4Nmk3bUx2S1BKcVJEODhHMzBORmxWTGhKanBnRU9QbU16bVVrY1pSN1NvblFqZWVTQnYxS0xDZFdjVUdEMHpIaG9zZ3FrMmEzY19KWGRVOGlOQ0pDdy1HenVlU2ZHdl9xUFd6YmNvWlhtenZKZy0xRl96a0Ywek5ta3JtLWUtcDRCUWNLek1sR29vSzMxOXZaVmFwaE1QdHlHMUlEbHlJR1NmdFNUUEVLNEZJeWxWV3BwYUJmR2xWZ0FLRWdMTEI0cEE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:44:47.951Z",
+    "auto": true,
+    "orgs": [
+      "National Grid"
+    ]
   },
   {
     "id": "u-20261215-ngk-obtains-approval-in-principle-from-classnk-for",

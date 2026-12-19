@@ -10,18 +10,18 @@
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "Grid modernization faces immediate operational and regulatory headwinds: PJM's capacity auction proceeded despite consumer court complaints, while FERC temporarily rejected reliability pricing. Simultaneously, infrastructure failures are causing grid collapses in Nigeria (838.8MW loss from four tripped lines) and ongoing repairs in Austin, Texas, amidst local opposition to new transmission projects. Conversely, global expansion continues with South Africa targeting 14,500 km of new lines by 2034 for 56 GW capacity, Canada investing in smart grid tech, and Tata Power signing a five-year MoU with Bhutan.",
+    "state": "Grid modernization faces persistent regulatory and land-use friction while simultaneously delivering reliability gains; PJM's capacity auction proceeded despite consumer court complaints, Louisiana regulators face backlash for approving Entergy gas plants, and landowners are actively fighting to keep transmission lines off their property. Operational resilience is being tested globally with Nigeria's national grid collapsing after four lines tripped (losing 838.8MW), while US utilities like Pepco move toward underground lines and Austin Energy repairs infrastructure across Lady Bird Lake. Conversely, global expansion continues with South Africa targeting 14,500 km of new lines by 2034 for 56 GW capacity, Canada investing in smart grid tech, and Tata Power signing a five-year MoU with Bhutan.",
     "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and strategic siting along highways to cut construction expenses by up to 26%. Revenue is bolstered by major players like Emerson Electric expanding into grid solutions and partnerships such as the Saudi Arabia smart grid conference highlighting 21 energy storage projects.",
-    "watch": "The next catalyst is the successful resolution of local opposition in Texas and Angola to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software to resolve reliability warnings and the finalization of FERC's regulatory stance on pricing will drive further market movement.",
-    "briefedAt": "2026-12-17T17:11:27.310Z"
+    "watch": "The next catalyst is the successful resolution of local opposition in Texas, Louisiana, and Angola to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software to resolve reliability warnings and the finalization of FERC's regulatory stance on pricing will drive further market movement.",
+    "briefedAt": "2026-12-19T15:49:49.604Z"
   },
   {
     "id": "renewablegeneration",
     "heat": 4,
-    "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, accounting for over half of the world's total. Simultaneously, a 102-MW project advanced in Romania and Apple secured its first 100-MW purchase agreement with EnBW in Germany, signaling growing commercial interest. Despite this deployment, unit economics remain unproven as no independent data confirms whether these projects generate sufficient revenue to cover their high capital expenditures without ongoing subsidies.",
-    "money": "Unit economics are currently unverified because no independent data exists on whether large-scale projects generate enough revenue to cover their high capital expenditures. The sector's viability hinges on proving that massive capacity deployed, particularly in China, can sustain itself without continuing reliance on subsidies.",
+    "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, accounting for over half of the world's total. Simultaneously, commercial interest is growing with Apple securing its first 100-MW purchase agreement with EnBW in Germany and a 102-MW project advancing in Romania. In the US, Sunrise Wind generated its first electricity while construction was ongoing, and Belgium plans to relaunch a tender for 735 MW.",
+    "money": "Unit economics remain unproven as no independent data confirms whether these projects generate sufficient revenue to cover their high capital expenditures without ongoing subsidies. Viability hinges on proving that massive capacity deployed, particularly in China, can sustain itself without continuing reliance on subsidies.",
     "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers. Confirmation of whether these projects can sustain themselves without subsidies will determine if the business model is viable.",
-    "briefedAt": "2026-12-15T08:23:50.123Z"
+    "briefedAt": "2026-12-19T15:48:35.049Z"
   },
   {
     "id": "evcharginginfrastructure",

@@ -1,5 +1,39 @@
 [
   {
+    "id": "i-20261219-2026-12-19",
+    "t": "2026-12-19",
+    "what": "A deal should prioritize 'storage-as-a-service' models that pair battery systems with grid reliability services, as the US installed a record 6.7 GW of storage and NERC is updating reliability metrics.",
+    "why": "The combination of record-breaking storage deployment and formalized new approaches to measuring grid reliability by NERC creates a tangible market for storage operators who can monetize both energy arbitrage and ancillary services, moving beyond simple hardware sales.",
+    "sectors": [
+      "battery storagesystems",
+      "gridmodernizationtransmi"
+    ],
+    "at": "2026-12-19"
+  },
+  {
+    "id": "i-20261219-2026-12-18",
+    "t": "2026-12-18",
+    "what": "Invest in 'right-of-way' infrastructure firms that combine transmission line construction with EV charging or data center cooling, leveraging the trend of building lines alongside highways and underground repairs.",
+    "why": "Stories show landowners fighting new lines while others (like North Dakota) approve bundled projects for data centers, indicating a shift toward integrated infrastructure that solves multiple revenue streams in one right-of-way.",
+    "sectors": [
+      "gridmodernizationtransmi",
+      "evcharginginfrastructure",
+      "renewablegeneration"
+    ],
+    "at": "2026-12-19"
+  },
+  {
+    "id": "i-20261219-2026-12-17",
+    "t": "2026-12-17",
+    "what": "Structure carbon removal deals around 'industrial byproducts' (like surplus heat from data centers) rather than pure atmospheric capture, given the growth in corporate off-take and shipboard applications.",
+    "why": "While Deep Sky secured a major credit purchase, emerging stories about using surplus heat for Direct Air Capture and NGK's shipboard systems suggest lower-cost, high-volume industrial solutions are gaining traction over expensive atmospheric capture.",
+    "sectors": [
+      "carbonremovalsequestrati",
+      "energypolicyfinance"
+    ],
+    "at": "2026-12-19"
+  },
+  {
     "id": "i-20261212-2026-12-11",
     "t": "2026-12-11",
     "what": "A startup building modular, containerized battery storage for sub-stations in emerging markets (e.g., India/Kerala) faces a pivot from pure hardware sales to 'storage-as-a-service' models. The news on KSEB's proposal for 50 decentralized systems and CATL's sodium-ion production suggests the market is shifting toward cost-effective, localized solutions that don't rely solely on lithium supply chains.",

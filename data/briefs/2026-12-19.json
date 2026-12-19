@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "11 new stories since the last brief. The busiest areas: grid modernization & transmission and renewable generation.",
+  "stories": [
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Smart grid upgrades spare Hoosiers 330,000 outage hours",
+      "what": "Smart grid upgrades spare Hoosiers 330,000 outage hours",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261219-smart-grid-upgrades-spare-hoosiers-330-000-outage-"
+    },
+    {
+      "tag": "Renewable Generation",
+      "h": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+      "what": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+      "you": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+      "ref": "u-20261218-north-dakota-approves-battery-storage-wind-farm-gr"
+    }
+  ],
+  "watch": {
+    "h": "Austin Energy Commences Lady Bird Lake Transmission Line Repairs",
+    "why": "Around January 4. The city of Austin confirmed it will begin repairs on transmission lines across Lady Bird Lake starting January 4, 2027."
+  },
+  "idea": {
+    "h": "2026-12-04",
+    "why": "Assess a carbon removal pitch by verifying if the project utilizes 'pipeline-free' direct air capture (DAC) for EOR, as demonstrated by Spiritus, rather than relying on traditional transport infrastructure. With IEA highlighting transmission bottlenecks in Uganda and India, projects that bypass the need for new grid or pipeline construction face significantly lower CAPEX and regulatory friction."
+  },
+  "auto": true
+}
