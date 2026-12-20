@@ -1,5 +1,29 @@
 [
   {
+    "id": "u-20261220-odisha-tightens-ev-charging-station-rules-the-pion",
+    "d": "2026-12-20",
+    "title": "Odisha tightens EV charging station rules | The Pioneer Bhubaneswar - newspaper",
+    "body": "Odisha tightens EV charging station rules | The Pioneer Bhubaneswar - newspaper.",
+    "why": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "type": "News",
+    "companies": [
+      "Pioneer Bhubaneswar"
+    ],
+    "src": {
+      "t": "Magzter",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVJPTnNmVWNnRGlzTURFSXQxay1kRkRwWHZfZ2dOQ1pkZHBtSEdtOHJydFgyS0ZRNFFSSkdueHdIcG1iWVNZVzhuZVRtTmZzY09LYTdzeFU0bWszTDVJWTRJaXNKRERhMzVDbXlzZHIyNjBzTExTX21lb0ZCMldISEtoTHBxYUhST3RSR3hIUFBSdTdhbm51QjBNVURVV3lMRVkwUzZQMU9NajA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:59:50.083Z",
+    "auto": true,
+    "orgs": [
+      "Pioneer Bhubaneswar"
+    ]
+  },
+  {
     "id": "u-20261219-yes-to-wind-sierra-club-elected-officials-partners",
     "d": "2026-12-19",
     "title": "Yes to Wind: Sierra Club, Elected Officials, Partners Celebrate 10 Years of American Offshore Wind Power",
@@ -704,6 +728,28 @@
       "DDL",
       "Bhutan Power Corporation"
     ]
+  },
+  {
+    "id": "u-20261217-britain-s-net-zero-pursuit-threatens-grid-reliabil",
+    "d": "2026-12-17",
+    "title": "Britain’s Net-Zero Pursuit Threatens Grid Reliability and Growth",
+    "body": "Britain's Net-Zero Pursuit Threatens Grid Reliability and Growth.",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Grid"
+    ],
+    "src": {
+      "t": "National Review",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qc0VhVHpXZ1lINEh6LXp0cTB4d19XbGJTWkp1a2ZIckRyV0pqN0U3SU9velBqN1NNNTRfV1BKZTJKbkVTRVEtdGcyeGhCNmI2bGpQbVBPMktQb2k1eUVzV1k5Tlo5MjAtQUJObEVBOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:59:50.083Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261216-will-pjm-s-capacity-auction-be-allowed-to-stand",

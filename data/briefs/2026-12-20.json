@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "2 new stories. The top two are about ev charging infrastructure, grid modernization & transmission.",
+  "stories": [
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "Odisha tightens EV charging station rules | The Pioneer Bhubaneswar - newspaper",
+      "what": "Odisha tightens EV charging station rules | The Pioneer Bhubaneswar - newspaper.",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261220-odisha-tightens-ev-charging-station-rules-the-pion"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Britain’s Net-Zero Pursuit Threatens Grid Reliability and Growth",
+      "what": "Britain's Net-Zero Pursuit Threatens Grid Reliability and Growth.",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261217-britain-s-net-zero-pursuit-threatens-grid-reliabil"
+    }
+  ],
+  "watch": {
+    "h": "US installs record 6.7 GW of energy storage systems",
+    "why": "Around December 25. The news reports a record installation volume that likely sets a new annual benchmark for the sector."
+  },
+  "idea": {
+    "h": "2026-12-03",
+    "why": "Structure a financing round for EV charging infrastructure that explicitly targets 'megawatt-class' stations backed by storage, citing XPeng's Australia project and the $97B market projection. The market is shifting from simple charging to integrated storage solutions; investors must verify if the target company has secured long-term LFP battery supply agreements before committing capital."
+  },
+  "auto": true
+}

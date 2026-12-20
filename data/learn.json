@@ -71,31 +71,31 @@
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVkllRXRpaTMyeXJXYV9IU05PU3B5dnJXZ3JIMUswQkVYWFVtbnROT2pseXp1WkUyOGI5dFpNWEtJOC1ZSldQQldlTEJwTlh3bmdIMWVSYTlwaDFkY00ybzRVcXh6d3pnTk1KbmYzN0o5NmItenJudF96RkxUZl9pNDNZUGQyRzZzd0k4Y0JodjBONTVfU2xjcWJkQTJuaXFZbnMya2ctZWVpblNkaGtrNWxkbkVLbG1MZEFHb2Z6WDVZQ2swWVg4ZkFKZW5rZkQ3MGNWaVZad3VCTjh3bTZUT2E1SVVickhlSV9qLWpKVXdZbnhaSkJrQVF5eFdZUDJSU2ZmZGxB?oc=5"
     }
    ],
-   "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost per unit of electricity over a plant's lifetime, including capital and fuel costs. However, LCOE alone is insufficient because it ignores time. It treats energy as a static commodity rather than a dynamic resource that must match demand [Levelized cost of electricity - Wikipedia].\n\nIntermittency refers to the inability of sources like wind or solar to generate power on demand. A sunny day does not guarantee power when factories need it. This creates a mismatch between supply and demand, which LCOE fails to capture. Dispatchability is the ability of a system to ramp up or down quickly to meet these swings. Without dispatchability, cheap intermittent energy cannot replace expensive baseload power reliably.\n\nSystem LCOE adds the cost of storage and grid upgrades needed to manage intermittency. Avoided Cost measures how much money a project saves by preventing waste or pollution, often favoring efficiency over generation [Levelized cost of electricity - Wikipedia]. The Energy Efficiency Gap exists because demand-side conservation is overlooked in favor of supply-side expansion [Levelized cost of electricity - Wikipedia].\n\nRecent stories show the shift. Apple signed its first offshore wind purchase agreement in Germany, signaling a move beyond simple solar/wind to integrated systems [Apple signs its first offshore wind power purchase agreement]. Lithium-ion battery costs have dropped 99% since 1991, making storage viable for dispatchability [Grid energy storage - Wikipedia]. Thermal storage in buildings allows load-shifting, storing heat when cheap and releasing it when expensive [Grid energy storage - Wikipedia].\n\nVCs must look beyond LCOE. They need LCOS (Levelized Cost of Storage) to value batteries correctly based on scale and purpose [Levelized cost of electricity - Wikipedia]. Ignoring these factors leads to funding projects that are cheap to build but useless when the grid needs power.",
+   "lesson": "Levelized Cost of Energy (LCOE) calculates the average cost to generate one unit of electricity over a plant's lifetime. It factors in capital, operations, and fuel costs but ignores how well that energy matches when people actually need it [Levelized cost of electricity - Wikipedia]. This creates a critical flaw for investors judging climate tech projects because it treats all electricity as identical, regardless of time or location.\n\nThe concept of intermittency describes renewable sources like wind and solar that do not produce power consistently. A wind farm might have a low LCOE but generate zero power during the hottest afternoon when cooling demand peaks. This mismatch is known as dispatchability, which measures a system's ability to ramp up or down quickly to meet swinging demand [Levelized cost of electricity - Wikipedia]. High dispatchability requires expensive infrastructure like batteries or pumped hydro storage.\n\nSystem LCOE attempts to fix this by including the cost of balancing the grid. However, it still fails to account for avoided costs. Avoided cost represents the savings achieved by reducing peak loads through energy efficiency rather than building new power plants [Levelized cost of electricity - Wikipedia]. The energy efficiency gap exists because policies often focus on supply-side generation while ignoring demand-side conservation [Levelized cost of electricity - Wikipedia].\n\nConsider the North Dakota data center project approving battery storage and wind farms. While the LCOE of the solar panels looks attractive, the real value lies in using that power when the grid is strained, a service captured only by System LCOE or LCOS (Levelized Cost of Storage) [Grid energy storage - Wikipedia]. Without understanding these nuances, VCs may overvalue supply projects and undervalue efficiency solutions that save money without building new infrastructure.",
    "check": [
     {
-     "q": "Why is LCOE insufficient for judging energy projects?",
-     "a": "Because it ignores time effects like intermittency and fails to account for dispatchability or system-wide integration costs."
+     "q": "Why is LCOE insufficient for judging renewable energy projects?",
+     "a": "Because it ignores time effects like intermittency and fails to account for dispatchability or avoided costs."
     },
     {
-     "q": "What is the Energy Efficiency Gap?",
-     "a": "It is the observed lack of consideration and implementation of demand-side energy conservation in investment strategies."
+     "q": "What does the term 'dispatchability' mean in this context?",
+     "a": "It is the ability of a generating system to come online, go offline, or ramp up/down quickly as demand swings."
     },
     {
-     "q": "How does Apple's recent deal illustrate a shift in strategy?",
-     "a": "By signing an offshore wind PPA, Apple moves from simple generation to integrated power purchasing and likely storage management."
+     "q": "How does the energy efficiency gap relate to LCOE usage?",
+     "a": "LCOE supports supply-side decisions but ignores demand-side conservation, creating an efficiency gap in policy and investment."
     },
     {
-     "q": "What is the significance of the 99% drop in battery costs?",
-     "a": "It makes Levelized Cost of Storage (LCOS) viable for various scales, enabling dispatchability to fix intermittency issues."
+     "q": "What is avoided cost and why is it important?",
+     "a": "Avoided cost is the savings from reducing peak loads via efficiency, which LCOE often overlooks in favor of new generation."
     }
    ],
    "ask": [
-    "What other metrics should a VC consider alongside LCOE before investing in a renewable project?",
-    "How would you explain the difference between LCOS and LCOE to a non-technical board member?",
-    "Can you suggest one specific type of storage that might be best for daily load-shifting versus seasonal storage?"
+    "What other metrics besides LCOE should a VC consider for battery storage projects?",
+    "How might the North Dakota data center project illustrate the need for System LCOE over simple LCOE?",
+    "Can you explain how thermal storage in buildings relates to load-shifting and avoided costs?"
    ],
-   "writtenAt": "2026-12-13T02:48:50.343Z",
+   "writtenAt": "2026-12-20T16:04:29.321Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -600,6 +600,13 @@
     },
     {
      "kind": "story",
+     "title": "Odisha tightens EV charging station rules | The Pioneer Bhubaneswar - newspaper",
+     "date": "2026-12-20",
+     "source": "Magzter",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVJPTnNmVWNnRGlzTURFSXQxay1kRkRwWHZfZ2dOQ1pkZHBtSEdtOHJydFgyS0ZRNFFSSkdueHdIcG1iWVNZVzhuZVRtTmZzY09LYTdzeFU0bWszTDVJWTRJaXNKRERhMzVDbXlzZHIyNjBzTExTX21lb0ZCMldISEtoTHBxYUhST3RSR3hIUFBSdTdhbm51QjBNVURVV3lMRVkwUzZQMU9NajA?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Korean Solar EV Charging Station Debuts at Peru Congress",
      "date": "2026-12-18",
      "source": "Businesskorea",
@@ -611,13 +618,6 @@
      "date": "2026-12-18",
      "source": "Cartoq",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmtZSmtnN3VHcU5XSmNqOFFWUzVpOTFBSDc1VFVVc2FiV09KWkJoOE5ZTk1JLUxybTdUUEYxRHlrVkxoLU1tZVQwTkRZbG9tb2tlS056RkgzLWQzaWM2NnNyQ25ENFpfR1Fpb1hkSVlMTWk5WUZwbmFoSXo4TThacFJBbm4zaWxxWVE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco",
-     "date": "2026-12-16",
-     "source": "Morocco World News",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGo3bEItUjJ1U3JISUFKVzNUdmtBNER6SWFGN3Eyc0RFOWp3d056TTE0TGNPUzFlUkxwcHdsVGxvbTZTSDNPQ0lrTGpGQ0s3VXFjTzlpcFIyR1JFY01La3gwdk9fTThYRmh5dm1ZdEdxWWg0NENBUEo0ODhVMG5VTzZmWlRONUllbTluVzBnVkM1U1pZTDJGejYyczRSVW9lWjRQZkJ3c3JLWmJhRGxWRzJRLTAxWjFpcm1V?oc=5"
     }
    ],
    "lesson": "The EV charging shift is moving fast from selling hardware to selling service. Companies like ChargePoint and Ionity are realizing that owning chargers isn't enough if adoption rates don't match demand [Grid energy storage - Wikipedia]. The real money lies in recurring revenue models where users pay monthly subscriptions for access, reliability, and software features rather than per-kWh fees alone. This shift mirrors how grid operators use storage to arbitrage price differences, buying low and selling high [Grid energy storage - Wikipedia]. Dynamic pricing is the engine here; networks charge more during peak hours when grid congestion occurs or renewable output drops, incentivizing users to shift their charging times [Levelized cost of electricity - Wikipedia].\n\nRecent stories highlight the friction. In late 2026, red tape in some regions threatened to stall EV charging expansion, proving that policy is a critical moat alongside technology [Red Tape Pulls the Plug on EV Charging]. Conversely, innovation is happening globally. A Korean solar-powered EV station debuted at the Peru Congress, showing how decentralized energy can power charging infrastructure directly [Korean Solar EV Charging Station Debuts at Peru Congress]. Meanwhile, spy shots of the Maruti Y43 revealed its integration into modern charging ecosystems, signaling rising adoption rates in emerging markets [Maruti Y43: Latest Spy Shots Show It In An EV Charging Station]. In Morocco, a joint project between UIR and CENTRELEC aims to build new stations, addressing load management challenges unique to developing grids [UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco].\n\nThese stories illustrate the transition. Hardware sales are becoming a loss leader to drive adoption rates up. Once users own cars, charging networks capture recurring revenue through subscriptions and grid services. Load management becomes vital as more vehicles connect to the grid simultaneously. If networks fail to manage this load, they risk grid instability, just like storage fails without proper management [Grid energy storage - Wikipedia]. The lesson for VCs is to bet on platforms that solve intermitency and offer dynamic pricing, not just those with pretty chargers.",

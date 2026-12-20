@@ -896,6 +896,17 @@
     "ref": "u-20261213-ravindra-energy-s-partner-eim-begins-operations-at"
   },
   {
+    "id": "c-20270115-odisha-ev-charging-station-rule-review-deadline",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Odisha EV charging station rule review deadline",
+    "why": "Local regulations on electric vehicle infrastructure are expected to be formally reviewed and potentially updated.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261220-odisha-tightens-ev-charging-station-rules-the-pion"
+  },
+  {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",
     "d": "2027-03-01",
     "approx": true,
@@ -930,6 +941,63 @@
     "ref": "u-20261206-keralam-power-crisis-four-battery-energy-storage-s"
   },
   {
+    "id": "c-20270315-sierra-club-offshore-wind-anniversary-milestone",
+    "d": "2027-03-15",
+    "approx": true,
+    "title": "Sierra Club offshore wind anniversary milestone",
+    "why": "A decade of offshore wind power support in Connecticut marks a significant point for policy and investment review.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261219-yes-to-wind-sierra-club-elected-officials-partners"
+  },
+  {
+    "id": "c-20270415-nerc-grid-reliability-measurement-framework-implem",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "NERC grid reliability measurement framework implementation",
+    "why": "The new approach to measuring grid reliability outlined in the report is expected to be fully operational.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261218-nerc-report-outlines-new-approach-to-measuring-gri"
+  },
+  {
+    "id": "c-20270515-north-dakota-data-center-grid-upgrade-completion",
+    "d": "2027-05-15",
+    "approx": true,
+    "title": "North Dakota data center grid upgrade completion",
+    "why": "The approved battery storage and wind farm project aims to ensure stable power for the region's growing data centers.",
+    "sectors": [
+      "batterystoragesystems",
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261218-north-dakota-approves-battery-storage-wind-farm-gr"
+  },
+  {
+    "id": "c-20270615-japan-offshore-wind-financial-support-program-laun",
+    "d": "2027-06-15",
+    "approx": true,
+    "title": "Japan offshore wind financial support program launch",
+    "why": "New government funding is set to accelerate the deployment of offshore wind capacity.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261218-japan-to-boost-offshore-wind-power-with-financial-"
+  },
+  {
+    "id": "c-20270715-tata-power-bhutan-smart-grid-and-ev-charging-rollo",
+    "d": "2027-07-15",
+    "approx": true,
+    "title": "Tata Power-Bhutan smart grid and EV charging rollout",
+    "why": "The five-year cooperation agreement focuses on modernizing infrastructure across both nations.",
+    "sectors": [
+      "gridmodernizationtransmi",
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261217-tata-power-ddl-signs-five-year-mou-with-bhutan-pow"
+  },
+  {
     "id": "c-20270815-saudi-arabia-smart-grid-2026-launch",
     "d": "2027-08-15",
     "approx": true,
@@ -939,6 +1007,28 @@
       "gridmodernizationtransmi"
     ],
     "ref": "u-20261205-saudi-arabia-smart-grid-2026-sasg26"
+  },
+  {
+    "id": "c-20270815-britain-grid-reliability-stress-test-results-relea",
+    "d": "2027-08-15",
+    "approx": true,
+    "title": "Britain grid reliability stress test results release",
+    "why": "The analysis of net-zero pursuit impacts on grid stability will inform future policy adjustments.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261217-britain-s-net-zero-pursuit-threatens-grid-reliabil"
+  },
+  {
+    "id": "c-20270915-national-grid-corridor-transmission-line-project-a",
+    "d": "2027-09-15",
+    "approx": true,
+    "title": "National Grid corridor transmission line project approval",
+    "why": "The study on building lines along existing corridors is likely to result in new permitting decisions.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261216-national-grid-study-examines-savings-from-building"
   },
   {
     "id": "c-20311231-ev-charging-station-market-reaches-us-97-53-bn",
