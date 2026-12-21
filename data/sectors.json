@@ -1,7 +1,7 @@
 [
   {
     "id": "batterystoragesystems",
-    "heat": 3,
+    "heat": 2,
     "state": "By late 2026, global utility-scale installations hit a record 6.7 GW, yet average pricing dropped 9% year-over-year from $938/kW to $857/kW as competition intensified. While CATL initiated batch production of sodium-ion systems and BYD secured the world's first safety certification for them, new tariffs are being probed by the US government on imported batteries, and mobile energy storage markets are projected to rise significantly through 2036. Simultaneously, regional expansion continues with Uzbekistan commissioning over 3,000 MWh, Sri Lanka approving 600 MWh across 25 systems, and Egypt discussing local manufacturing with Fuji Electric.",
     "money": "Unit economics have shifted from pure CAPEX competition to value-based models where reliability is a strategic asset, evidenced by Chaucer launching a specialist insurance consortium to mitigate risk. Despite falling price averages in Q3 2026, the market remains driven by projects like PowerX delivering systems to Banpu Japan and new certification pathways for DC storage introduced by UL Solutions.",
     "watch": "The next catalyst is the US government's outcome on tariff probes targeting imported batteries, which will directly impact global supply chains. Additionally, the successful commercialization of CATL's sodium-ion technology in competitive markets like Japan will serve as a critical indicator for long-duration storage economics.",
@@ -10,14 +10,14 @@
   {
     "id": "gridmodernizationtransmi",
     "heat": 5,
-    "state": "Grid modernization faces persistent regulatory and land-use friction while simultaneously delivering reliability gains; PJM's capacity auction proceeded despite consumer court complaints, Louisiana regulators face backlash for approving Entergy gas plants, and landowners are actively fighting to keep transmission lines off their property. Operational resilience is being tested globally with Nigeria's national grid collapsing after four lines tripped (losing 838.8MW), while US utilities like Pepco move toward underground lines and Austin Energy repairs infrastructure across Lady Bird Lake. Conversely, global expansion continues with South Africa targeting 14,500 km of new lines by 2034 for 56 GW capacity, Canada investing in smart grid tech, and Tata Power signing a five-year MoU with Bhutan.",
-    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and strategic siting along highways to cut construction expenses by up to 26%. Revenue is bolstered by major players like Emerson Electric expanding into grid solutions and partnerships such as the Saudi Arabia smart grid conference highlighting 21 energy storage projects.",
-    "watch": "The next catalyst is the successful resolution of local opposition in Texas, Louisiana, and Angola to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software to resolve reliability warnings and the finalization of FERC's regulatory stance on pricing will drive further market movement.",
-    "briefedAt": "2026-12-19T15:49:49.604Z"
+    "state": "Grid modernization faces persistent regulatory friction and land-use opposition, exemplified by PJM's capacity auction proceeding despite court complaints, Louisiana regulators facing backlash for Entergy gas plant approvals, and ongoing disputes over transmission rights in Clallam County, Yangon, and Texas. Operational resilience is being tested globally with Nigeria's national grid collapsing after four lines tripped (losing 838.8MW), Crimea suffering mainland line outages, and Britain threatening reliability due to net-zero pursuit delays, while US utilities like Pepco move toward underground lines and Austin Energy repairs infrastructure across Lady Bird Lake.",
+    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and strategic siting along highways to cut construction expenses by up to 26%. Revenue is bolstered by major players like NextEra Energy earning top reliability praise, Emerson Electric expanding into grid solutions, and partnerships such as the Saudi Arabia smart grid conference highlighting 21 energy storage projects.",
+    "watch": "The next catalyst is the successful resolution of local opposition in Texas, Louisiana, and Yangon to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software to resolve reliability warnings and the finalization of NERC's new approach to measuring grid reliability will drive further market movement.",
+    "briefedAt": "2026-12-21T20:15:23.796Z"
   },
   {
     "id": "renewablegeneration",
-    "heat": 4,
+    "heat": 3,
     "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, accounting for over half of the world's total. Simultaneously, commercial interest is growing with Apple securing its first 100-MW purchase agreement with EnBW in Germany and a 102-MW project advancing in Romania. In the US, Sunrise Wind generated its first electricity while construction was ongoing, and Belgium plans to relaunch a tender for 735 MW.",
     "money": "Unit economics remain unproven as no independent data confirms whether these projects generate sufficient revenue to cover their high capital expenditures without ongoing subsidies. Viability hinges on proving that massive capacity deployed, particularly in China, can sustain itself without continuing reliance on subsidies.",
     "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers. Confirmation of whether these projects can sustain themselves without subsidies will determine if the business model is viable.",
@@ -26,18 +26,18 @@
   {
     "id": "evcharginginfrastructure",
     "heat": 5,
-    "state": "The global market is projected to reach $169.1 billion by 2036 with an 18.2% CAGR, driven by major openings including LA's largest non-Tesla station (CHAdeMO support), IONNA's second-largest Dallas site, and XPENG's planned Australia megawatt-class facility. Simultaneously, India scales rapidly with Ravindra Energy launching its largest station via Partner EIM and Mega Nirman updating progress for Agra and Shahabad, while the Philippines sees Vinfast expansion in Cagayan de Oro which now hosts Mindanao's first 1.5-MW station. Operational risks persist through a fatal Delhi fire killing four people, ongoing police investigations into vandalism at Mission EV stations, and a recent shooting at an under-investigated station.",
+    "state": "The global market is projected to reach $169.1 billion by 2036 with an 18.2% CAGR, driven by major openings including IONNA's largest Dallas site on US Highway 75, XPENG's planned Australia megawatt-class facility, and Ravindra Energy's operations at India's largest station via Partner EIM. Simultaneously, new infrastructure is launching in Peru (Korean Solar), Malaysia (FastEV Imperial Hotel Bintulu), Morocco, and Owensboro, while regulatory scrutiny intensifies following a fatal Delhi fire, police investigations into vandalism at Mission EV stations, and an uninvestigated shooting.",
     "money": "Unit Economics rely on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks exemplified by the Delhi fire. Regulatory barriers continue to increase build costs, yet municipal awards like the $16,667 grant for Chester Energy offer potential pathways to offset these expenses.",
     "watch": "The next catalyst is regulatory clarity on battery thermal management standards following the fatal Delhi fires, alongside the completion of BLive's 100-station India rollout to test scalability in diverse climates.",
-    "briefedAt": "2026-12-18T16:49:36.841Z"
+    "briefedAt": "2026-12-21T20:15:22.630Z"
   },
   {
     "id": "carbonremovalsequestrati",
     "heat": 5,
-    "state": "Spiritus has operationalized a pipeline-free DAC system at a Texas oil field, selling captured CO2 to operators for Enhanced Oil Recovery (EOR), while NGK secured ClassNK approval in principle for its shipboard DAC capture system. Despite these milestones, carbon capture remains financially unviable without strict regulation or guaranteed industrial off-take agreements due to escalating labor and equipment costs.",
-    "money": "Unit economics rely entirely on the revenue offset provided by selling captured CO2 to oil operators for EOR projects to cover high energy and material expenses. Without this specific industrial demand, the technology cannot achieve profitability in its current cost structure.",
-    "watch": "The next catalyst is NGK's deployment of its shipboard system to demonstrate operational viability at sea and Spiritus' ability to scale its Texas pilot with consistent EOR performance over longer periods. Investors will monitor data proving these pipeline-free approaches can handle higher volumes while maintaining cost parity with conventional CO2 transport methods.",
-    "briefedAt": "2026-12-17T17:09:30.426Z"
+    "state": "Catharos raised $68 million for DAC and energy storage while Deep Sky secured its first commercial carbon removal deal with Air New Zealand. Concurrently, NGK received ClassNK approval in principle for shipboard DAC systems, and atNorth is exploring using surplus heat from Danish data centers to power capture operations. China has also opened voluntary carbon credits to geothermal heating projects deeper than 200 meters, expanding potential market access.",
+    "money": "Unit economics remain dependent on guaranteed off-take agreements; Catharos' recent capital raise directly supports the cost structure required to deliver the removal volume needed for Air New Zealand's credit purchase. Without strict regulation or industrial demand like Deep Sky's agreement, carbon capture projects continue to operate at a financial loss due to rising labor and equipment costs.",
+    "watch": "The next catalyst is Catharos' ability to deploy its raised capital into operational scale-up and Deep Sky's demonstration of the first commercial DAC-to-credit delivery. Investors will watch if these partnerships can sustain profitability while Catharos integrates energy storage to lower operational expenditure per ton.",
+    "briefedAt": "2026-12-21T20:15:09.533Z"
   },
   {
     "id": "energypolicyfinance",

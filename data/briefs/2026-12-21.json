@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-21",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "12 new stories. Most came from grid modernization & transmission and carbon removal & sequestration; the top five are about carbon removal & sequestration and grid modernization & transmission.",
+  "stories": [
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "Catharos Raises $68 Million for Direct Air Capture and Energy Storage",
+      "what": "Catharos Raises $68 Million for Direct Air Capture and Energy Storage.",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261221-catharos-raises-68-million-for-direct-air-capture-"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) options chain",
+      "what": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) options chain.",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261220-first-trust-nasdaq-clean-edge-smart-grid-infrastru"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "Global IME Bank EV Charging Station established in Kamaladi",
+      "what": "Global IME Bank EV Charging Station established in Kamaladi.",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261220-global-ime-bank-ev-charging-station-established-in"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "NextEra Energy (NYSE:NEE) Earns Top Grid Reliability Praise For Its Utility Arm",
+      "what": "NextEra Energy (NYSE:NEE) Earns Top Grid Reliability Praise For Its Utility Arm.",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261221-nextera-energy-nyse-nee-earns-top-grid-reliability"
+    },
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "Air New Zealand Signs First Direct Air Capture Deal With Deep Sky",
+      "what": "Air New Zealand Signs First Direct Air Capture Deal With Deep Sky.",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261221-air-new-zealand-signs-first-direct-air-capture-dea"
+    }
+  ],
+  "watch": {
+    "h": "US installs record 6.7 GW of energy storage systems",
+    "why": "Around December 25. The news reports a record installation volume that likely sets a new annual benchmark for the sector."
+  },
+  "idea": {
+    "h": "2026-12-19",
+    "why": "A deal should prioritize 'storage-as-a-service' models that pair battery systems with grid reliability services, as the US installed a record 6.7 GW of storage and NERC is updating reliability metrics. The combination of record-breaking storage deployment and formalized new approaches to measuring grid reliability by NERC creates a tangible market for storage operators who can monetize both energy arbitrage and ancillary services, moving beyond simple hardware sales."
+  },
+  "auto": true
+}

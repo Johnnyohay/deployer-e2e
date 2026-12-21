@@ -164,31 +164,31 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IVGF2SEZvYldYQlNIdzdZaDFkM21XMi10NmRZZC1pbkRXeXFEYl9leXpweGNWT3EzX3Z4XzEwWkdQc3JLLVoxOGZNcF9zbUVtV1E?oc=5"
     }
    ],
-   "lesson": "Batteries make money by either buying low and selling high, or by keeping the grid stable. This distinction defines the business model.\n\nEnergy arbitrage is the simplest model. It involves charging batteries when electricity prices are low, often at night, and discharging them when prices are high during peak demand [Grid energy storage - Wikipedia]. A Virtual Power Plant aggregates many such home units to act like a single large plant, allowing owners to sell this aggregated capacity to utilities for profit.\n\nFrequency regulation is more complex but pays better per unit of time. It requires batteries to react within seconds to balance the grid's frequency, which fluctuates constantly due to variable renewable energy sources [Levelized cost of electricity - Wikipedia]. Unlike arbitrage, which cares about price differences over hours, this service cares about speed and reliability.\n\nDegradation rates are critical for both models. Every time a battery charges and discharges, it undergoes charge cycles that slowly reduce its capacity. High-frequency regulation causes many more cycles than slow arbitrage, leading to faster degradation [Grid energy storage - Wikipedia]. Consequently, the Levelized Cost of Storage (LCOS) varies wildly depending on how quickly the system must respond.\n\nRecent projects show this tension clearly. Uzbekistan commissioned massive systems exceeding 3,000 MWh, likely targeting long-duration stability rather than rapid cycling [UzDaily.uz]. Conversely, Samsung SDI shipped U.S.-made batteries specifically for energy storage systems, emphasizing durability against frequent use [매일경제]. Thermal storage also offers an alternative by shifting heat loads, but it faces different efficiency challenges compared to chemical batteries.\n\nUltimately, a viable business model must match the service required with the battery's physical limits. Selling frequency regulation demands high round-trip efficiency and minimal degradation per second, while arbitrage tolerates slower cycles if the price spread is large enough.",
+   "lesson": "You must distinguish selling energy from selling services because the revenue logic is fundamentally different. Energy arbitrage involves buying cheap electricity when supply exceeds demand and selling it back when prices are high. This relies on price differences over hours or days, not seconds. Frequency regulation requires reacting to grid imbalances in milliseconds to maintain stability. The battery sells its ability to charge or discharge instantly, regardless of the market price at that exact moment.\n\nDegradation rates measure how quickly a battery loses capacity after use. High degradation kills profitability because you pay for replacement before the battery earns enough revenue. Virtual Power Plants aggregate many small batteries into one dispatchable unit, allowing them to access larger markets than individual owners could reach alone. Charge cycles count every time energy moves in and out; more cycles mean faster degradation.\n\nRound trip efficiency is the percentage of energy returned after a full cycle. If you put in 100 kWh, you might get back only 90 kWh. This loss matters less for long-duration storage but is critical for fast frequency regulation where speed outweighs distance. Recent data shows lithium-ion costs dropped 99% since 1991, driven by doubling capacity every few years [Grid energy storage - Wikipedia]. However, the levelized cost of storing electricity varies wildly based on purpose and duration [Levelized cost of electricity - Wikipedia]. Thermal storage adds another layer by shifting heat loads to reduce peak demand or generate complex ancillary services [Grid energy storage - Wikipedia].",
    "check": [
     {
      "q": "What is the primary difference between energy arbitrage and frequency regulation?",
-     "a": "Arbitrage profits from buying low and selling high over hours, while frequency regulation pays for reacting instantly to stabilize grid frequency."
+     "a": "Arbitrage buys low and sells high over hours, while regulation reacts instantly to grid stability needs regardless of price."
     },
     {
-     "q": "How does degradation affect business models?",
-     "a": "High-frequency regulation causes more charge cycles and faster degradation than slower arbitrage, increasing long-term costs."
+     "q": "Why do degradation rates matter for battery business models?",
+     "a": "High degradation means batteries fail quickly, increasing replacement costs and reducing the total revenue earned from the asset."
     },
     {
-     "q": "What is the Levelized Cost of Storage (LCOS)?",
-     "a": "It measures the lifetime cost per MWh discharged, including investment, operations, and charging costs."
+     "q": "How does a Virtual Power Plant improve market access?",
+     "a": "It aggregates distributed resources to act as a single dispatchable plant, enabling access to larger markets than individual units can reach."
     },
     {
-     "q": "Why do variable renewable sources need storage?",
-     "a": "Because their availability often conflicts with market demand profiles, requiring flexible energy to balance the grid."
+     "q": "What is the significance of round trip efficiency for different storage types?",
+     "a": "It matters less for long-duration storage but is critical for fast frequency regulation where speed and energy return are paramount."
     }
    ],
    "ask": [
-    "How would you structure a project that needs to last 10 years but only runs for 4 hours a day?",
-    "If thermal storage is cheaper than lithium-ion, when should an investor choose it over batteries?",
-    "What specific metric would you ask a vendor about before buying batteries for frequency regulation?"
+    "What specific market signals would indicate a project should pivot from arbitrage to regulation?",
+    "How do you calculate the break-even point when degradation rates exceed industry averages?",
+    "Which recent news stories suggest trends in battery manufacturing or deployment that affect your thesis?"
    ],
-   "writtenAt": "2026-12-14T02:27:26.630Z",
+   "writtenAt": "2026-12-21T20:17:08.192Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -243,10 +243,10 @@
     },
     {
      "kind": "story",
-     "title": "Smart grid upgrades spare Hoosiers 330,000 outage hours",
-     "date": "2026-12-19",
-     "source": "Kokomo Tribune",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHM4VjJnOWh0ZmRFcDVtaFFVenlIRm1jNzRpaWdPVmdDanVkUVdiWTVMQ3RpY1ZPY050OHpocVRqOUxJZHRXNE9fMXBEd2dQOHZrTDBBcDMxSkFDMHlzMGZvRFZORXdfamZqQWY0UWZ6bG9aLUkyWVhGeXdKTGZnZW5qWXloU1dTdHBpY3NDcktvNVRBVkJZTDhYVkFza3phUk02ejNlZFNpWC1FUmhhemtaVlE3SzRheWp0dnVoTklPMC1VWDd5NzhrNEhiUQ?oc=5"
+     "title": "NextEra Energy (NYSE:NEE) Earns Top Grid Reliability Praise For Its Utility Arm",
+     "date": "2026-12-21",
+     "source": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1ByRWZuQVlrSG5hTDBBT0llbk1xd19BZnFCUkxUZ1Z3TDR6eWwxNkFRVXNwRmY1ZWUzSnhKRUt4alJhMnQ4X1FmQVlDUVFidzMwVjZJekg3N3JBZjgxdWR1cU5LakxaWnNwVEpKeU5aOERfMWpBdFFBeXFCQVZOd0F0YTJxS2R3TWFTNkZvUHBIT3M4X3JYLThxWm1zZmJ4SzlOMHNCQjVGSy1FeEdQOG1yVEJxVkoxYUE?oc=5"
     },
     {
      "kind": "story",
@@ -411,31 +411,31 @@
     },
     {
      "kind": "story",
+     "title": "Catharos Raises $68 Million for Direct Air Capture and Energy Storage",
+     "date": "2026-12-21",
+     "source": "ESG News",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16QzFjemlOMk45aVZZdHhJQVBQREdhWjJMc0ZfclNKVURZNFlwY2ZFQktsNXd3amJEUTYyUkV4Z3pVa0N6UlRkX1F1aDRVc1dDSnp3Wjd2UTU4YWZ2VkF5NW5RQnRiOFZhWWx3elpnYzlNUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Air New Zealand Signs First Direct Air Capture Deal With Deep Sky",
+     "date": "2026-12-21",
+     "source": "ESG News",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82bUQ2QlZZQnpDMmVpSzZBLWpRV0xCOUtRclNIcnREUDZQU3hYRFBhWWNoVjNUOXE4Tk4wNERRRVpqaU91QWx3Z204YWdKMktmcG5VMm81RDhBcEJCX0VScHU1Qlk0ZkZEYlBnTVRubU04UQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "China Opens Voluntary Carbon Credits to Geothermal Heating From 200 Metres Down",
+     "date": "2026-12-21",
+     "source": "ESG News",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45ZmJ0MUhIdXZWak5FMFpuN1FGOTZEYkt3UHRGSVV1cXJFVkRVT3p1MEZCTWVBRkpOWHlfN1hfMEo2aXJ5YkZwb05zQ0s4M0pNS3hiVEE5b3NMM1FoMEVPVnM0SUNQV01XYmVHOUZwSQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Deep Sky Announces Direct Air Capture Carbon Removal Agreement With Air New Zealand",
      "date": "2026-12-17",
      "source": "Canadian Manufacturing",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeThaLWt0RHhXMHZOcExaR0d0V2t6SjgwVzlGbEFucmFGRWxJZzk5U1dnU2doUXU3NWtIUWRhSHB3RFplWGN3Y0pQS3lkVWppOVhWajhvNWdOYmNKdThwcjNTUzlvTnR1TERBaWppckVqNldHbGZWejRaVkl5aXdsWHNhOXNTVm9LeGQzdUR4ZTdUanR4LWctMDRPX0dSZFVlZ2RBSnFXcVFNQmh4c3dXNnN1dkZldDhlWmZzWk5pMmxFMmF6MWVpRWNlVUxCU1ZzdFVJZFZmcUVMd28?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Air New Zealand Selects Deep Sky For First Direct Air Capture Credit Purchase",
-     "date": "2026-12-17",
-     "source": "Carbon Herald",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFU2ZmduMjRfTlJoQnVCZm5raWlJVWowSERGWS1FWWZmMWlIalFscXRBczZ5bzhhU05jRlVMVFZjRVZXWVE1S01VUjJjZy1scUpKaFhhaEo0QTh1a2czeF9nZkRwVFRZWUY3elN6TV93bkFzTTBjZTlIajNJaEFDVktScmNnNzlxc2RpT0tmdmpEaVNsMjJyYU5URnBUbTd0TWhhTC1n?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "atNorth Explores Direct Air Capture Using Surplus Heat From Danish Data Center",
-     "date": "2026-12-17",
-     "source": "Carbon Herald",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalFVbVBIVk9JUUEzRF9CNk0waG02UGxteHVwampITlM0a1V3NUUyWjAwVzZ0eExIaTZscXJPenlXYl9EeUJtMkx2VG5rNTJSOHp1MWRHS2g4bVFHdFNVQVo1Nnd0czBPcVc3Qm1NRW1fMFU5UWVLcVZQNGFqdWRkMnZQenc5MVMtem9FS1hqZmVUQnRTMmtsSEtkd2RDVS01TnNVNFhqSQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Direct Air Capture Contactors Market Growth Supported by Rising Corporate Carbon Removal Offtakes Through 2035 - News and Statistics",
-     "date": "2026-12-17",
-     "source": "IndexBox",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTlQtdGg5UlotVzRWalNkTGw0LVp1czBFRHhHZ3pEMlBiNlRVUk5RcEpSOC1xMklBNlpIRmdJeGhkUGtUZFk2clZIQm1ud0NmUU1JYm5ocVoxaFFNQmhDaTRkYUtlTmRvX0dOcVBZa2Fyb3lxLVFyVFEzOHVDTDFLZ1pjNnJrMzRrazYxR3lReXBBYy00VjZqZkE2S1hYREtfU1RsNDZJVGt3WEpnSWRwQ1prenBab2JHemxOclBTeUZvT1NJbUxEOGVTOWgwUGdnM3gwb2dpRUMwb2R1dzVma0Z4TGFVUG9xaGd5Q05xMA?oc=5"
     }
    ],
    "lesson": "You are evaluating carbon removal ventures, not just battery storage. While earlier modules covered grid economics and energy infrastructure, this module focuses on the financial mechanics of trading carbon credits. Carbon pricing is the mechanism where society assigns a monetary value to reducing emissions, often through taxes or cap-and-trade systems [Grid energy storage - Wikipedia]. Credit markets facilitate the buying and selling of verified emission reductions, allowing companies to meet regulatory obligations by purchasing offsets rather than cutting their own emissions.\n\nPermanence risk is critical for removal projects. If stored carbon leaks back into the atmosphere later, the credit loses its value. Additionality ensures the project would not have happened without the revenue from selling credits; otherwise, it is just a cheaper way to pollute [Grid energy storage - Wikipedia]. Regulatory volatility introduces uncertainty when government policies change or new rules tighten standards for what counts as a valid offset.\n\nOffset integrity refers to the rigorous verification that a credit represents real, permanent, and additional removal. Without high integrity, markets flood with worthless credits, crashing prices for genuine projects. Recent stories show emerging technologies like shipboard direct air capture systems seeking approval, highlighting the need for robust standards before these can generate reliable credits [Mynewsdesk]. Data centers exploring waste heat for capture also face similar hurdles in proving their additionality and permanence [Data Center Dynamics].\n\nTo distinguish viable models from hype, ask: Does the project have a clear path to long-term storage with low leakage? Will it still be allowed under future regulations? Is the cost of verification lower than the expected credit price?",
@@ -607,17 +607,17 @@
     },
     {
      "kind": "story",
-     "title": "Korean Solar EV Charging Station Debuts at Peru Congress",
-     "date": "2026-12-18",
-     "source": "Businesskorea",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRzdnbkNMT2ZMWDRHWGhzcFpURFhHSUp5MUp1NE9MOHR1bHpBbFY2YjlVejZNWXktV1dPclROV2t3aG1naUYyQWpQM3NiZDFXei1HV1dPSUk1LUpsaXRRV0RaYjlHWXRJdFh3aWRtbUZUNUdX?oc=5"
+     "title": "Global IME Bank EV Charging Station established in Kamaladi",
+     "date": "2026-12-20",
+     "source": "TechPana",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LaDNuLVNkRC1qWWwzWGJsS0xDeE1hQ1NVMEhSeF9lNzNMdkVkUTdGUHhMOHpmNmwyY3hZNzBzRUN2TFlmM2ozQUJvT0w3WC1XUGx5Ymh5cXRnQ2RhTlhEdElYRi1xWTk3RHpJZTFmbVk5OWtZOENOVDAxbw?oc=5"
     },
     {
      "kind": "story",
-     "title": "Maruti Y43: Latest Spy Shots Show It In An EV Charging Station",
-     "date": "2026-12-18",
-     "source": "Cartoq",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmtZSmtnN3VHcU5XSmNqOFFWUzVpOTFBSDc1VFVVc2FiV09KWkJoOE5ZTk1JLUxybTdUUEYxRHlrVkxoLU1tZVQwTkRZbG9tb2tlS056RkgzLWQzaWM2NnNyQ25ENFpfR1Fpb1hkSVlMTWk5WUZwbmFoSXo4TThacFJBbm4zaWxxWVE?oc=5"
+     "title": "FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays",
+     "date": "2026-12-19",
+     "source": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNzdDd0VElabmxZMUdxN3N3V294d2Z5VGJlRVJXYS14bHVTWEpmT1NOZkxTbWVmVlNXNkZuWExady1LNGRzWmxPZjlqaFYyalJHNTZISGFaNkQzajhRVUtteERHZnk0SGlYNXBQOWpVbk1xYm9ET2w4QXhDNlc2aW1UZld3Tkl0ZS1IUlZaa2Z5bkR4SnVVQVZSelRvZWNGSVFySUswUlZKLVI3S19WOUp0QUY1NlE?oc=5"
     }
    ],
    "lesson": "The EV charging shift is moving fast from selling hardware to selling service. Companies like ChargePoint and Ionity are realizing that owning chargers isn't enough if adoption rates don't match demand [Grid energy storage - Wikipedia]. The real money lies in recurring revenue models where users pay monthly subscriptions for access, reliability, and software features rather than per-kWh fees alone. This shift mirrors how grid operators use storage to arbitrage price differences, buying low and selling high [Grid energy storage - Wikipedia]. Dynamic pricing is the engine here; networks charge more during peak hours when grid congestion occurs or renewable output drops, incentivizing users to shift their charging times [Levelized cost of electricity - Wikipedia].\n\nRecent stories highlight the friction. In late 2026, red tape in some regions threatened to stall EV charging expansion, proving that policy is a critical moat alongside technology [Red Tape Pulls the Plug on EV Charging]. Conversely, innovation is happening globally. A Korean solar-powered EV station debuted at the Peru Congress, showing how decentralized energy can power charging infrastructure directly [Korean Solar EV Charging Station Debuts at Peru Congress]. Meanwhile, spy shots of the Maruti Y43 revealed its integration into modern charging ecosystems, signaling rising adoption rates in emerging markets [Maruti Y43: Latest Spy Shots Show It In An EV Charging Station]. In Morocco, a joint project between UIR and CENTRELEC aims to build new stations, addressing load management challenges unique to developing grids [UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco].\n\nThese stories illustrate the transition. Hardware sales are becoming a loss leader to drive adoption rates up. Once users own cars, charging networks capture recurring revenue through subscriptions and grid services. Load management becomes vital as more vehicles connect to the grid simultaneously. If networks fail to manage this load, they risk grid instability, just like storage fails without proper management [Grid energy storage - Wikipedia]. The lesson for VCs is to bet on platforms that solve intermitency and offer dynamic pricing, not just those with pretty chargers.",
@@ -679,6 +679,13 @@
     },
     {
      "kind": "story",
+     "title": "AI, ML and smart grid tech will play key role in power generation, says NIT AP Associate Professor",
+     "date": "2026-12-21",
+     "source": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcFdpcldpakZQa2FzdTlIRDE0TE93cjNyMmo0NExOLWdqLS1WdEl1bW5rZGhaSDhBbTQwN3p5NEV1ZEtWbFloR3pKTlRBZDdPMlFPVmlQMnJkc3d6WnhkdEJHT0V1WDFwcmc5R1JDcUZzTkVxdi0yTlVGaWlqT294REM0MHg2X2stRTBBNnZyU01MWktobkZtSUIyakw2bUVBMkFnR3dIWk80VEY5XzBrSlNsbERWdDhCdzhVemp4NXV6ZTBpTUtVTkVUNkd3bGRRVjVZdk1ldjl1cUxIbC1laV8ySUtobVlFcWRlMExTQWR3UlFGUG5WMGk2bW41YXfSAYYCQVVfeXFMT0xkUFJxSWxMaHdJdXVFT1pObXc1SEozVHN1T0pvQXdvYXVweDNYWTRaWTc0alpKWTRKcFd5SXJEa19ZSklBb1RxZFljVTJHcWk0NTNlbk1OZ2FRMy1fYi01ZE56dElRaGQwbldYTjBubzNUekk5NGJ3TE5EVWlyS0dyWGtZVU1zT1BiU1lZS2VRU0hiZk5BOHE5LW9GdklGOEJqeFdhcjJ4UE5ycmJfdzJHS2VRU2xQcmIyM1hIM1pZc1RSUGNQdXNuRXlGc1ZjcFZBcm1QNmFkSnpybUZKUDllNUluSHV4TWt1ZW9YQkxxdkpvbVlYNnI3R1ZfVEJoSWR1NHNvQQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Call for Authors for the Third Edition of a Smart Grid / Grid Modernization Book",
      "date": "2026-12-17",
      "source": "Energy Central",
@@ -690,13 +697,6 @@
      "date": "2026-12-16",
      "source": "Education News Canada",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON3dvUjEyOFhUbURaa0pVeXBRUDBzdFNpSkx5eTZDN0ZDQjV5UXQyVFZPZzJKYmZtSmdLYk1iVXlPdkh0NXlNaWMtY012bEFUbjA5ck01czdGcGpULTRzSThpQW1FVy1HazU0aVlOaC1qX0pfMjBoemFRajVhTVRXU01VcXU5SEIzLWNkOHNsSHdPY2tVYmx1dXZDQTl0UVMzNDhVSGVtNTVhWnJBZm5PUEMxajVBOVV5Ujd3QUQ1SzFBM0xHRlVVZVpqVTFKNFBPYmozQmhnNzhJb1ExV0FrM0Etc0VjeExucDNaRG5tNjFLRUFGRVUyTi1R?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation To Advance Smart Grid And Technical Cooperation",
-     "date": "2026-12-16",
-     "source": "SolarQuarter",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUmhueW1HZFF0ZnUyd19NbVZsUEF1SXVwbUt5dmpUa1lXLW8yajdlZGNrYm44NFVsZlNmQ1VLQUxwOTBYU3FhZFBmZHdCM2ZoTU5EUk5RLWFKNnEwSkZMUHFiaTB6MnBTdTREUnBtdFVXU2NGRDNENlo5REZCQVJ4YmdCQVNJY2VHLXZfVTlRUHRoTkNIUVA2SjhXOVlaalB5VkIzWlIwRG00NFdRVHkwbDR5RVJhTU1fOEJfcDBXMnRfVE5aeHA4R3JMM2tmcVh2UmJVSV8wb2VZb3NwR25abFVUdw?oc=5"
     },
     {
      "kind": "story",

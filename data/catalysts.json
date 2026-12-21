@@ -389,6 +389,105 @@
     "ref": "u-20261217-pepco-moving-transmission-lines-underground-to-pro"
   },
   {
+    "id": "c-20261225-air-new-zealand-signs-first-direct-air-capture-dea",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "Air New Zealand signs first direct air capture deal with Deep Sky",
+    "why": "A landmark commercial agreement to offset aviation emissions using new DAC technology.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261221-air-new-zealand-signs-first-direct-air-capture-dea"
+  },
+  {
+    "id": "c-20270101-china-opens-voluntary-carbon-credits-to-geothermal",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "China opens voluntary carbon credits to geothermal heating from 200 metres down",
+    "why": "Expanding the scope of geothermal energy eligibility for carbon credit markets.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261221-china-opens-voluntary-carbon-credits-to-geothermal"
+  },
+  {
+    "id": "c-20270101-odisha-tightens-ev-charging-station-rules",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Odisha tightens EV charging station rules",
+    "why": "Regulatory updates aimed at standardizing and expanding electric vehicle infrastructure in the state.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261220-odisha-tightens-ev-charging-station-rules-the-pion"
+  },
+  {
+    "id": "c-20270101-global-ime-bank-establishes-ev-charging-station-in",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Global IME Bank establishes EV charging station in Kamaladi",
+    "why": "New infrastructure deployment to support electric mobility in the region.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261220-global-ime-bank-ev-charging-station-established-in"
+  },
+  {
+    "id": "c-20270101-britain-s-net-zero-pursuit-threatens-grid-reliabil",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Britain's Net-Zero pursuit threatens grid reliability and growth",
+    "why": "Analysis of the risks posed to power stability by aggressive decarbonization targets.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261217-britain-s-net-zero-pursuit-threatens-grid-reliabil"
+  },
+  {
+    "id": "c-20270101-ai-ml-and-smart-grid-tech-will-play-key-role-in-po",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "AI, ML and smart grid tech will play key role in power generation",
+    "why": "Expert commentary on the technological shifts required for sustainable energy production.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261221-ai-ml-and-smart-grid-tech-will-play-key-role-in-po"
+  },
+  {
+    "id": "c-20270101-major-transmission-lines-restored-in-clallam-count",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Major transmission lines restored in Clallam County; storm outages persist",
+    "why": "Ongoing infrastructure challenges following recent severe weather events.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261221-major-transmission-lines-restored-in-clallam-count"
+  },
+  {
+    "id": "c-20270101-transmission-lines-under-relocation-in-5-yangon-s-",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Transmission lines under relocation in 5 Yangon's townships due to road construction project",
+    "why": "Infrastructure development projects impacting existing power grid layouts.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261221-transmission-lines-under-relocation-in-5-yangon-s-"
+  },
+  {
+    "id": "c-20270101-nextera-energy-earns-top-grid-reliability-praise-f",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "NextEra Energy earns top grid reliability praise for its utility arm",
+    "why": "Recognition of operational excellence in maintaining power supply stability.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261221-nextera-energy-nyse-nee-earns-top-grid-reliability"
+  },
+  {
     "id": "c-20270104-austin-energy-commences-lady-bird-lake-transmissio",
     "d": "2027-01-04",
     "approx": true,

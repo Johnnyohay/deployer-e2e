@@ -28,7 +28,7 @@
     "aliases": [
       "NextEra Energy Inc."
     ],
-    "latest": ""
+    "latest": "2026-12-21: NextEra Energy (NYSE:NEE) Earns Top Grid Reliability Praise For Its Utility Arm"
   },
   {
     "id": "cop26",
@@ -102,7 +102,7 @@
       "CCUS",
       "Direct Air Capture"
     ],
-    "latest": "2026-12-17: Deep Sky Announces Direct Air Capture Carbon Removal Agreement With Air New Zealand"
+    "latest": "2026-12-21: Catharos Raises $68 Million for Direct Air Capture and Energy Storage"
   },
   {
     "id": "green-climate-fund",
@@ -212,7 +212,7 @@
     ],
     "about": "ETF focused on smart grid infrastructure and clean energy technology sectors.",
     "aliases": [],
-    "latest": "2026-12-13: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
+    "latest": "2026-12-20: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) options chain",
     "addedAt": "2026-12-08T22:24:03.021Z"
   },
   {
@@ -238,7 +238,7 @@
     ],
     "about": "Asset management firm that issues ETFs focused on clean energy and smart grid infrastructure.",
     "aliases": [],
-    "latest": "2026-12-13: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
+    "latest": "2026-12-20: First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) options chain",
     "addedAt": "2026-12-10T01:27:42.793Z"
   },
   {
@@ -292,7 +292,7 @@
     ],
     "about": "Smart grid infrastructure and electrification technologies for modernizing energy transmission and distribution.",
     "aliases": [],
-    "latest": "2026-12-19: Smart grid upgrades spare Hoosiers 330,000 outage hours",
+    "latest": "2026-12-21: NextEra Energy (NYSE:NEE) Earns Top Grid Reliability Praise For Its Utility Arm",
     "addedAt": "2026-12-13T02:38:13.339Z"
   },
   {
@@ -346,5 +346,18 @@
     "aliases": [],
     "latest": "2026-12-17: NGK obtains approval in principle from ClassNK for Shipboard CO2 Capture System applying direct Air Capture Technologies",
     "addedAt": "2026-12-17T17:12:39.238Z"
+  },
+  {
+    "id": "deep-sky",
+    "name": "Deep Sky",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "about": "A carbon removal company that partnered with Air New Zealand for a direct air capture deal, offering credits to offset aviation emissions.",
+    "aliases": [],
+    "latest": "2026-12-17: Deep Sky Announces Direct Air Capture Carbon Removal Agreement With Air New Zealand",
+    "addedAt": "2026-12-21T20:15:26.039Z"
   }
 ]
