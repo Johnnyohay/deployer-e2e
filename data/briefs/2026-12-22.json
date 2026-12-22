@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "8 new stories. The new stories are led by grid modernization & transmission; the top five are mostly about battery storage systems and carbon removal & sequestration.",
+  "stories": [
+    {
+      "tag": "Carbon Removal & Sequestration",
+      "h": "Planet Savers Raises $6.7 Million for Direct Air Capture in Japan",
+      "what": "Planet Savers Raises $6.7 Million for Direct Air Capture in Japan.",
+      "you": "This sector relies entirely on carbon pricing and credit markets; understanding the price discovery mechanism is essential.",
+      "ref": "u-20261222-planet-savers-raises-6-7-million-for-direct-air-ca"
+    },
+    {
+      "tag": "Battery Storage Systems",
+      "h": "Flow Battery Energy Storage Systems Market Share, Outlook and Forecast",
+      "what": "Flow Battery Energy Storage Systems Market Share, Outlook and Forecast.",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261222-flow-battery-energy-storage-systems-market-share-o"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Nigeria, Japan Explore Partnership to Improve Grid Reliability",
+      "what": "Nigeria, Japan Explore Partnership to Improve Grid Reliability.",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261222-nigeria-japan-explore-partnership-to-improve-grid-"
+    },
+    {
+      "tag": "Renewable Generation",
+      "h": "Increasing oceanic lightning risk to wind farms amid Chinese offshore wind power development",
+      "what": "Increasing oceanic lightning risk to wind farms amid Chinese offshore wind power development.",
+      "you": "Distinguishing between generation startups and those solving intermittency is key to understanding the real revenue risk.",
+      "ref": "u-20261222-increasing-oceanic-lightning-risk-to-wind-farms-am"
+    },
+    {
+      "tag": "Battery Storage Systems",
+      "h": "High temperatures can compromise the performance of energy storage systems.",
+      "what": "High temperatures can compromise the performance of energy storage systems.",
+      "you": "Understanding battery chemistry and degradation rates is critical for assessing a startup's path to profitability in the grid market.",
+      "ref": "u-20261221-high-temperatures-can-compromise-the-performance-o"
+    }
+  ],
+  "watch": {
+    "h": "US installs record 6.7 GW of energy storage systems",
+    "why": "Around December 25. The news reports a record installation volume that likely sets a new annual benchmark for the sector."
+  },
+  "idea": {
+    "h": "2026-12-18",
+    "why": "Invest in 'right-of-way' infrastructure firms that combine transmission line construction with EV charging or data center cooling, leveraging the trend of building lines alongside highways and underground repairs. Stories show landowners fighting new lines while others (like North Dakota) approve bundled projects for data centers, indicating a shift toward integrated infrastructure that solves multiple revenue streams in one right-of-way."
+  },
+  "auto": true
+}

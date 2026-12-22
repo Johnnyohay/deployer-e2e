@@ -400,6 +400,28 @@
     "ref": "u-20261221-air-new-zealand-signs-first-direct-air-capture-dea"
   },
   {
+    "id": "c-20261225-planet-savers-direct-air-capture-launch-in-japan",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "Planet Savers Direct Air Capture Launch in Japan",
+    "why": "The company raised $6.7M to fund its operational launch of direct air capture facilities in Japan.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261222-planet-savers-raises-6-7-million-for-direct-air-ca"
+  },
+  {
+    "id": "c-20261225-catharos-direct-air-capture-and-energy-storage-exp",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "Catharos Direct Air Capture and Energy Storage Expansion",
+    "why": "Raised $68M to scale direct air capture capabilities alongside energy storage integration.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261221-catharos-raises-68-million-for-direct-air-capture-"
+  },
+  {
     "id": "c-20270101-china-opens-voluntary-carbon-credits-to-geothermal",
     "d": "2027-01-01",
     "approx": true,
@@ -1004,6 +1026,94 @@
       "evcharginginfrastructure"
     ],
     "ref": "u-20261220-odisha-tightens-ev-charging-station-rules-the-pion"
+  },
+  {
+    "id": "c-20270115-air-new-zealand-direct-air-capture-deal-implementa",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Air New Zealand Direct Air Capture Deal Implementation",
+    "why": "The signed deal with Deep Sky marks the first commercial application of direct air capture for aviation purposes.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261221-air-new-zealand-signs-first-direct-air-capture-dea"
+  },
+  {
+    "id": "c-20270115-belgium-offshore-wind-tender-award",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Belgium Offshore Wind Tender Award",
+    "why": "The relaunch of the 735 MW tender aims to expand Belgium's offshore wind capacity to 5.8 GW.",
+    "sectors": [
+      "renewablegeneration"
+    ],
+    "ref": "u-20261222-belgium-relaunches-tender-for-735-mw-of-offshore-w"
+  },
+  {
+    "id": "c-20270115-flow-battery-market-share-forecast-update",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Flow Battery Market Share Forecast Update",
+    "why": "The market outlook report provides a forecast for flow battery energy storage systems performance and adoption.",
+    "sectors": [
+      "batterystoragesystems"
+    ],
+    "ref": "u-20261222-flow-battery-energy-storage-systems-market-share-o"
+  },
+  {
+    "id": "c-20270115-china-geothermal-carbon-credit-market-opening",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "China Geothermal Carbon Credit Market Opening",
+    "why": "China is opening voluntary carbon credits to geothermal heating projects starting at depths of 200 meters.",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "ref": "u-20261221-china-opens-voluntary-carbon-credits-to-geothermal"
+  },
+  {
+    "id": "c-20270115-nextera-energy-grid-reliability-recognition",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "NextEra Energy Grid Reliability Recognition",
+    "why": "NextEra Energy received top praise for its utility arm's grid reliability performance.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261221-nextera-energy-nyse-nee-earns-top-grid-reliability"
+  },
+  {
+    "id": "c-20270115-ai-and-smart-grid-technology-integration-strategy",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "AI and Smart Grid Technology Integration Strategy",
+    "why": "Experts predict AI and machine learning will play a key role in future power generation and grid management.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "ref": "u-20261221-ai-ml-and-smart-grid-tech-will-play-key-role-in-po"
+  },
+  {
+    "id": "c-20270115-global-ime-bank-ev-charging-infrastructure-rollout",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Global IME Bank EV Charging Infrastructure Rollout",
+    "why": "A new EV charging station was established in Kamaladi by Global IME Bank.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261220-global-ime-bank-ev-charging-station-established-in"
+  },
+  {
+    "id": "c-20270115-fastev-imperial-hotel-charging-station-launch",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "FastEV Imperial Hotel Charging Station Launch",
+    "why": "The hotel in Bintulu activated two 40kW charging bays, expanding local EV infrastructure.",
+    "sectors": [
+      "evcharginginfrastructure"
+    ],
+    "ref": "u-20261219-fastev-imperial-hotel-bintulu-ev-charging-station-"
   },
   {
     "id": "c-20270301-kerala-power-crisis-resolution-deadline",

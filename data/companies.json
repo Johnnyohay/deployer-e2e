@@ -102,7 +102,7 @@
       "CCUS",
       "Direct Air Capture"
     ],
-    "latest": "2026-12-21: Catharos Raises $68 Million for Direct Air Capture and Energy Storage"
+    "latest": "2026-12-22: Planet Savers Raises $6.7 Million for Direct Air Capture in Japan"
   },
   {
     "id": "green-climate-fund",
@@ -185,7 +185,7 @@
     ],
     "about": "Systems for storing electrical energy to balance grid load and provide backup power.",
     "aliases": [],
-    "latest": "2026-12-14: Data centres and battery energy storage systems: Australia’s evolving regulatory framework",
+    "latest": "2026-12-22: Flow Battery Energy Storage Systems Market Share, Outlook and Forecast",
     "addedAt": "2026-12-08T00:28:19.534Z"
   },
   {
@@ -265,7 +265,7 @@
     ],
     "about": "Grid-scale battery energy storage systems deployed for high-voltage storage projects, including LFP technology and smart grid integration.",
     "aliases": [],
-    "latest": "2026-12-18: US installs record 6.7 GW of energy storage systems — OilPrice",
+    "latest": "2026-12-22: Flow Battery Energy Storage Systems Market Share, Outlook and Forecast",
     "addedAt": "2026-12-11T04:22:12.765Z"
   },
   {
@@ -292,7 +292,7 @@
     ],
     "about": "Smart grid infrastructure and electrification technologies for modernizing energy transmission and distribution.",
     "aliases": [],
-    "latest": "2026-12-21: NextEra Energy (NYSE:NEE) Earns Top Grid Reliability Praise For Its Utility Arm",
+    "latest": "2026-12-22: Nigeria, Japan Explore Partnership to Improve Grid Reliability",
     "addedAt": "2026-12-13T02:38:13.339Z"
   },
   {
@@ -359,5 +359,18 @@
     "aliases": [],
     "latest": "2026-12-17: Deep Sky Announces Direct Air Capture Carbon Removal Agreement With Air New Zealand",
     "addedAt": "2026-12-21T20:15:26.039Z"
+  },
+  {
+    "id": "air-new-zealand",
+    "name": "Air New Zealand",
+    "kind": "startup",
+    "type": "Startup",
+    "sectors": [
+      "carbonremovalsequestrati"
+    ],
+    "about": "New Zealand-based airline investing in direct air capture technology to offset aviation emissions.",
+    "aliases": [],
+    "latest": "2026-12-21: Air New Zealand Signs First Direct Air Capture Deal With Deep Sky",
+    "addedAt": "2026-12-22T17:55:20.304Z"
   }
 ]
