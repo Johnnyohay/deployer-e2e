@@ -9,7 +9,7 @@
   },
   {
     "id": "gridmodernizationtransmi",
-    "heat": 5,
+    "heat": 3,
     "state": "Grid modernization faces persistent regulatory friction, exemplified by Sierra Club denunciations of Louisiana PSC approvals for Entergy gas plants and landowner fights to block lines in the US, while simultaneously grappling with physical security threats like five vandalized transmission lines in the UK. Operational resilience is under global strain as Nigeria's national grid collapsed after four lines tripped (losing 838.8MW), Crimea suffered mainland outages, and Britain faces reliability risks due to net-zero delays; however, progress includes major line restorations in Clallam County, smart grid upgrades saving Hoosiers 330,000 outage hours, and Pepco's shift toward underground lines.",
     "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and strategic siting along highways to cut construction expenses by up to 26%. Revenue is bolstered by major players like NextEra Energy earning top reliability praise and partnerships such as Tata Power-DDL signing a five-year MoU with Bhutan for smart grid cooperation.",
     "watch": "The next catalyst is the successful resolution of local opposition in Texas, Louisiana, and Yangon to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software to resolve reliability warnings and the finalization of NERC's new approach to measuring grid reliability will drive further market movement.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "evcharginginfrastructure",
-    "heat": 4,
+    "heat": 3,
     "state": "The global market is projected to reach $169.1 billion by 2036 with an 18.2% CAGR, driven by major openings including IONNA's largest Dallas site on US Highway 75, XPENG's planned Australia megawatt-class facility, and Ravindra Energy's operations at India's largest station via Partner EIM. Simultaneously, new infrastructure is launching in Peru (Korean Solar), Malaysia (FastEV Imperial Hotel Bintulu), Morocco, and Owensboro, while regulatory scrutiny intensifies following a fatal Delhi fire, police investigations into vandalism at Mission EV stations, and an uninvestigated shooting.",
     "money": "Unit Economics rely on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks exemplified by the Delhi fire. Regulatory barriers continue to increase build costs, yet municipal awards like the $16,667 grant for Chester Energy offer potential pathways to offset these expenses.",
     "watch": "The next catalyst is regulatory clarity on battery thermal management standards following the fatal Delhi fires, alongside the completion of BLive's 100-station India rollout to test scalability in diverse climates.",

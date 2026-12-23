@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-22T17:53:50.570Z",
+  "updatedAt": "2026-12-23T17:48:38.725Z",
   "feeds": {
     "Canary Media": {
       "url": "https://www.canarymedia.com/rss.rss",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 9,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 100,
@@ -28,12 +36,19 @@
           "duplicates": 0,
           "newest": "2026-12-18"
         }
-      ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
+      ]
     },
     "CleanTechnica": {
       "url": "https://cleantechnica.com/feed/",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 45,
+          "inWindow": 30,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 45,
@@ -59,43 +74,20 @@
           "newest": "2026-12-20"
         }
       ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
-    },
-    "Carbon Brief": {
-      "url": "https://www.carbonbrief.org/feed/",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 12,
-          "inWindow": 12,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-18"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 12,
-          "inWindow": 12,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-18"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 12,
-          "inWindow": 12,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-18"
-        }
-      ],
-      "stale": true,
-      "flag": "fresh items were dropped by the filter for 3 straight runs; stale: newest item 2026-12-18 is more than 2 days old"
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
     },
     "Utility Dive": {
       "url": "https://www.utilitydive.com/feeds/news/",
       "runs": [
         {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 9,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
+        {
           "date": "2026-12-22",
           "fetched": 10,
           "inWindow": 6,
@@ -120,11 +112,58 @@
           "newest": "2026-12-18"
         }
       ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
+    },
+    "Carbon Brief": {
+      "url": "https://www.carbonbrief.org/feed/",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 12,
+          "inWindow": 12,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
+      ],
+      "stale": true,
+      "flag": "fresh items were dropped by the filter for 4 straight runs; stale: newest item 2026-12-18 is more than 2 days old"
     },
     "Latitude Media": {
       "url": "https://latitudemedia.com/feed/",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 4,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 10,
@@ -150,11 +189,19 @@
           "newest": "2026-12-18"
         }
       ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
     },
     "Climate Policy Initiative": {
       "url": "https://climatepolicyinitiative.org/feed/",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 7,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-15"
+        },
         {
           "date": "2026-12-22",
           "fetched": 10,
@@ -181,64 +228,19 @@
         }
       ],
       "stale": true,
-      "flag": "fresh items were dropped by the filter for 3 straight runs; stale: newest item 2026-12-15 is more than 2 days old"
-    },
-    "Heatmap": {
-      "url": "https://news.google.com/rss/search?q=site%3Aheatmap.co%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
-        }
-      ]
-    },
-    "BloombergNEF": {
-      "url": "https://news.google.com/rss/search?q=site%3Abnef.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
-        }
-      ]
+      "flag": "fresh items were dropped by the filter for 4 straight runs; stale: newest item 2026-12-15 is more than 2 days old"
     },
     "Energy Vault": {
       "url": "https://news.google.com/rss/search?q=site%3Aenergyvault.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
           "date": "2026-12-22",
           "fetched": 0,
           "inWindow": 0,
@@ -259,12 +261,20 @@
           "added": 0,
           "duplicates": 0
         }
-      ]
+      ],
+      "flag": "0 items for 4 straight runs"
     },
     "Grid Magazine": {
       "url": "https://news.google.com/rss/search?q=site%3Agridmagazine.org%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
           "date": "2026-12-22",
           "fetched": 0,
           "inWindow": 0,
@@ -285,12 +295,20 @@
           "added": 0,
           "duplicates": 0
         }
-      ]
+      ],
+      "flag": "0 items for 4 straight runs"
     },
-    "Energy Intelligence": {
-      "url": "https://news.google.com/rss/search?q=site%3Aenergyintel.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "BloombergNEF": {
+      "url": "https://news.google.com/rss/search?q=site%3Abnef.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
           "date": "2026-12-22",
           "fetched": 0,
           "inWindow": 0,
@@ -311,12 +329,20 @@
           "added": 0,
           "duplicates": 0
         }
-      ]
+      ],
+      "flag": "0 items for 4 straight runs"
     },
     "The Climate Group": {
       "url": "https://news.google.com/rss/search?q=site%3Atheclimategroup.org%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
           "date": "2026-12-22",
           "fetched": 0,
           "inWindow": 0,
@@ -337,40 +363,88 @@
           "added": 0,
           "duplicates": 0
         }
-      ]
+      ],
+      "flag": "0 items for 4 straight runs"
     },
-    "Reuters Energy": {
-      "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "Energy Intelligence": {
+      "url": "https://news.google.com/rss/search?q=site%3Aenergyintel.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
-          "date": "2026-12-22",
-          "fetched": 8,
-          "inWindow": 5,
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
           "added": 0,
-          "duplicates": 1,
-          "newest": "2026-12-22"
+          "duplicates": 0
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
         },
         {
           "date": "2026-12-21",
-          "fetched": 8,
-          "inWindow": 4,
-          "added": 1,
-          "duplicates": 0,
-          "newest": "2026-12-19"
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
         },
         {
           "date": "2026-12-20",
-          "fetched": 8,
-          "inWindow": 5,
-          "added": 1,
-          "duplicates": 0,
-          "newest": "2026-12-19"
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
         }
-      ]
+      ],
+      "flag": "0 items for 4 straight runs"
+    },
+    "Heatmap": {
+      "url": "https://news.google.com/rss/search?q=site%3Aheatmap.co%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        }
+      ],
+      "flag": "0 items for 4 straight runs"
     },
     "Bloomberg Green": {
       "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 6,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        },
         {
           "date": "2026-12-22",
           "fetched": 7,
@@ -396,188 +470,56 @@
           "newest": "2026-12-20"
         }
       ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
     },
-    "McKinsey & Company (Energy)": {
-      "url": "https://www.mckinsey.com/rss",
+    "Reuters Energy": {
+      "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(%22lithium%20iron%20phosphate%22%20OR%20%22smart%20grid%22%20OR%20%22utility%20scale%20solar%22%20OR%20%22fast%20charging%22%20OR%20%22direct%20air%20capture%22%20OR%20%22Inflation%20Reduction%20Act%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
-          "date": "2026-12-22",
-          "fetched": 50,
-          "inWindow": 50,
+          "date": "2026-12-23",
+          "fetched": 13,
+          "inWindow": 8,
           "added": 0,
           "duplicates": 0,
-          "newest": "2026-12-18"
+          "newest": "2026-12-23"
         },
-        {
-          "date": "2026-12-21",
-          "fetched": 50,
-          "inWindow": 50,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-18"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 50,
-          "inWindow": 50,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-18"
-        }
-      ],
-      "stale": true,
-      "flag": "fresh items were dropped by the filter for 3 straight runs; stale: newest item 2026-12-18 is more than 2 days old"
-    },
-    "Google News: Battery Storage Systems": {
-      "url": "https://news.google.com/rss/search?q=%22lithium%20iron%20phosphate%22%20OR%20%22flow%20battery%22%20OR%20%22solid%20state%22%20OR%20%22grid%20storage%22%20OR%20%22energy%20storage%20systems%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
         {
           "date": "2026-12-22",
-          "fetched": 100,
-          "inWindow": 42,
-          "added": 2,
-          "duplicates": 0,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 100,
-          "inWindow": 47,
+          "fetched": 8,
+          "inWindow": 5,
           "added": 0,
           "duplicates": 1,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "error": "HTTP 429"
-        }
-      ]
-    },
-    "Google News: Renewable Generation": {
-      "url": "https://news.google.com/rss/search?q=%22utility%20scale%20solar%22%20OR%20%22wind%20farm%22%20OR%20%22solar%20PV%22%20OR%20%22onshore%20wind%22%20OR%20%22offshore%20wind%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 100,
-          "inWindow": 65,
-          "added": 3,
-          "duplicates": 0,
           "newest": "2026-12-22"
         },
         {
           "date": "2026-12-21",
-          "fetched": 100,
-          "inWindow": 75,
+          "fetched": 8,
+          "inWindow": 4,
           "added": 1,
-          "duplicates": 3,
-          "newest": "2026-12-21"
+          "duplicates": 0,
+          "newest": "2026-12-19"
         },
         {
           "date": "2026-12-20",
-          "fetched": 100,
-          "inWindow": 78,
-          "added": 0,
-          "duplicates": 2,
-          "newest": "2026-12-20"
-        }
-      ]
-    },
-    "Energy Central": {
-      "url": "https://www.energycentral.com/rss/feed",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 10,
-          "inWindow": 10,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-20"
-        }
-      ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
-    },
-    "Google News: Carbon Removal & Sequestration": {
-      "url": "https://news.google.com/rss/search?q=%22direct%20air%20capture%22%20OR%20DAC%20OR%20%22carbon%20credits%22%20OR%20%22CO2%20removal%22%20OR%20%22negative%20emissions%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 100,
-          "inWindow": 44,
+          "fetched": 8,
+          "inWindow": 5,
           "added": 1,
-          "duplicates": 3,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 100,
-          "inWindow": 54,
-          "added": 3,
           "duplicates": 0,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 100,
-          "inWindow": 52,
-          "added": 0,
-          "duplicates": 4,
-          "newest": "2026-12-20"
-        }
-      ]
-    },
-    "Google News: EV Charging Infrastructure": {
-      "url": "https://news.google.com/rss/search?q=%22fast%20charging%22%20OR%20%22DC%20fast%20charger%22%20OR%20%22Level%202%20charging%22%20OR%20%22charging%20station%22%20OR%20%22fleet%20charging%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 100,
-          "inWindow": 33,
-          "added": 2,
-          "duplicates": 3,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 100,
-          "inWindow": 44,
-          "added": 5,
-          "duplicates": 2,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 100,
-          "inWindow": 46,
-          "added": 2,
-          "duplicates": 2,
-          "newest": "2026-12-20"
+          "newest": "2026-12-19"
         }
       ]
     },
     "Google News: Grid Modernization & Transmission": {
       "url": "https://news.google.com/rss/search?q=%22smart%20grid%22%20OR%20%22grid%20reliability%22%20OR%20%22transmission%20lines%22%20OR%20HVDC%20OR%20inverter%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 79,
+          "inWindow": 39,
+          "added": 3,
+          "duplicates": 9,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 99,
@@ -604,9 +546,54 @@
         }
       ]
     },
+    "Google News: Battery Storage Systems": {
+      "url": "https://news.google.com/rss/search?q=%22lithium%20iron%20phosphate%22%20OR%20%22flow%20battery%22%20OR%20%22solid%20state%22%20OR%20%22grid%20storage%22%20OR%20%22energy%20storage%20systems%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 58,
+          "added": 0,
+          "duplicates": 3,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 100,
+          "inWindow": 42,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 100,
+          "inWindow": 47,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "error": "HTTP 429"
+        }
+      ]
+    },
     "Google News: Energy Policy & Finance": {
       "url": "https://news.google.com/rss/search?q=%22Inflation%20Reduction%20Act%22%20OR%20IRA%20OR%20%22IRA%20credits%22%20OR%2045Q%20OR%2045V%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 65,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 100,
@@ -631,8 +618,194 @@
           "duplicates": 1,
           "newest": "2026-12-20"
         }
+      ]
+    },
+    "Google News: Renewable Generation": {
+      "url": "https://news.google.com/rss/search?q=%22utility%20scale%20solar%22%20OR%20%22wind%20farm%22%20OR%20%22solar%20PV%22%20OR%20%22onshore%20wind%22%20OR%20%22offshore%20wind%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 76,
+          "added": 1,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 100,
+          "inWindow": 65,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 100,
+          "inWindow": 75,
+          "added": 1,
+          "duplicates": 3,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 78,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: EV Charging Infrastructure": {
+      "url": "https://news.google.com/rss/search?q=%22fast%20charging%22%20OR%20%22DC%20fast%20charger%22%20OR%20%22Level%202%20charging%22%20OR%20%22charging%20station%22%20OR%20%22fleet%20charging%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 50,
+          "added": 1,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 100,
+          "inWindow": 33,
+          "added": 2,
+          "duplicates": 3,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 100,
+          "inWindow": 44,
+          "added": 5,
+          "duplicates": 2,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 46,
+          "added": 2,
+          "duplicates": 2,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Carbon Removal & Sequestration": {
+      "url": "https://news.google.com/rss/search?q=%22direct%20air%20capture%22%20OR%20DAC%20OR%20%22carbon%20credits%22%20OR%20%22CO2%20removal%22%20OR%20%22negative%20emissions%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 47,
+          "added": 0,
+          "duplicates": 3,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 100,
+          "inWindow": 44,
+          "added": 1,
+          "duplicates": 3,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 100,
+          "inWindow": 54,
+          "added": 3,
+          "duplicates": 0,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 52,
+          "added": 0,
+          "duplicates": 4,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "McKinsey & Company (Energy)": {
+      "url": "https://www.mckinsey.com/rss",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 50,
+          "inWindow": 50,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 50,
+          "inWindow": 50,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 50,
+          "inWindow": 50,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 50,
+          "inWindow": 50,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        }
       ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
+    },
+    "Energy Central": {
+      "url": "https://www.energycentral.com/rss/feed",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ],
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
     }
   }
 }

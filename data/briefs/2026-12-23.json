@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "5 new stories. The new stories are led by energy policy & finance; the top five are about energy policy & finance and grid modernization & transmission.",
+  "stories": [
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "Mayer Brown Advises Conexión Kimal-Lo Aguirre on $2.095 Billion Green Project Financing for Chile’s First HVDC Transmission Line | News",
+      "what": "Mayer Brown Advises Conexión Kimal-Lo Aguirre on $2.095 Billion Green Project Financing for Chile's First HVDC Transmission Line | News.",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261223-mayer-brown-advises-conexi-n-kimal-lo-aguirre-on-2"
+    },
+    {
+      "tag": "Energy Policy & Finance",
+      "h": "Five North Carolina towns get federal grant for clean energy microgrids",
+      "what": "When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the country: cost and reliability. The town of about 4,600 runs its own grid.",
+      "you": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+      "ref": "u-20261223-five-north-carolina-towns-get-federal-grant-for-cl"
+    },
+    {
+      "tag": "EV Charging Infrastructure",
+      "h": "ACMobility opens new EV charging station in Laguna",
+      "what": "ACMobility opens new EV charging station in Laguna.",
+      "you": "The business model here shifts from hardware sales to recurring service fees and grid arbitrage.",
+      "ref": "u-20261221-acmobility-opens-new-ev-charging-station-in-laguna"
+    },
+    {
+      "tag": "Energy Policy & Finance",
+      "h": "Small Molecule, Big Price: ICER Sees Unintended Consequences Of Inflation Reduction Act",
+      "what": "Small Molecule, Big Price: ICER Sees Unintended Consequences Of Inflation Reduction Act.",
+      "you": "Policy changes directly dictate unit economics; startups with deep policy understanding often have a moat.",
+      "ref": "u-20261223-small-molecule-big-price-icer-sees-unintended-cons"
+    },
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "PUD engineer Zach Zornes receives award for contributions to power grid reliability",
+      "what": "PUD engineer Zach Zornes receives award for contributions to power grid reliability.",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261222-pud-engineer-zach-zornes-receives-award-for-contri"
+    }
+  ],
+  "watch": {
+    "h": "US installs record 6.7 GW of energy storage systems",
+    "why": "Around December 25. The news reports a record installation volume that likely sets a new annual benchmark for the sector."
+  },
+  "idea": {
+    "h": "2026-12-17",
+    "why": "Structure carbon removal deals around 'industrial byproducts' (like surplus heat from data centers) rather than pure atmospheric capture, given the growth in corporate off-take and shipboard applications. While Deep Sky secured a major credit purchase, emerging stories about using surplus heat for Direct Air Capture and NGK's shipboard systems suggest lower-cost, high-volume industrial solutions are gaining traction over expensive atmospheric capture."
+  },
+  "auto": true
+}

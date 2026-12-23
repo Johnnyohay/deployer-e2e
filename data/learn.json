@@ -51,17 +51,17 @@
     },
     {
      "kind": "story",
+     "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+     "date": "2026-12-23",
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids"
+    },
+    {
+     "kind": "story",
      "title": "Increasing oceanic lightning risk to wind farms amid Chinese offshore wind power development",
      "date": "2026-12-22",
      "source": "Nature",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJSldId1UtZWV2MjQxb0p3MXItY254UDZ0WmF1VGtMcVJaNFFsTGU3SEEtRHlubWdDRXlsUVdaZTVHb3BDOERQOGgxSjBPd2JOaE9SbDkyUVVuY0Z2MXpv?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Belgium relaunches tender for 735 MW of offshore wind power and seeks to expand its capacity to 5.8 GW",
-     "date": "2026-12-22",
-     "source": "Energía Estratégica",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW4xaHEwQnBXSy1pOUVxcThqSFF4bmFXTjlzQTJlTnlZMTJmWVFPYTgzSVROOWFaWERhSGFYWnBMb0Y2bW5iNlRjMTc5SUYzODNYTWduOHJJVU0xSFBwS1FkVzR2c3BxUHdqeVFSS1djZlluc19IY0N0M3RFSl9lTXBldGxzOGpCdnNBbERTZzJMclowMHp0amJscU41TGJrYlh3d2JCa3dIV25OaFVhRndhLVNuYmkxQXEtak1uSnpsdjE1TmJLR0tLUnhheWxISW9YVXpadC0ta25r?oc=5"
     },
     {
      "kind": "story",
@@ -243,10 +243,10 @@
     },
     {
      "kind": "story",
-     "title": "Nigeria, Japan Explore Partnership to Improve Grid Reliability",
-     "date": "2026-12-22",
-     "source": "THISDAYLIVE",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMW83V1NkOG1Lems5clVQVFRYZERQaWhCTXFoczQwM21WTWNjU0JnSU01bTZTSDhpVm5IY3lHendoSlZtOFlodnZjMEc0MlcyOGZmbFlLd0FTcmxFVXphX1B5R190cS0wRFd0eU5CeEFzY2RYZGtJRkMxRHFzam9DWEQwYVJPcEZLQ1pMYy1nUk5CMU1tRFRPUWNacGh3OWlIR3pB?oc=5"
+     "title": "Mayer Brown Advises Conexión Kimal-Lo Aguirre on $2.095 Billion Green Project Financing for Chile’s First HVDC Transmission Line | News",
+     "date": "2026-12-23",
+     "source": "Mayer Brown",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpfUVdPM3podXYybEJlV2NxYm54Vm5QNjN5N3BQa0JkWEo5cklNTjNaWGZZM0RWSTZLUUtMR2d4ckczUDVKRGFpOTNJVjRYWmRfT240RjJkMGRYQ3J1MGRfUlE5eFUtU3ppcURIbzVoRW8wdW1JMkY0LW9qMndueTZiZkFGdjJQakRaUzlia1A?oc=5"
     },
     {
      "kind": "story",
@@ -349,31 +349,31 @@
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb21KclVBT1dmdk53cmhnX0RibnZyYzNGak1OaUY3RzMwQjJnQVYzWUZPQ0VPUmk1c3VPNDFoVE5JUnl4NzRFUTB3cGxPdHlzZktCTXFNc254WmF5djEtOV9NYmRzb3cxTVJhQnpuY1B3cDBnanhPdlh6V2hPWkd6Y09KbEh1UmNaOVFlYTFuOUhpUDJGV3hPZVZRbmpJRC1KZWNSanAteTJaNllXZmFNbEpqc3pGUElyTjY5VEI2SzdKWjVENUtGT3lhY0VkaVpmVTJ4OU51SGQ1V2FmUTdfaFpDdDAtblF4WVlXb0tneTJ0MmdXUWNFdGNZcVFCa2c?oc=5"
     }
    ],
-   "lesson": "Intermittency is the primary barrier to renewable economics. Traditional Levelized Cost of Electricity ignores the need for backup, leading to misleading comparisons with fossil fuels. The System LCOE or LFSCOE metrics correct this by including storage costs [Levelized cost of electricity - Wikipedia]. In 2014, the US EIA proposed using Levelized Avoided Cost of Energy (LACE) instead [Levelized cost of electricity - Wikipedia]. If LACE exceeds traditional LCOE, a project creates net value despite its variable output.\n\nStorage types differ vastly in duration and application. Lithium-ion batteries dominate short-duration needs under eight hours due to low cost and manageable degradation [Grid energy storage - Wikipedia]. For longer periods, flow batteries or compressed air offer medium-term solutions. Long Duration Storage relies on green hydrogen via electrolysis or thermal energy storage [Grid energy storage - Wikipedia]. Green Hydrogen requires significant capital but enables seasonal Energy Storage, shifting excess summer sun to winter heating.\n\nHigh Renewable Penetration forces grid operators to manage Curtailment Costs, where excess power is wasted to prevent blackouts. Dispatchable plants like peakers can fill gaps, while Demand Response shifts load. Recent market data shows storage capacity rising while prices fall [2026-12-15 Energy storage up, prices down in Q3: WoodMac/ACP]. Samsung SDI recently shipped first U.S.-made Lithium Iron Phosphate systems, reinforcing short-term reliability [2026-12-04 Samsung SDI ships first U.S.-made LFP batteries for energy storage systems]. Meanwhile, China's massive offshore wind capacity highlights the scale of Curtailment risks without adequate flexibility [2026-12-07 China Holds Over Half of Global Offshore Wind Power Capacity: Cost Breakdown Behind 51.27 Million Kilowatts].",
+   "lesson": "Most venture capital deals fail because founders confuse the cost of generating power with the cost of keeping it available when the sun doesn't shine. The Levelized Cost of Energy (LCOE) only measures generation, ignoring that wind and solar are intermittent by nature [Levelized cost of electricity - Wikipedia]. Investors must look at System LCOE or Levelized Full System Costs of Electricity to see the true price of a project including storage or backup plants [Levelized cost of electricity - Wikipedia]. In 2014, the US Energy Information Administration argued we should compare renewables against the levelized avoided cost of energy instead of traditional dispatchable sources [Grid energy storage - Wikipedia]. This metric accounts for the fact that fluctuating power might not save money on expensive backup generators if not managed correctly. A value-cost ratio greater than one indicates economic feasibility when considering these broader costs.\n\nDifferentiating assets is critical. Lithium-ion batteries dominate short-duration storage under eight hours due to low cost and manageable degradation [Grid energy storage - Wikipedia]. However, they cannot solve seasonal gaps like winter heating needs. Long Duration Storage requires technologies like green hydrogen produced via electrolysis or thermal energy storage systems [Grid energy storage - Wikipedia]. Thermal storage is particularly effective for industrial heat but faces grid integration challenges. Seasonal Energy Storage remains the hardest hurdle for climate tech investors as it requires massive infrastructure changes.\n\nRenewable Penetration refers to how much variable renewable energy a grid accepts before stability issues arise. High penetration increases Curtailment Costs, where excess power must be wasted or stored at high expense [Levelized cost of electricity - Wikipedia]. Recent market trends show storage prices dropping while demand rises, yet the technology mix remains skewed toward short-term solutions. Samsung SDI recently shipped US-made LFP batteries for energy systems, reinforcing lithium's dominance in daily cycling but not seasonal shifting [Samsung SDI ships first U.S.-made LFP batteries for energy storage systems]. Green hydrogen startups often get high valuations despite lacking commercial scale compared to battery firms.\n\nTo assess a pitch, ask if the startup solves intermittency or just generation. Does it offer thermal storage for winter? Or does it rely on lithium-ion which cannot handle days without sun? Understanding these distinctions separates viable infrastructure plays from hype.",
    "check": [
     {
-     "q": "What metric does the US EIA recommend comparing variable renewables against instead of standard LCOE?",
-     "a": "Levelized Avoided Cost of Energy (LACE)"
+     "q": "Why is LCOE insufficient for evaluating renewable energy projects?",
+     "a": "LCOE ignores intermittency and the cost of required storage or backup plants."
     },
     {
-     "q": "Which two storage technologies are specifically suited for long-duration applications?",
-     "a": "Green hydrogen and thermal energy storage"
+     "q": "What distinguishes lithium-ion batteries from green hydrogen in terms of duration?",
+     "a": "Lithium-ion suits short-term under 8 hours, while green hydrogen handles long-term needs."
     },
     {
-     "q": "Why is the value-cost ratio important for renewable project feasibility?",
-     "a": "It indicates if LACE exceeds LCOE, proving economic viability despite intermittency."
+     "q": "How does the value-cost ratio determine project feasibility?",
+     "a": "A ratio greater than one means avoided costs exceed generation costs, making it feasible."
     },
     {
-     "q": "What recent trend in utility markets suggests growing reliance on storage?",
-     "a": "Storage capacity increasing while prices decrease in Q3 2026"
+     "q": "What is Curtailment Costs in the context of high renewable penetration?",
+     "a": "It is the cost of wasting excess power when the grid cannot absorb more supply."
     }
    ],
    "ask": [
-    "What specific challenges do seasonal storage solutions face compared to daily cycling?",
-    "How might high Curtailment Costs impact the business model of a wind farm developer?",
-    "Can you explain why lithium-ion batteries are less suitable for seasonal energy storage?"
+    "What specific storage technology would you invest in for a winter heating startup?",
+    "How does seasonal energy storage differ from daily cycling needs?",
+    "Why might a green hydrogen company be valued higher than a battery firm despite lower maturity?"
    ],
-   "writtenAt": "2026-12-16T05:04:48.778Z",
+   "writtenAt": "2026-12-23T17:54:49.540Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -518,10 +518,10 @@
     },
     {
      "kind": "story",
-     "title": "CMS Announces Drug List For Inflation Reduction Act Price Negotiations",
-     "date": "2026-12-17",
-     "source": "Legal 500",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjJEcHd1cmxaODA3TFlJeWxtUTlreEdwVDduSlluaDM0VFM5N2p2Znk1bjE0RjBnQ2RjTE9BUmdsaHdteV9ZUlZzWUthdnZacmctLVJwcWNXVHhsSndpUmsxckpXTmxueE9fc1F0Q1FlQk5PT2MtM1dBbjNnRzVka19YM0loS1FCX1BtYV9sYkh2RHFVdTh2eWZTTjlfN2k3NFg1NG5qUF9VeFg2eU5qSTJpVVFoel9hSnZURGswWXNXVXJ4VkJLTEJIQXNaM1NqNHNqRXN5SlJsc0NiMGNKZ2IzM1dsV3ZHOWUzM0hvOA?oc=5"
+     "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+     "date": "2026-12-23",
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids"
     },
     {
      "kind": "story",
@@ -604,6 +604,13 @@
     },
     {
      "kind": "story",
+     "title": "ACMobility opens new EV charging station in Laguna",
+     "date": "2026-12-21",
+     "source": "Zigwheels",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcmlEZkdaLURNWG5fRFJLUWVpT2JpQXdSdnBwMUJUZUJ2LTdVd29FdVh0NkpxYmNEcUxnbThqZVpCbUh4bGc5ZHEwSFBHWGtYMS1RNFVVNlc1MElaNkRkdFR2QWJLRkwxMzJDanNsNkliSGh3YkVXN3I4b3pydVhPdXRZZDVxbmFQOXh5UtIBlAFBVV95cUxOQ3hqUEhCU0xxQTlpLTJKSjhvTko2Yl9Ja0xfYzFBTTdpTGlSVE5KTnNtR1I3ZG5uQk4wX2RLckI4bXU5Z05uS3YtamNhVXpPUHM2Y09lMnRERDlyREtJTTJabXNwb2VwVnhvQVNsR0tRYkRyVEJkM0VjOWhfamVlVGRmdFVjUEFsdW9QYkI3NVJic3lY?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Odisha tightens EV charging station rules | The Pioneer Bhubaneswar - newspaper",
      "date": "2026-12-20",
      "source": "Magzter",
@@ -615,13 +622,6 @@
      "date": "2026-12-20",
      "source": "TechPana",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LaDNuLVNkRC1qWWwzWGJsS0xDeE1hQ1NVMEhSeF9lNzNMdkVkUTdGUHhMOHpmNmwyY3hZNzBzRUN2TFlmM2ozQUJvT0w3WC1XUGx5Ymh5cXRnQ2RhTlhEdElYRi1xWTk3RHpJZTFmbVk5OWtZOENOVDAxbw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays",
-     "date": "2026-12-19",
-     "source": "Newswav",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNzdDd0VElabmxZMUdxN3N3V294d2Z5VGJlRVJXYS14bHVTWEpmT1NOZkxTbWVmVlNXNkZuWExady1LNGRzWmxPZjlqaFYyalJHNTZISGFaNkQzajhRVUtteERHZnk0SGlYNXBQOWpVbk1xYm9ET2w4QXhDNlc2aW1UZld3Tkl0ZS1IUlZaa2Z5bkR4SnVVQVZSelRvZWNGSVFySUswUlZKLVI3S19WOUp0QUY1NlE?oc=5"
     }
    ],
    "lesson": "The EV charging shift is moving fast from selling hardware to selling service. Companies like ChargePoint and Ionity are realizing that owning chargers isn't enough if adoption rates don't match demand [Grid energy storage - Wikipedia]. The real money lies in recurring revenue models where users pay monthly subscriptions for access, reliability, and software features rather than per-kWh fees alone. This shift mirrors how grid operators use storage to arbitrage price differences, buying low and selling high [Grid energy storage - Wikipedia]. Dynamic pricing is the engine here; networks charge more during peak hours when grid congestion occurs or renewable output drops, incentivizing users to shift their charging times [Levelized cost of electricity - Wikipedia].\n\nRecent stories highlight the friction. In late 2026, red tape in some regions threatened to stall EV charging expansion, proving that policy is a critical moat alongside technology [Red Tape Pulls the Plug on EV Charging]. Conversely, innovation is happening globally. A Korean solar-powered EV station debuted at the Peru Congress, showing how decentralized energy can power charging infrastructure directly [Korean Solar EV Charging Station Debuts at Peru Congress]. Meanwhile, spy shots of the Maruti Y43 revealed its integration into modern charging ecosystems, signaling rising adoption rates in emerging markets [Maruti Y43: Latest Spy Shots Show It In An EV Charging Station]. In Morocco, a joint project between UIR and CENTRELEC aims to build new stations, addressing load management challenges unique to developing grids [UIR, CENTRELEC Launch Project to Develop EV Charging Station in Morocco].\n\nThese stories illustrate the transition. Hardware sales are becoming a loss leader to drive adoption rates up. Once users own cars, charging networks capture recurring revenue through subscriptions and grid services. Load management becomes vital as more vehicles connect to the grid simultaneously. If networks fail to manage this load, they risk grid instability, just like storage fails without proper management [Grid energy storage - Wikipedia]. The lesson for VCs is to bet on platforms that solve intermitency and offer dynamic pricing, not just those with pretty chargers.",
@@ -704,10 +704,10 @@
     },
     {
      "kind": "story",
-     "title": "CMS Announces Drug List For Inflation Reduction Act Price Negotiations",
-     "date": "2026-12-17",
-     "source": "Legal 500",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjJEcHd1cmxaODA3TFlJeWxtUTlreEdwVDduSlluaDM0VFM5N2p2Znk1bjE0RjBnQ2RjTE9BUmdsaHdteV9ZUlZzWUthdnZacmctLVJwcWNXVHhsSndpUmsxckpXTmxueE9fc1F0Q1FlQk5PT2MtM1dBbjNnRzVka19YM0loS1FCX1BtYV9sYkh2RHFVdTh2eWZTTjlfN2k3NFg1NG5qUF9VeFg2eU5qSTJpVVFoel9hSnZURGswWXNXVXJ4VkJLTEJIQXNaM1NqNHNqRXN5SlJsc0NiMGNKZ2IzM1dsV3ZHOWUzM0hvOA?oc=5"
+     "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+     "date": "2026-12-23",
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids"
     }
    ],
    "lesson": "Climate tech startups often fail because they confuse having a working prototype with building a profitable business. You must evaluate Unit Economics first: does the technology generate revenue faster than it burns cash? A battery storage firm might have great energy density, but if installation costs exceed government rebates, the math fails immediately [Levelized cost of electricity - Wikipedia]. Investors need to see a clear Path to Profitability where margins expand as volume grows, not shrink. Technology Risk is distinct from technical feasibility; it asks if the tech can scale without breaking or becoming obsolete. A new solid-state battery might work in a lab, but if supply chains cannot deliver chips at current prices, the risk is existential [Grid energy storage - Wikipedia].\n\nRegulatory Moats are often the only sustainable advantage in this sector. Policies like the Inflation Reduction Act create predictable demand, acting as a shield against competitors who lack political access [CMS Announces Drug List For Inflation Reduction Act Price Negotiations]. Market Timing determines if you enter before or after the infrastructure is ready. Valuation Multiples reflect investor confidence; early-stage climate tech often trades at high multiples based on potential, not cash flow, which creates dangerous leverage for founders.\n\nRecent stories show the urgency of this framework. The Canadian government investing in smart grid technology highlights the need for reliable, affordable solutions that require robust business models [Government of Canada - Canada invests in smart grid technology]. Tata Power signing a five-year MoU with Bhutan demonstrates how long-term contracts can stabilize revenue, aiding unit economics [Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation]. Conversely, the US negotiating drug prices under similar legislative frameworks shows how policy shifts directly impact cost structures and profitability across energy and health sectors [CMS Announces Drug List For Inflation Reduction Act Price Negotiations].",
