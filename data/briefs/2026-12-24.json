@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "title": "Today in Grid Tech, Policy and VC Strategy",
+  "big": "Quiet weekend: 1 new story, PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again.",
+  "stories": [
+    {
+      "tag": "Grid Modernization & Transmission",
+      "h": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+      "what": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
+      "you": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+      "ref": "u-20261223-pjm-faces-serious-16-gw-reliability-shortfall-as-c"
+    }
+  ],
+  "watch": {
+    "h": "US installs record 6.7 GW of energy storage systems",
+    "why": "Around December 25. The news reports a record installation volume that likely sets a new annual benchmark for the sector."
+  },
+  "idea": {
+    "h": "2026-12-11",
+    "why": "A startup building modular, containerized battery storage for sub-stations in emerging markets (e.g., India/Kerala) faces a pivot from pure hardware sales to 'storage-as-a-service' models. The news on KSEB's proposal for 50 decentralized systems and CATL's sodium-ion production suggests the market is shifting toward cost-effective, localized solutions that don't rely solely on lithium supply chains. The combination of grid instability in developing regions (Kerala crisis) and global manufacturing shifts (CATL sodium-ion, Hisense Vietnam expansion) creates a window for businesses that can deploy storage faster than traditional utility-scale projects. Investors should look for teams solving the 'connectivity' bottleneck mentioned by Lapp Group, as this is the current friction point for adoption."
+  },
+  "auto": true
+}

@@ -9,15 +9,15 @@
   },
   {
     "id": "gridmodernizationtransmi",
-    "heat": 3,
-    "state": "Grid modernization faces persistent regulatory friction, exemplified by Sierra Club denunciations of Louisiana PSC approvals for Entergy gas plants and landowner fights to block lines in the US, while simultaneously grappling with physical security threats like five vandalized transmission lines in the UK. Operational resilience is under global strain as Nigeria's national grid collapsed after four lines tripped (losing 838.8MW), Crimea suffered mainland outages, and Britain faces reliability risks due to net-zero delays; however, progress includes major line restorations in Clallam County, smart grid upgrades saving Hoosiers 330,000 outage hours, and Pepco's shift toward underground lines.",
-    "money": "Unit economics rely on high-voltage DC lines reducing bulk transfer costs and strategic siting along highways to cut construction expenses by up to 26%. Revenue is bolstered by major players like NextEra Energy earning top reliability praise and partnerships such as Tata Power-DDL signing a five-year MoU with Bhutan for smart grid cooperation.",
-    "watch": "The next catalyst is the successful resolution of local opposition in Texas, Louisiana, and Yangon to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software to resolve reliability warnings and the finalization of NERC's new approach to measuring grid reliability will drive further market movement.",
-    "briefedAt": "2026-12-22T17:55:53.326Z"
+    "heat": 2,
+    "state": "Grid modernization faces severe reliability and regulatory headwinds, including a 16-GW shortfall in PJM, Nigeria's grid collapse losing 838.8MW, and vandalism of five UK lines. Simultaneously, political friction persists with Sierra Club denunciations of Louisiana approvals and landowner battles blocking lines, though progress is seen in restored Clallam County infrastructure and smart upgrades saving Hoosiers 330,000 outage hours.",
+    "money": "Unit economics are driven by high-voltage DC lines reducing bulk transfer costs and siting strategies along highways that cut construction expenses by up to 26%. Major players like NextEra Energy earn top reliability praise while partnerships, such as Tata Power-DDL's five-year MoU with Bhutan, bolster revenue streams.",
+    "watch": "The next catalyst is the successful resolution of local opposition in Texas, Louisiana, and Yangon to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software for reliability warnings and NERC's finalized new approach to measuring grid reliability will drive further market movement.",
+    "briefedAt": "2026-12-24T17:38:53.295Z"
   },
   {
     "id": "renewablegeneration",
-    "heat": 4,
+    "heat": 3,
     "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, accounting for over half of the world's total. Simultaneously, commercial interest is growing with Apple securing its first 100-MW purchase agreement with EnBW in Germany and a 102-MW project advancing in Romania. In the US, Sunrise Wind generated its first electricity while construction was ongoing, and Belgium plans to relaunch a tender for 735 MW.",
     "money": "Unit economics remain unproven as no independent data confirms whether these projects generate sufficient revenue to cover their high capital expenditures without ongoing subsidies. Viability hinges on proving that massive capacity deployed, particularly in China, can sustain itself without continuing reliance on subsidies.",
     "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers. Confirmation of whether these projects can sustain themselves without subsidies will determine if the business model is viable.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "carbonremovalsequestrati",
-    "heat": 5,
+    "heat": 3,
     "state": "Catharos raised $68 million for DAC and energy storage while Deep Sky secured its first commercial carbon removal deal with Air New Zealand. Concurrently, NGK received ClassNK approval in principle for shipboard DAC systems, and atNorth is exploring using surplus heat from Danish data centers to power capture operations. China has also opened voluntary carbon credits to geothermal heating projects deeper than 200 meters, expanding potential market access.",
     "money": "Unit economics remain dependent on guaranteed off-take agreements; Catharos' recent capital raise directly supports the cost structure required to deliver the removal volume needed for Air New Zealand's credit purchase. Without strict regulation or industrial demand like Deep Sky's agreement, carbon capture projects continue to operate at a financial loss due to rising labor and equipment costs.",
     "watch": "The next catalyst is Catharos' ability to deploy its raised capital into operational scale-up and Deep Sky's demonstration of the first commercial DAC-to-credit delivery. Investors will watch if these partnerships can sustain profitability while Catharos integrates energy storage to lower operational expenditure per ton.",

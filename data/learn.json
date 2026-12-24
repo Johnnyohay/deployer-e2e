@@ -442,27 +442,31 @@
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeThaLWt0RHhXMHZOcExaR0d0V2t6SjgwVzlGbEFucmFGRWxJZzk5U1dnU2doUXU3NWtIUWRhSHB3RFplWGN3Y0pQS3lkVWppOVhWajhvNWdOYmNKdThwcjNTUzlvTnR1TERBaWppckVqNldHbGZWejRaVkl5aXdsWHNhOXNTVm9LeGQzdUR4ZTdUanR4LWctMDRPX0dSZFVlZ2RBSnFXcVFNQmh4c3dXNnN1dkZldDhlWmZzWk5pMmxFMmF6MWVpRWNlVUxCU1ZzdFVJZFZmcUVMd28?oc=5"
     }
    ],
-   "lesson": "You are evaluating carbon removal ventures, not just battery storage. While earlier modules covered grid economics and energy infrastructure, this module focuses on the financial mechanics of trading carbon credits. Carbon pricing is the mechanism where society assigns a monetary value to reducing emissions, often through taxes or cap-and-trade systems [Grid energy storage - Wikipedia]. Credit markets facilitate the buying and selling of verified emission reductions, allowing companies to meet regulatory obligations by purchasing offsets rather than cutting their own emissions.\n\nPermanence risk is critical for removal projects. If stored carbon leaks back into the atmosphere later, the credit loses its value. Additionality ensures the project would not have happened without the revenue from selling credits; otherwise, it is just a cheaper way to pollute [Grid energy storage - Wikipedia]. Regulatory volatility introduces uncertainty when government policies change or new rules tighten standards for what counts as a valid offset.\n\nOffset integrity refers to the rigorous verification that a credit represents real, permanent, and additional removal. Without high integrity, markets flood with worthless credits, crashing prices for genuine projects. Recent stories show emerging technologies like shipboard direct air capture systems seeking approval, highlighting the need for robust standards before these can generate reliable credits [Mynewsdesk]. Data centers exploring waste heat for capture also face similar hurdles in proving their additionality and permanence [Data Center Dynamics].\n\nTo distinguish viable models from hype, ask: Does the project have a clear path to long-term storage with low leakage? Will it still be allowed under future regulations? Is the cost of verification lower than the expected credit price?",
+   "lesson": "You are evaluating carbon removal ventures, specifically Direct Air Capture (DAC), which faces unique financial hurdles compared to renewable energy. Unlike solar or wind, DAC does not generate power; it consumes massive amounts of electricity to pull CO2 from the air [Grid energy storage - Wikipedia]. This creates a fundamental difference in value proposition: while grid operators care about capacity factors and load management for electricity generation, DAC investors must focus on credit price discovery and regulatory risk. The core mechanism here is carbon pricing, where companies pay to remove tons of CO2, often receiving credits that can be sold or used to meet mandates [Levelized cost of electricity - Wikipedia]. However, the value of these credits is volatile because regulations change frequently, creating regulatory volatility that can wipe out projected profits overnight.\n\nA critical concept you must master is additionality. This term asks: would this project have happened anyway? If a company builds a DAC facility solely to sell credits, regulators may reject those credits as non-additional because the removal wasn't necessary for climate goals [Grid energy storage - Wikipedia]. True value comes from projects that are additional to business-as-usual scenarios. Another major risk is permanence risk: if the captured CO2 leaks back into the atmosphere within a decade, the credit becomes worthless. Unlike batteries storing electricity temporarily, carbon removal must store CO2 permanently, often underground or in rocks.\n\nRecent fundraising stories highlight this tension. Planet Savers raised $6.7 million for DAC in Japan, while Catharos secured $68 million for combining capture with energy storage [ESG News]. These deals rely on the assumption that future carbon prices will be high enough to justify the immense energy costs. If regulators tighten rules on additionality or if a major leak occurs, the entire business model collapses. You must distinguish between ventures selling electricity credits (like Renewable Energy Certificates) and those selling removal credits, as the latter faces stricter scrutiny regarding permanence and additionality.\n\nFinally, consider offset integrity. Not all carbon offsets are equal; some are low-quality projects that offer little real climate benefit. A viable business model requires high-integrity credits that can withstand audit and regulatory stress. The stories of Air New Zealand signing deals with Deep Sky illustrate the commercial potential, but only if the underlying credits meet rigorous standards [Canadian Manufacturing]. Your job is to filter out hype by asking: Is the permanence guaranteed? Is the project truly additional? Will the carbon price remain stable under future policy?",
    "check": [
     {
-     "q": "What is the primary definition of additionality in carbon credit markets?",
-     "a": "Additionality means the project would not have occurred without the revenue from selling credits."
+     "q": "What does 'additionality' mean in the context of carbon removal ventures?",
+     "a": "It means the project would not have happened without the incentive to sell credits, ensuring real climate benefit."
     },
     {
-     "q": "Why does permanence risk matter for the value of a carbon removal venture?",
-     "a": "Permanence risk matters because if stored carbon leaks back into the atmosphere, the credit becomes worthless."
+     "q": "Why is permanence risk higher for carbon removal than for battery storage?",
+     "a": "Carbon removal must store CO2 indefinitely to be valid, whereas batteries only need to hold energy temporarily."
     },
     {
-     "q": "How do regulatory volatility and offset integrity affect market viability?",
-     "a": "Regulatory volatility creates uncertainty in rules, while low offset integrity leads to flooded markets with worthless credits."
+     "q": "How does regulatory volatility affect DAC business models?",
+     "a": "Changes in rules regarding additionality or credit quality can suddenly devalue the credits and destroy projected profits."
+    },
+    {
+     "q": "What is the main difference between selling electricity and selling carbon credits?",
+     "a": "Electricity provides immediate utility and grid services, while carbon credits provide long-term regulatory compliance value."
     }
    ],
    "ask": [
-    "What specific verification standards are currently missing for shipboard direct air capture?",
-    "How might the cost of electricity by source influence the economics of hybrid removal projects?",
-    "Which recent data center story illustrates the challenge of proving additionality for waste heat utilization?"
+    "Why might a DAC project fail if it lacks a clear path to high-carbon prices?",
+    "How would you assess the risk of permanence for a specific geological storage method?",
+    "What role does 'offset integrity' play in securing large corporate contracts like Air New Zealand's?"
    ],
-   "writtenAt": "2026-12-16T20:18:46.683Z",
+   "writtenAt": "2026-12-24T17:41:19.460Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {

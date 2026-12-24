@@ -72,6 +72,29 @@
     "orgs": []
   },
   {
+    "id": "u-20261223-pjm-faces-serious-16-gw-reliability-shortfall-as-c",
+    "d": "2026-12-23",
+    "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+    "body": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
+    "why": "Grid projects often lack traditional revenue streams; knowing how they monetize reliability and congestion is vital for VC due diligence.",
+    "sectors": [
+      "gridmodernizationtransmi"
+    ],
+    "type": "News",
+    "companies": [
+      "Grid",
+      "PJM"
+    ],
+    "src": {
+      "t": "Utility Dive",
+      "u": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-24T17:36:30.644Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261222-planet-savers-raises-6-7-million-for-direct-air-ca",
     "d": "2026-12-22",
     "title": "Planet Savers Raises $6.7 Million for Direct Air Capture in Japan",
