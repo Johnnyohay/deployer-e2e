@@ -9,15 +9,15 @@
   },
   {
     "id": "gridmodernizationtransmi",
-    "heat": 2,
-    "state": "Grid modernization faces severe reliability and regulatory headwinds, including a 16-GW shortfall in PJM, Nigeria's grid collapse losing 838.8MW, and vandalism of five UK lines. Simultaneously, political friction persists with Sierra Club denunciations of Louisiana approvals and landowner battles blocking lines, though progress is seen in restored Clallam County infrastructure and smart upgrades saving Hoosiers 330,000 outage hours.",
-    "money": "Unit economics are driven by high-voltage DC lines reducing bulk transfer costs and siting strategies along highways that cut construction expenses by up to 26%. Major players like NextEra Energy earn top reliability praise while partnerships, such as Tata Power-DDL's five-year MoU with Bhutan, bolster revenue streams.",
-    "watch": "The next catalyst is the successful resolution of local opposition in Texas, Louisiana, and Yangon to enable cross-border private capital deals. Additionally, the implementation of AI-integrated software for reliability warnings and NERC's finalized new approach to measuring grid reliability will drive further market movement.",
-    "briefedAt": "2026-12-24T17:38:53.295Z"
+    "heat": 3,
+    "state": "Grid modernization faces a 16-GW reliability shortfall in PJM, where capacity prices hit caps and data center demand threatens stability. Simultaneously, vandalism destroyed five UK lines, while political friction continues with public backlash against transmission projects in Virginia and Louisiana. Progress is offset by major restoration efforts in Clallam County and smart grid upgrades saving Hoosiers 330,000 outage hours.",
+    "money": "Unit economics rely on high-voltage DC (HVDC) lines reducing bulk transfer costs, exemplified by Conexión Kimal-Lo Aguirre's $2.095 billion financing for Chile's first HVDC line. Siting strategies along highways cut construction expenses by up to 26%, while partnerships like Nigeria-Japan collaborations aim to improve regional reliability.",
+    "watch": "The next catalyst is the resolution of local opposition in Texas, Louisiana, and Yangon to enable cross-border private capital deals. Additionally, NERC's finalized new approach to measuring grid reliability and AI/ML integration for reliability warnings will drive further market movement.",
+    "briefedAt": "2026-12-25T17:33:25.599Z"
   },
   {
     "id": "renewablegeneration",
-    "heat": 3,
+    "heat": 2,
     "state": "China's installed offshore wind capacity reached 51.27 gigawatts in late December 2026, accounting for over half of the world's total. Simultaneously, commercial interest is growing with Apple securing its first 100-MW purchase agreement with EnBW in Germany and a 102-MW project advancing in Romania. In the US, Sunrise Wind generated its first electricity while construction was ongoing, and Belgium plans to relaunch a tender for 735 MW.",
     "money": "Unit economics remain unproven as no independent data confirms whether these projects generate sufficient revenue to cover their high capital expenditures without ongoing subsidies. Viability hinges on proving that massive capacity deployed, particularly in China, can sustain itself without continuing reliance on subsidies.",
     "watch": "The next catalyst will be independent verification of long-term operational performance and profitability metrics from major Chinese developers. Confirmation of whether these projects can sustain themselves without subsidies will determine if the business model is viable.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "evcharginginfrastructure",
-    "heat": 3,
+    "heat": 2,
     "state": "The global market is projected to reach $169.1 billion by 2036 with an 18.2% CAGR, driven by major openings including IONNA's largest Dallas site on US Highway 75, XPENG's planned Australia megawatt-class facility, and Ravindra Energy's operations at India's largest station via Partner EIM. Simultaneously, new infrastructure is launching in Peru (Korean Solar), Malaysia (FastEV Imperial Hotel Bintulu), Morocco, and Owensboro, while regulatory scrutiny intensifies following a fatal Delhi fire, police investigations into vandalism at Mission EV stations, and an uninvestigated shooting.",
     "money": "Unit Economics rely on high-volume transaction fees and energy arbitrage from storage integration, but margins remain pressured by capital-intensive infrastructure costs and liability risks exemplified by the Delhi fire. Regulatory barriers continue to increase build costs, yet municipal awards like the $16,667 grant for Chester Energy offer potential pathways to offset these expenses.",
     "watch": "The next catalyst is regulatory clarity on battery thermal management standards following the fatal Delhi fires, alongside the completion of BLive's 100-station India rollout to test scalability in diverse climates.",

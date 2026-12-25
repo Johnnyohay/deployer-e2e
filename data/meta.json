@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-12-05T21:14:45.974Z",
   "request": "### What do you want to follow?\n\nClimate tech and the energy transition: batteries and storage, grid and transmission, solar and wind, EV charging, carbon removal, and the policy money behind them (IRA credits, EU rules, China's supply chains).\n\n### Who is it for, and what do you want from it?\n\nI'm an MBA student heading into climate-tech venture capital. I want to spot which startups and technologies are gaining momentum and why.\n\n### A name for your site (optional)\n\nGrid Notes\n\n### Sources you already read or trust (optional)\n\nCanary Media, Latitude Media, Heatmap, Carbon Brief, CleanTechnica\n\n### YouTube channels you like on this (optional)\n\n_No response_\n\n### What do you want to learn, or be able to do? (optional)\n\nI'm new to energy. I want to understand how a battery or grid project makes money well enough to judge a startup's pitch.",
-  "collectedAt": "2026-12-24T17:36:30.644Z",
+  "collectedAt": "2026-12-25T17:31:35.501Z",
   "headline": "Record energy storage deployment and aggressive grid modernization efforts define the week, while carbon removal agreements expand corporate responsibility and policy battles intensify over transmission infrastructure.",
   "forces": [
     {
@@ -40,59 +40,59 @@
   "pictureAt": "2026-12-19T15:50:40.985Z",
   "ideasAt": "2026-12-19T15:52:12.803Z",
   "glossaryAt": "2026-12-19T15:54:52.813Z",
-  "curatedAt": "2026-12-24T17:41:19.461Z",
-  "week": "142 stories since 2026-12-10, led by grid modernization & transmission (71), ev charging infrastructure (21), battery storage systems (18).",
-  "weekAsOf": "2026-12-24",
+  "curatedAt": "2026-12-25T17:35:12.676Z",
+  "week": "140 stories since 2026-12-11, led by grid modernization & transmission (77), ev charging infrastructure (18), battery storage systems (15).",
+  "weekAsOf": "2026-12-25",
   "feedHealth": {
-    "checkedAt": "2026-12-24T17:36:30.644Z",
+    "checkedAt": "2026-12-25T17:31:35.501Z",
     "flags": [
       {
         "name": "CleanTechnica",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
-      },
-      {
-        "name": "Carbon Brief",
-        "flag": "fresh items were dropped by the filter for 5 straight runs; stale: newest item 2026-12-18 is more than 2 days old"
+        "flag": "fresh items were dropped by the filter for 6 straight runs"
       },
       {
         "name": "Latitude Media",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
+        "flag": "fresh items were dropped by the filter for 6 straight runs"
+      },
+      {
+        "name": "Carbon Brief",
+        "flag": "fresh items were dropped by the filter for 6 straight runs; stale: newest item 2026-12-18 is more than 2 days old"
       },
       {
         "name": "Climate Policy Initiative",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
-      },
-      {
-        "name": "McKinsey & Company (Energy)",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
-      },
-      {
-        "name": "Energy Central",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
-      },
-      {
-        "name": "Grid Magazine",
-        "flag": "0 items for 5 straight runs (HTTP 503)"
-      },
-      {
-        "name": "Heatmap",
-        "flag": "0 items for 5 straight runs (HTTP 503)"
-      },
-      {
-        "name": "The Climate Group",
-        "flag": "0 items for 5 straight runs (HTTP 503)"
+        "flag": "fresh items were dropped by the filter for 6 straight runs"
       },
       {
         "name": "Energy Vault",
-        "flag": "0 items for 5 straight runs (HTTP 503)"
+        "flag": "0 items for 6 straight runs"
+      },
+      {
+        "name": "The Climate Group",
+        "flag": "0 items for 6 straight runs"
       },
       {
         "name": "Energy Intelligence",
-        "flag": "0 items for 5 straight runs (HTTP 503)"
+        "flag": "0 items for 6 straight runs"
+      },
+      {
+        "name": "Heatmap",
+        "flag": "0 items for 6 straight runs"
+      },
+      {
+        "name": "Energy Central",
+        "flag": "fresh items were dropped by the filter for 6 straight runs"
+      },
+      {
+        "name": "McKinsey & Company (Energy)",
+        "flag": "fresh items were dropped by the filter for 6 straight runs"
+      },
+      {
+        "name": "Grid Magazine",
+        "flag": "0 items for 6 straight runs (HTTP 429)"
       },
       {
         "name": "BloombergNEF",
-        "flag": "0 items for 5 straight runs (HTTP 503)"
+        "flag": "0 items for 6 straight runs (HTTP 429)"
       }
     ]
   }

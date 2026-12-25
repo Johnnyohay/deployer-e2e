@@ -243,17 +243,17 @@
     },
     {
      "kind": "story",
+     "title": "BLM evaluates Ironwood Transmission Line to boost Arizona and California grid reliability",
+     "date": "2026-12-25",
+     "source": "The Desert Review",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTHBFVVVxOFNqcmdWcHF4OVZHRDAwRjBULWJIRmFEbXZhRmFxS0c3N3JoY18wLTRhRGYwakVZNWlGQkZtWU5TS1loN3NFMWtTeFZhVy1GZDVJMmVGMElJUjZ1ck9OZWgzUm96Z2NfQ1BHUDdfRWF6S3UwQUpTS1lzLXRzTTdCaTJyY1BMQjVMQVpZN18xNDU3N0F3ZVYyUkVpWC04R1c4b1dlWEYtRWlwQTRTbGhhTkpLb3hCcTJxZlJOMWtqc0tsTExtUlowdkpYaFl2R3E3ZmdJTi1NRDJxcFkwVEtsWjRpTjhHWnFkX3JacDhFYVA2Y2Y0R0JSVUktNmt1REliOHF0azdtUk1vcVdfRQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Mayer Brown Advises Conexión Kimal-Lo Aguirre on $2.095 Billion Green Project Financing for Chile’s First HVDC Transmission Line | News",
      "date": "2026-12-23",
      "source": "Mayer Brown",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpfUVdPM3podXYybEJlV2NxYm54Vm5QNjN5N3BQa0JkWEo5cklNTjNaWGZZM0RWSTZLUUtMR2d4ckczUDVKRGFpOTNJVjRYWmRfT240RjJkMGRYQ3J1MGRfUlE5eFUtU3ppcURIbzVoRW8wdW1JMkY0LW9qMndueTZiZkFGdjJQakRaUzlia1A?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Virtual power plants may finally take off under new permitting law",
-     "date": "2026-12-11",
-     "source": "Canary Media",
-     "url": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law"
     }
    ],
    "lesson": "You are building a grid backbone VC fund, so you must distinguish projects that monetize reliability from those chasing cheap energy. The core challenge is Grid Congestion, where transmission lines cannot move enough power to balance supply and demand. This creates price gaps: negative spot prices when there is too much generation and high prices when demand exceeds capacity [Levelized cost of electricity - Wikipedia]. Your clients need Reliability Services, which are paid for keeping the lights on, not just selling kilowatt-hours.\n\nBlack Start Capability is a specific reliability service. It allows a generator to restart the entire grid after a total blackout without external help. Traditional coal plants often lack this due to slow startup times, making them risky investments in modern grids [Grid energy storage - Wikipedia]. Instead, look at Battery or Variable Renewable Energy assets that can jump online instantly. These provide essential grid services like Frequency Regulation and Backup power during outages.\n\nTransmission Expansion is the physical fix for congestion, but it takes years to build. While waiting, Virtual Power Plants (VPPs) monetize existing storage by aggregating demand-side response across households and industries [Grid energy storage - Wikipedia]. They smooth renewable variations and relieve congestion without new wires. However, recent news shows FERC has rejected Grid Reliability And Resilience Pricing models for now, creating a regulatory hurdle [FERC Rejects Grid Reliability And Resilience Pricing — For Now!].\n\nYour strategy must focus on projects offering Black Start Capability or Frequency Regulation where traditional tariffs fail. Nigeria and Japan are exploring partnerships to improve grid reliability, showing global demand for these services [Nigeria, Japan Explore Partnership to Improve Grid Reliability]. Focus on VPPs that can operate under new permitting laws to bypass slow transmission expansion timelines [Virtual power plants may finally take off under new permitting law]. Avoid projects relying solely on cheap energy; the money is in the grid's ability to handle shocks and congestion.",
@@ -535,31 +535,31 @@
      "url": "https://www.energycentral.com/intelligent-utility-qck4sqsl/post/call-for-authors-for-the-third-edition-of-a-smart-grid-grid-cGeeDv8VF4t0WYi"
     }
    ],
-   "lesson": "Startups often build moats not with technology alone, but by locking in policy support. Incentive Structures are rules that make specific actions financially attractive, like tax credits for building solar farms. These create a competitive advantage because early movers secure funding while competitors wait. However, Subsidy Dependency is the risk of relying too heavily on these payments if they change.\n\nNet Zero Mandates force industries to reduce emissions by set dates, creating urgent demand for clean tech. For example, California's regulations push electric vehicle makers to innovate faster than those in states without strict rules. Retrofit Programs target existing infrastructure, like upgrading old factories to run on renewable energy. This is distinct from building new plants; it fixes current assets.\n\nPolicy Risk is the danger that government support disappears or shifts targets. The WTO recently reported issues with US tax credits under the Inflation Reduction Act, showing how international disputes can alter domestic incentives [World Trade Organization]. If a startup's model relies on a credit that gets challenged, their margins vanish.\n\nTax Credit Transferability allows companies to sell these credits to others who need them, like developers building affordable housing. This adds liquidity but requires complex tracking. Without it, credits stay with the original project owner. Understanding these mechanics helps you spot which startups have durable business models versus those chasing fleeting subsidies.",
+   "lesson": "Startups often fail because they assume policy will stay constant. In reality, tax credits and mandates are volatile tools that create temporary moats. Consider the recent WTO panel report on US tax credits under the Inflation Reduction Act; this shows how quickly international disputes can alter revenue models [World Trade Organization]. A company relying solely on these credits faces subsidy dependency, where their entire margin structure collapses if the law changes or is challenged abroad.\n\nNet Zero Mandates work differently. They force adoption rather than offering a discount. Cities like those in North Carolina recently received federal grants to build clean energy microgrids, but this is just the start; future mandates will likely require these systems to meet specific emission standards regardless of cost [Canary Media]. Retrofit programs are another lever. Instead of building new plants, regulators pay companies to upgrade existing infrastructure. This creates a predictable revenue stream for firms with skilled installation teams.\n\nPolicy risk is the danger that regulations shift unexpectedly. If a tax credit becomes non-transferable tomorrow, supply chains break. The Inflation Reduction Act allows transferring credits to manufacturers, but if this rule reverses, project developers lose leverage over suppliers [World Trade Organization]. Understanding these shifts helps VCs spot which business models are resilient and which are fragile.",
    "check": [
     {
-     "q": "What is the main risk when a startup relies too heavily on government payments?",
-     "a": "Subsidy Dependency."
+     "q": "What is the main risk for a startup that relies entirely on transferable tax credits?",
+     "a": "Subsidy dependency, where the business model collapses if the credit rules change or become non-transferable."
     },
     {
-     "q": "How do Net Zero Mandates differ from voluntary incentives?",
-     "a": "They force industries to reduce emissions by specific dates, creating mandatory demand."
+     "q": "How do Net Zero Mandates differ from tax incentives in creating competitive advantage?",
+     "a": "Mandates force adoption and create demand regardless of cost, whereas incentives offer discounts that can be withdrawn."
     },
     {
-     "q": "Why is Tax Credit Transferability important for a startup's strategy?",
-     "a": "It allows selling credits to others, adding liquidity and flexibility to the business model."
+     "q": "Why is the WTO panel report on the Inflation Reduction Act relevant to climate tech VCs?",
+     "a": "It demonstrates how international trade disputes can quickly alter tax credit rules, creating sudden policy risk for US-based startups."
     },
     {
-     "q": "What recent event highlighted the risk of international policy disputes affecting US tax credits?",
-     "a": "The WTO panel issued a report regarding certain US tax credits under the Inflation Reduction Act."
+     "q": "What role do retrofit programs play in building a moat for infrastructure companies?",
+     "a": "They provide predictable revenue by paying companies to upgrade existing assets rather than requiring them to build new ones from scratch."
     }
    ],
    "ask": [
-    "What other policy mechanisms besides tax credits could create a moat for a battery storage startup?",
-    "How would you advise a founder whose company depends on a specific retrofit program that might expire in two years?",
-    "Can you explain how Load Management interacts with Net Zero Mandates to create market opportunities?"
+    "What other policy instruments besides tax credits and mandates could create long-term value for energy storage startups?",
+    "How might a shift in carbon credit trading rules impact the economics of vehicle-to-grid technologies?",
+    "If a city mandates zero-emission zones by 2030, what specific business model would benefit most from retrofitting commercial buildings?"
    ],
-   "writtenAt": "2026-12-17T17:17:51.689Z",
+   "writtenAt": "2026-12-25T17:35:12.675Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -687,24 +687,24 @@
     },
     {
      "kind": "story",
+     "title": "Smart Grid Technology Transforming Electricity Networks",
+     "date": "2026-12-24",
+     "source": "Business News This Week",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbUs1cjVzY0hsOHVFdDEtZGVVVklpYW5Ea1BYaWEzeURyTFFNVm8xZDBXakpuTEN3OElEWGJLcW82QU5VaVF1ZC1oeWZ5UUhSdTkwMW5YVkk3NXg2UnJ5TTBpWkFrak9pQ3A1NFFZdG1OU3NZREZlY1VxYlVmYUd1NDlSZFZzbm1hajJKZFdMU2hYdnZIOWdRd3M5ckpzZHVKMlluLThTVHh2d2N0TkxoalpYUUpXWGtNcjRad09xbjVmUU1Fek1tT1JYSXJwNG1vOHk4eWJHQ3lkNHFZ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Smart Grid Technology For Bangladesh Power Sector | A smart power grid can unlock Bangladesh's energy potential",
+     "date": "2026-12-24",
+     "source": "The Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNVU5eUtDOXRoVktKVkJObVZ5MndiVG1vSDg5ZG82ZXoyQ0xOWDk4NXhnYW9vam5RVW5IYjQ2U1JtNm9YZWxtb3ZsOE5IekNzUjVkRDVsVHRjRUVVUkZHZVdpMmFRUGVsaWR2SlJmWXR2VzQ3YjVuTmoxRGY3Y3V2dmZGUkV6UXhIaGdYT3BNVVdxck94Zlp6c09JUlNvcHI3aEZXc1NlcFp3aE9QdzVGOFhn?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "AI, ML and smart grid tech will play key role in power generation, says NIT AP Associate Professor",
      "date": "2026-12-21",
      "source": "The Hindu",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcFdpcldpakZQa2FzdTlIRDE0TE93cjNyMmo0NExOLWdqLS1WdEl1bW5rZGhaSDhBbTQwN3p5NEV1ZEtWbFloR3pKTlRBZDdPMlFPVmlQMnJkc3d6WnhkdEJHT0V1WDFwcmc5R1JDcUZzTkVxdi0yTlVGaWlqT294REM0MHg2X2stRTBBNnZyU01MWktobkZtSUIyakw2bUVBMkFnR3dIWk80VEY5XzBrSlNsbERWdDhCdzhVemp4NXV6ZTBpTUtVTkVUNkd3bGRRVjVZdk1ldjl1cUxIbC1laV8ySUtobVlFcWRlMExTQWR3UlFGUG5WMGk2bW41YXfSAYYCQVVfeXFMT0xkUFJxSWxMaHdJdXVFT1pObXc1SEozVHN1T0pvQXdvYXVweDNYWTRaWTc0alpKWTRKcFd5SXJEa19ZSklBb1RxZFljVTJHcWk0NTNlbk1OZ2FRMy1fYi01ZE56dElRaGQwbldYTjBubzNUekk5NGJ3TE5EVWlyS0dyWGtZVU1zT1BiU1lZS2VRU0hiZk5BOHE5LW9GdklGOEJqeFdhcjJ4UE5ycmJfdzJHS2VRU2xQcmIyM1hIM1pZc1RSUGNQdXNuRXlGc1ZjcFZBcm1QNmFkSnpybUZKUDllNUluSHV4TWt1ZW9YQkxxdkpvbVlYNnI3R1ZfVEJoSWR1NHNvQQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Call for Authors for the Third Edition of a Smart Grid / Grid Modernization Book",
-     "date": "2026-12-17",
-     "source": "Energy Central",
-     "url": "https://www.energycentral.com/intelligent-utility-qck4sqsl/post/call-for-authors-for-the-third-edition-of-a-smart-grid-grid-cGeeDv8VF4t0WYi"
-    },
-    {
-     "kind": "story",
-     "title": "Government of Canada - Canada invests in smart grid technology for more reliable and affordable electricity",
-     "date": "2026-12-16",
-     "source": "Education News Canada",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON3dvUjEyOFhUbURaa0pVeXBRUDBzdFNpSkx5eTZDN0ZDQjV5UXQyVFZPZzJKYmZtSmdLYk1iVXlPdkh0NXlNaWMtY012bEFUbjA5ck01czdGcGpULTRzSThpQW1FVy1HazU0aVlOaC1qX0pfMjBoemFRajVhTVRXU01VcXU5SEIzLWNkOHNsSHdPY2tVYmx1dXZDQTl0UVMzNDhVSGVtNTVhWnJBZm5PUEMxajVBOVV5Ujd3QUQ1SzFBM0xHRlVVZVpqVTFKNFBPYmozQmhnNzhJb1ExV0FrM0Etc0VjeExucDNaRG5tNjFLRUFGRVUyTi1R?oc=5"
     },
     {
      "kind": "story",
